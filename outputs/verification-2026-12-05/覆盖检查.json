@@ -1,0 +1,139 @@
+{
+  "all_checks_passed": true,
+  "input_exact_rows": 419,
+  "unique_ids": 411,
+  "first_source_excel_row": 5,
+  "last_source_excel_row": 423,
+  "duplicates": [
+    {
+      "pid": "P001",
+      "locations": [
+        "L001",
+        "L378"
+      ],
+      "readme_lines": [
+        60,
+        632
+      ]
+    },
+    {
+      "pid": "P003",
+      "locations": [
+        "L003",
+        "L358"
+      ],
+      "readme_lines": [
+        76,
+        566
+      ]
+    },
+    {
+      "pid": "P149",
+      "locations": [
+        "L149",
+        "L189"
+      ],
+      "readme_lines": [
+        286,
+        331
+      ]
+    },
+    {
+      "pid": "P154",
+      "locations": [
+        "L154",
+        "L183"
+      ],
+      "readme_lines": [
+        291,
+        325
+      ]
+    },
+    {
+      "pid": "P161",
+      "locations": [
+        "L161",
+        "L418"
+      ],
+      "readme_lines": [
+        298,
+        680
+      ]
+    },
+    {
+      "pid": "P183",
+      "locations": [
+        "L184",
+        "L185"
+      ],
+      "readme_lines": [
+        326,
+        327
+      ]
+    },
+    {
+      "pid": "P244",
+      "locations": [
+        "L247",
+        "L250"
+      ],
+      "readme_lines": [
+        396,
+        399
+      ]
+    },
+    {
+      "pid": "P299",
+      "locations": [
+        "L303",
+        "L326"
+      ],
+      "readme_lines": [
+        471,
+        499
+      ]
+    }
+  ],
+  "invalid_formal_preprints": 0,
+  "dangling_evidence_ids": 0,
+  "changes_without_new_value": 0,
+  "counts": {
+    "positions": 419,
+    "papers": 411,
+    "arxiv_positions": 203,
+    "evidence": 1253,
+    "changes": 455,
+    "changed_positions": 246,
+    "formal_positions": 234,
+    "pending_venue_positions": 185,
+    "pending_positions": 411,
+    "author_missing_positions": 1,
+    "date_confirmed_positions": 377,
+    "valid_evidence": 1214,
+    "pending_institution_positions": 366,
+    "venue_change_types": {
+      "刊名缩写展开": 33,
+      "会议年份/展示类型规范": 107,
+      "真实 Venue 升级/更正": 88
+    },
+    "fields": {
+      "首次公开年月": 6,
+      "Venue": 228,
+      "论文链接": 194,
+      "题名": 24,
+      "预印本平台": 2,
+      "代码链接": 1
+    }
+  },
+  "saved_workbook": {
+    "all_rows_equal_json": true,
+    "sheets": 8,
+    "filterable_tables": 8,
+    "native_hyperlinks": 4620,
+    "freeze_panes_verified": true,
+    "error_cells": 0,
+    "style_check_passed": true,
+    "print_layout_check_passed": true,
+    "calculation_settings_verified": true
+  }
+}

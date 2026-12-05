@@ -1,0 +1,28 @@
+{
+  "positions": 419,
+  "papers": 411,
+  "arxiv_positions": 203,
+  "evidence": 1253,
+  "changes": 455,
+  "changed_positions": 246,
+  "formal_positions": 234,
+  "pending_venue_positions": 185,
+  "pending_positions": 411,
+  "author_missing_positions": 1,
+  "date_confirmed_positions": 377,
+  "valid_evidence": 1214,
+  "pending_institution_positions": 366,
+  "venue_change_types": {
+    "刊名缩写展开": 33,
+    "会议年份/展示类型规范": 107,
+    "真实 Venue 升级/更正": 88
+  },
+  "fields": {
+    "首次公开年月": 6,
+    "Venue": 228,
+    "论文链接": 194,
+    "题名": 24,
+    "预印本平台": 2,
+    "代码链接": 1
+  }
+}

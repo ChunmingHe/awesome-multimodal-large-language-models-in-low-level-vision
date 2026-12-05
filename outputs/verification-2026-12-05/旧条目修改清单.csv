@@ -1,0 +1,456 @@
+﻿位置号,篇号,章节,README行,字段,旧值,新值,依据,证据编号,核验日期,执行状态,修改类型
+L001,P001,Latest Works Recommended,60,首次公开年月,,2024-06,arXiv published/v1，保留早于会议的日期,E00564; E00565; E00566; E00567,2026-12-05,可同步,字段修正
+L001,P001,Latest Works Recommended,60,Venue,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,已匹配官方出版记录；不以作者接收声明替代,E00564; E00565; E00566; E00567,2026-12-05,可同步,刊名缩写展开
+L001,P001,Latest Works Recommended,60,论文链接,https://arxiv.org/abs/2406.11138,https://doi.org/10.1109/tpami.2025.3545047,正式出版入口；原 arXiv 链接保留为最早日期证据,E00564; E00565; E00566; E00567,2026-12-05,可同步,字段修正
+L002,P002,Latest Works Recommended,62,首次公开年月,Jan. 2025,2023-11,arXiv published/v1，保留早于会议的日期,E01249; E01250; E01251; E01252; E01253,2026-12-05,可同步,字段修正
+L002,P002,Latest Works Recommended,62,论文链接,https://arxiv.org/abs/2311.11638,https://iclr.cc/virtual/2025/poster/28550,正式出版入口；原 arXiv 链接保留为最早日期证据,E01249; E01250; E01251; E01252; E01253,2026-12-05,可同步,字段修正
+L003,P003,1.1.1 Resolution Scaling,76,题名,Enhancing Ultra High Resolution Remote Sensing Imagery Analysis with ImageRAG,Enhancing Ultrahigh Resolution Remote Sensing Imagery Analysis With ImageRAG: A new framework,官方/同 arXiv 编号最新题名,E00605; E00606; E00607; E00608,2026-12-05,可同步,字段修正
+L003,P003,1.1.1 Resolution Scaling,76,Venue,GRSM,IEEE Geoscience and Remote Sensing Magazine,已匹配官方出版记录；不以作者接收声明替代,E00605; E00606; E00607; E00608,2026-12-05,可同步,刊名缩写展开
+L003,P003,1.1.1 Resolution Scaling,76,论文链接,https://arxiv.org/abs/2411.07688,https://doi.org/10.1109/mgrs.2025.3574742,正式出版入口；原 arXiv 链接保留为最早日期证据,E00605; E00606; E00607; E00608,2026-12-05,可同步,字段修正
+L004,P004,1.1.1 Resolution Scaling,77,Venue,ICML,ICML 2025,已匹配官方出版记录；不以作者接收声明替代,E01245; E01246; E01247; E01248,2026-12-05,可同步,会议年份/展示类型规范
+L004,P004,1.1.1 Resolution Scaling,77,论文链接,https://arxiv.org/abs/2502.16025,https://icml.cc/virtual/2025/poster/44186,正式出版入口；原 arXiv 链接保留为最早日期证据,E01245; E01246; E01247; E01248,2026-12-05,可同步,字段修正
+L005,P005,1.1.1 Resolution Scaling,78,题名,GenDR: Lightning Generative Detail Restorator,GenDR: Lighten Generative Detail Restoration,官方/同 arXiv 编号最新题名,E00491; E00492; E00493; E00494; E00495,2026-12-05,可同步,字段修正
+L005,P005,1.1.1 Resolution Scaling,78,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00491; E00492; E00493; E00494; E00495,2026-12-05,可同步,真实 Venue 升级/更正
+L005,P005,1.1.1 Resolution Scaling,78,论文链接,https://arxiv.org/abs/2503.06790,https://iclr.cc/virtual/2026/poster/10006763,正式出版入口；原 arXiv 链接保留为最早日期证据,E00491; E00492; E00493; E00494; E00495,2026-12-05,可同步,字段修正
+L006,P006,1.1.1 Resolution Scaling,79,Venue,arXiv,ICCV 2025,已匹配官方出版记录；不以作者接收声明替代,E00487; E00488; E00489; E00490,2026-12-05,可同步,真实 Venue 升级/更正
+L006,P006,1.1.1 Resolution Scaling,79,论文链接,https://arxiv.org/abs/2510.13419,https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Ultra_High-Resolution_Image_Inpainting_with_Patch-Based_Content_Consistency_Adapter_ICCV_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00487; E00488; E00489; E00490,2026-12-05,可同步,字段修正
+L007,P007,1.1.1 Resolution Scaling,80,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00485; E00486,2026-12-05,可同步,真实 Venue 升级/更正
+L007,P007,1.1.1 Resolution Scaling,80,论文链接,https://arxiv.org/abs/2602.21956,https://eccv.ecva.net/virtual/2026/poster/5236,正式出版入口；原 arXiv 链接保留为最早日期证据,E00485; E00486,2026-12-05,可同步,字段修正
+L008,P008,1.1.2 Feature Fusion,86,Venue,IJCV,International Journal of Computer Vision,已匹配官方出版记录；不以作者接收声明替代,E01239; E01240; E01241; E01242; E01243; E01244,2026-12-05,可同步,刊名缩写展开
+L008,P008,1.1.2 Feature Fusion,86,论文链接,https://arxiv.org/abs/2305.07015,https://doi.org/10.1007/s11263-024-02168-7,正式出版入口；原 arXiv 链接保留为最早日期证据,E01239; E01240; E01241; E01242; E01243; E01244,2026-12-05,可同步,字段修正
+L009,P009,1.1.2 Feature Fusion,87,Venue,NeurIPS,NEURIPS 2024,已匹配官方出版记录；不以作者接收声明替代,E01234; E01235; E01236; E01237; E01238,2026-12-05,可同步,会议年份/展示类型规范
+L009,P009,1.1.2 Feature Fusion,87,论文链接,https://arxiv.org/abs/2404.13046,https://neurips.cc/virtual/2024/poster/93279,正式出版入口；原 arXiv 链接保留为最早日期证据,E01234; E01235; E01236; E01237; E01238,2026-12-05,可同步,字段修正
+L010,P010,1.1.2 Feature Fusion,88,Venue,MMS,Multimedia Systems,已匹配官方出版记录；不以作者接收声明替代,E01231; E01232; E01233,2026-12-05,可同步,刊名缩写展开
+L012,P012,1.1.2 Feature Fusion,90,题名,Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting,GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting,官方/同 arXiv 编号最新题名,E00480; E00481,2026-12-05,可同步,字段修正
+L012,P012,1.1.2 Feature Fusion,90,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00480; E00481,2026-12-05,可同步,真实 Venue 升级/更正
+L012,P012,1.1.2 Feature Fusion,90,论文链接,https://arxiv.org/abs/2509.22615,https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00480; E00481,2026-12-05,可同步,字段修正
+L015,P015,1.2.1 Prompt Learning Strategies,100,Venue,ICCV,ICCV 2023,已匹配官方出版记录；不以作者接收声明替代,E01226; E01227; E01228; E01229; E01230,2026-12-05,可同步,会议年份/展示类型规范
+L016,P016,1.2.1 Prompt Learning Strategies,101,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01224; E01225,2026-12-05,可同步,会议年份/展示类型规范
+L016,P016,1.2.1 Prompt Learning Strategies,101,论文链接,http://arxiv.org/abs/2312.02918,https://openaccess.thecvf.com/content/CVPR2024/html/Ai_Multimodal_Prompt_Perceiver_Empower_Adaptiveness_Generalizability_and_Fidelity_for_All-in-One_CVPR_2024_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01224; E01225,2026-12-05,可同步,字段修正
+L018,P018,1.2.1 Prompt Learning Strategies,103,Venue,arXiv,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E00469; E00470; E00471; E00472,2026-12-05,可同步,真实 Venue 升级/更正
+L018,P018,1.2.1 Prompt Learning Strategies,103,论文链接,http://arxiv.org/abs/2411.11927,https://openaccess.thecvf.com/content/CVPR2025/html/Cao_FLAME_Frozen_Large_Language_Models_Enable_Data-Efficient_Language-Image_Pre-training_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00469; E00470; E00471; E00472,2026-12-05,可同步,字段修正
+L019,P019,1.2.1 Prompt Learning Strategies,104,Venue,AAAI,AAAI 2025,已匹配官方出版记录；不以作者接收声明替代,E01219; E01220; E01221; E01222; E01223,2026-12-05,可同步,会议年份/展示类型规范
+L019,P019,1.2.1 Prompt Learning Strategies,104,论文链接,https://arxiv.org/abs/2412.07149,https://doi.org/10.1609/aaai.v39i7.32832,正式出版入口；原 arXiv 链接保留为最早日期证据,E01219; E01220; E01221; E01222; E01223,2026-12-05,可同步,字段修正
+L020,P020,1.2.1 Prompt Learning Strategies,105,Venue,ICCV,ICCV 2025,已匹配官方出版记录；不以作者接收声明替代,E01215; E01216; E01217; E01218,2026-12-05,可同步,会议年份/展示类型规范
+L020,P020,1.2.1 Prompt Learning Strategies,105,论文链接,https://arxiv.org/abs/2509.03803,https://openaccess.thecvf.com/content/ICCV2025/html/Gao_Causality-guided_Prompt_Learning_for_Vision-language_Models_via_Visual_Granulation_ICCV_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01215; E01216; E01217; E01218,2026-12-05,可同步,字段修正
+L022,P022,1.2.2 Instruction Tuning for Restoration,112,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01211; E01212; E01213; E01214,2026-12-05,可同步,会议年份/展示类型规范
+L022,P022,1.2.2 Instruction Tuning for Restoration,112,论文链接,https://arxiv.org/abs/2311.06783,https://openaccess.thecvf.com/content/CVPR2024/html/Wu_Q-Instruct_Improving_Low-level_Visual_Abilities_for_Multi-modality_Foundation_Models_CVPR_2024_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01211; E01212; E01213; E01214,2026-12-05,可同步,字段修正
+L023,P023,1.2.2 Instruction Tuning for Restoration,113,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00463; E00464; E00465,2026-12-05,可同步,真实 Venue 升级/更正
+L023,P023,1.2.2 Instruction Tuning for Restoration,113,论文链接,https://arxiv.org/abs/2504.04903,https://doi.org/10.1007/978-3-032-37041-9_22,正式出版入口；原 arXiv 链接保留为最早日期证据,E00463; E00464; E00465,2026-12-05,可同步,字段修正
+L024,P024,1.3.1 Tokenizer–Decoder Framework,121,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01206; E01207; E01208; E01209; E01210,2026-12-05,可同步,会议年份/展示类型规范
+L024,P024,1.3.1 Tokenizer–Decoder Framework,121,论文链接,https://openaccess.thecvf.com/content/CVPR2024/papers/Xiao_Florence-2_Advancing_a_Unified_Representation_for_a_Variety_of_Vision_CVPR_2024_paper.pdf,https://openaccess.thecvf.com/content/CVPR2024/html/Xiao_Florence-2_Advancing_a_Unified_Representation_for_a_Variety_of_Vision_CVPR_2024_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01206; E01207; E01208; E01209; E01210,2026-12-05,可同步,字段修正
+L025,P025,1.3.1 Tokenizer–Decoder Framework,122,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01201; E01202; E01203; E01204; E01205,2026-12-05,可同步,会议年份/展示类型规范
+L025,P025,1.3.1 Tokenizer–Decoder Framework,122,论文链接,https://openaccess.thecvf.com/content/CVPR2024/papers/Lai_LISA_Reasoning_Segmentation_via_Large_Language_Model_CVPR_2024_paper.pdf,https://openaccess.thecvf.com/content/CVPR2024/html/Lai_LISA_Reasoning_Segmentation_via_Large_Language_Model_CVPR_2024_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01201; E01202; E01203; E01204; E01205,2026-12-05,可同步,字段修正
+L026,P026,1.3.1 Tokenizer–Decoder Framework,123,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01196; E01197; E01198; E01199; E01200,2026-12-05,可同步,会议年份/展示类型规范
+L027,P027,1.3.1 Tokenizer–Decoder Framework,124,Venue,ICCV,ICCV 2025,已匹配官方出版记录；不以作者接收声明替代,E01191; E01192; E01193; E01194; E01195,2026-12-05,可同步,会议年份/展示类型规范
+L028,P028,1.3.1 Tokenizer–Decoder Framework,125,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00460; E00461; E00462,2026-12-05,可同步,真实 Venue 升级/更正
+L028,P028,1.3.1 Tokenizer–Decoder Framework,125,论文链接,http://arxiv.org/abs/2503.06764,https://iclr.cc/virtual/2026/poster/10010046,正式出版入口；原 arXiv 链接保留为最早日期证据,E00460; E00461; E00462,2026-12-05,可同步,字段修正
+L029,P029,1.3.1 Tokenizer–Decoder Framework,126,Venue,ICCV,ICCV 2025,已匹配官方出版记录；不以作者接收声明替代,E01187; E01188; E01189; E01190,2026-12-05,可同步,会议年份/展示类型规范
+L029,P029,1.3.1 Tokenizer–Decoder Framework,126,论文链接,https://arxiv.org/abs/2507.20291,https://openaccess.thecvf.com/content/ICCV2025/html/Yi_Fine-structure_Preserved_Real-world_Image_Super-resolution_via_Transfer_VAE_Training_ICCV_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01187; E01188; E01189; E01190,2026-12-05,可同步,字段修正
+L030,P030,1.3.1 Tokenizer–Decoder Framework,127,Venue,ICML,ICML 2026,已匹配官方出版记录；不以作者接收声明替代,E01183; E01184; E01185; E01186,2026-12-05,可同步,会议年份/展示类型规范
+L030,P030,1.3.1 Tokenizer–Decoder Framework,127,论文链接,https://arxiv.org/abs/2606.08063,https://icml.cc/virtual/2026/poster/64986,正式出版入口；原 arXiv 链接保留为最早日期证据,E01183; E01184; E01185; E01186,2026-12-05,可同步,字段修正
+L031,P031,1.4.1 LoRA & Adapter Integration,135,Venue,CVPR,CVPR 2023,已匹配官方出版记录；不以作者接收声明替代,E01178; E01179; E01180; E01181; E01182,2026-12-05,可同步,会议年份/展示类型规范
+L032,P032,1.4.1 LoRA & Adapter Integration,136,Venue,NeurIPS,NEURIPS 2024,已匹配官方出版记录；不以作者接收声明替代,E01173; E01174; E01175; E01176; E01177,2026-12-05,可同步,会议年份/展示类型规范
+L032,P032,1.4.1 LoRA & Adapter Integration,136,论文链接,https://arxiv.org/abs/2406.08177,https://neurips.cc/virtual/2024/poster/95036,正式出版入口；原 arXiv 链接保留为最早日期证据,E01173; E01174; E01175; E01176; E01177,2026-12-05,可同步,字段修正
+L034,P034,1.4.1 LoRA & Adapter Integration,138,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E01169; E01170; E01171; E01172,2026-12-05,可同步,会议年份/展示类型规范
+L034,P034,1.4.1 LoRA & Adapter Integration,138,论文链接,https://arxiv.org/abs/2411.18263,https://openaccess.thecvf.com/content/CVPR2025/html/Dong_TSD-SR_One-Step_Diffusion_with_Target_Score_Distillation_for_Real-World_Image_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01169; E01170; E01171; E01172,2026-12-05,可同步,字段修正
+L035,P035,1.4.1 LoRA & Adapter Integration,139,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E01167; E01168,2026-12-05,可同步,会议年份/展示类型规范
+L035,P035,1.4.1 LoRA & Adapter Integration,139,论文链接,http://arxiv.org/abs/2504.15159,https://openaccess.thecvf.com/content/CVPR2025/html/Deng_Acquire_and_then_Adapt_Squeezing_out_Text-to-Image_Model_for_Image_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01167; E01168,2026-12-05,可同步,字段修正
+L038,P038,1.4.1 LoRA & Adapter Integration,142,题名,BIR-Adapter: A Low-Complexity Diffusion Model Adapter for Blind Image Restoration,BIR-Adapter: A parameter-efficient diffusion adapter for blind image restoration,官方/同 arXiv 编号最新题名,E00451; E00452,2026-12-05,可同步,字段修正
+L038,P038,1.4.1 LoRA & Adapter Integration,142,Venue,arXiv,Pattern Recognition,已匹配官方出版记录；不以作者接收声明替代,E00451; E00452,2026-12-05,可同步,真实 Venue 升级/更正
+L038,P038,1.4.1 LoRA & Adapter Integration,142,论文链接,https://arxiv.org/abs/2509.06904,https://doi.org/10.1016/j.patcog.2026.113824,正式出版入口；原 arXiv 链接保留为最早日期证据,E00451; E00452,2026-12-05,可同步,字段修正
+L039,P039,1.4.1 LoRA & Adapter Integration,143,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00447; E00448; E00449; E00450,2026-12-05,可同步,真实 Venue 升级/更正
+L039,P039,1.4.1 LoRA & Adapter Integration,143,论文链接,https://arxiv.org/abs/2511.17138,https://openaccess.thecvf.com/content/CVPR2026/html/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00447; E00448; E00449; E00450,2026-12-05,可同步,字段修正
+L040,P040,1.4.2 Freezing Strategies,149,Venue,ICML,ICML 2023,已匹配官方出版记录；不以作者接收声明替代,E01163; E01164; E01165; E01166,2026-12-05,可同步,会议年份/展示类型规范
+L040,P040,1.4.2 Freezing Strategies,149,论文链接,https://arxiv.org/abs/2301.13823,https://icml.cc/virtual/2023/poster/24921,正式出版入口；原 arXiv 链接保留为最早日期证据,E01163; E01164; E01165; E01166,2026-12-05,可同步,字段修正
+L043,P043,1.4.2 Freezing Strategies,152,Venue,ICLR,ICLR 2024,已匹配官方出版记录；不以作者接收声明替代,E01154; E01155; E01156; E01157; E01158; E01159,2026-12-05,可同步,会议年份/展示类型规范
+L043,P043,1.4.2 Freezing Strategies,152,论文链接,https://openreview.net/forum?id=t0FI3Q66K5,https://proceedings.iclr.cc/paper_files/paper/2024/hash/03cd3cf3f74d4f9ce5958de269960884-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01154; E01155; E01156; E01157; E01158; E01159,2026-12-05,可同步,字段修正
+L045,P045,2.1.1 Text-Conditioned Injection,165,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E01147; E01148; E01149; E01150,2026-12-05,可同步,会议年份/展示类型规范
+L045,P045,2.1.1 Text-Conditioned Injection,165,论文链接,https://arxiv.org/abs/2308.14469,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1705_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E01147; E01148; E01149; E01150,2026-12-05,可同步,字段修正
+L046,P046,2.1.1 Text-Conditioned Injection,166,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01142; E01143; E01144; E01145; E01146,2026-12-05,可同步,会议年份/展示类型规范
+L047,P047,2.1.1 Text-Conditioned Injection,167,Venue,EAAI,Engineering Applications of Artificial Intelligence,已匹配官方出版记录；不以作者接收声明替代,E01138; E01139; E01140; E01141,2026-12-05,可同步,刊名缩写展开
+L047,P047,2.1.1 Text-Conditioned Injection,167,论文链接,https://arxiv.org/abs/2312.06162,https://doi.org/10.1016/j.engappai.2025.110981,正式出版入口；原 arXiv 链接保留为最早日期证据,E01138; E01139; E01140; E01141,2026-12-05,可同步,字段修正
+L048,P048,2.1.1 Text-Conditioned Injection,168,Venue,TOMM,"ACM Transactions on Multimedia Computing, Communications, and Applications",已匹配官方出版记录；不以作者接收声明替代,E01134; E01135; E01136; E01137,2026-12-05,可同步,真实 Venue 升级/更正
+L048,P048,2.1.1 Text-Conditioned Injection,168,论文链接,https://arxiv.org/abs/2401.03788,https://doi.org/10.1145/3764933,正式出版入口；原 arXiv 链接保留为最早日期证据,E01134; E01135; E01136; E01137,2026-12-05,可同步,字段修正
+L049,P049,2.1.1 Text-Conditioned Injection,169,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01130; E01131; E01132; E01133,2026-12-05,可同步,会议年份/展示类型规范
+L049,P049,2.1.1 Text-Conditioned Injection,169,论文链接,https://arxiv.org/abs/2401.13627,https://openaccess.thecvf.com/content/CVPR2024/html/Yu_Scaling_Up_to_Excellence_Practicing_Model_Scaling_for_Photo-Realistic_Image_CVPR_2024_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01130; E01131; E01132; E01133,2026-12-05,可同步,字段修正
+L050,P050,2.1.1 Text-Conditioned Injection,170,Venue,ICML,ICML 2024,已匹配官方出版记录；不以作者接收声明替代,E01126; E01127; E01128; E01129,2026-12-05,可同步,会议年份/展示类型规范
+L050,P050,2.1.1 Text-Conditioned Injection,170,论文链接,https://arxiv.org/abs/2402.02235,https://icml.cc/virtual/2024/poster/33477,正式出版入口；原 arXiv 链接保留为最早日期证据,E01126; E01127; E01128; E01129,2026-12-05,可同步,字段修正
+L051,P051,2.1.1 Text-Conditioned Injection,171,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01121; E01122; E01123; E01124; E01125,2026-12-05,可同步,会议年份/展示类型规范
+L052,P052,2.1.1 Text-Conditioned Injection,172,Venue,TMM,IEEE Transactions on Multimedia,已匹配官方出版记录；不以作者接收声明替代,E01117; E01118; E01119; E01120,2026-12-05,可同步,刊名缩写展开
+L052,P052,2.1.1 Text-Conditioned Injection,172,论文链接,https://doi.org/10.1109/TMM.2024.3382484,https://doi.org/10.1109/tmm.2024.3382484,正式出版入口；原 arXiv 链接保留为最早日期证据,E01117; E01118; E01119; E01120,2026-12-05,可同步,字段修正
+L053,P053,2.1.1 Text-Conditioned Injection,173,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01112; E01113; E01114; E01115; E01116,2026-12-05,可同步,会议年份/展示类型规范
+L054,P054,2.1.1 Text-Conditioned Injection,174,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E01108; E01109; E01110; E01111,2026-12-05,可同步,会议年份/展示类型规范
+L054,P054,2.1.1 Text-Conditioned Injection,174,论文链接,https://arxiv.org/abs/2403.05049,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1755_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E01108; E01109; E01110; E01111,2026-12-05,可同步,字段修正
+L057,P057,2.1.1 Text-Conditioned Injection,177,Venue,TCSVT,IEEE Transactions on Circuits and Systems for Video Technology,已匹配官方出版记录；不以作者接收声明替代,E01100; E01101; E01102; E01103,2026-12-05,可同步,刊名缩写展开
+L057,P057,2.1.1 Text-Conditioned Injection,177,论文链接,https://arxiv.org/abs/2407.03635,https://doi.org/10.1109/tcsvt.2025.3538772,正式出版入口；原 arXiv 链接保留为最早日期证据,E01100; E01101; E01102; E01103,2026-12-05,可同步,字段修正
+L060,P060,2.1.1 Text-Conditioned Injection,180,Venue,Front. Neurorobot.,Frontiers in Neurorobotics,已匹配官方出版记录；不以作者接收声明替代,E01095; E01096,2026-12-05,可同步,真实 Venue 升级/更正
+L061,P061,2.1.1 Text-Conditioned Injection,181,预印本平台,arXiv,Research Square,DOI 注册类型 posted-content；Research Square 预印本，不是正式发表,E00439; E00440; E00441; E00442,2026-12-05,可同步,字段修正
+L062,P062,2.1.1 Text-Conditioned Injection,182,Venue,arXiv,Pattern Recognition,已匹配官方出版记录；不以作者接收声明替代,E00435; E00436; E00437; E00438,2026-12-05,可同步,真实 Venue 升级/更正
+L062,P062,2.1.1 Text-Conditioned Injection,182,论文链接,https://arxiv.org/abs/2412.14630,https://doi.org/10.1016/j.patcog.2025.112073,正式出版入口；原 arXiv 链接保留为最早日期证据,E00435; E00436; E00437; E00438,2026-12-05,可同步,字段修正
+L063,P063,2.1.1 Text-Conditioned Injection,183,Venue,IJCV,International Journal of Computer Vision,已匹配官方出版记录；不以作者接收声明替代,E01090; E01091; E01092; E01093; E01094,2026-12-05,可同步,刊名缩写展开
+L064,P064,2.1.1 Text-Conditioned Injection,184,题名,MegaSR: Mining Customized Semantics and Expressive Guidance for Image Super-Resolution,MegaSR: Mining Customized Semantics and Expressive Guidance for Real-World Image Super-Resolution,官方/同 arXiv 编号最新题名,E00432; E00433; E00434,2026-12-05,可同步,字段修正
+L065,P065,2.1.1 Text-Conditioned Injection,185,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E01088; E01089,2026-12-05,可同步,会议年份/展示类型规范
+L065,P065,2.1.1 Text-Conditioned Injection,185,论文链接,https://arxiv.org/abs/2503.14503,https://openaccess.thecvf.com/content/CVPR2025/html/Mei_The_Power_of_Context_How_Multimodality_Improves_Image_Super-Resolution_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01088; E01089,2026-12-05,可同步,字段修正
+L066,P066,2.1.1 Text-Conditioned Injection,186,Venue,Neurocom,Neurocomputing,已匹配官方出版记录；不以作者接收声明替代,E01086; E01087,2026-12-05,可同步,刊名缩写展开
+L067,P067,2.1.1 Text-Conditioned Injection,187,Venue,arXiv,ACM MM 2025,已匹配官方出版记录；不以作者接收声明替代,E00428; E00429; E00430; E00431,2026-12-05,可同步,真实 Venue 升级/更正
+L067,P067,2.1.1 Text-Conditioned Injection,187,论文链接,https://arxiv.org/abs/2504.19127,https://doi.org/10.1145/3731715.3733302,正式出版入口；原 arXiv 链接保留为最早日期证据,E00428; E00429; E00430; E00431,2026-12-05,可同步,字段修正
+L070,P070,2.1.1 Text-Conditioned Injection,190,题名,A Preliminary Study for GPT-4o on Image Restoration,A Preliminary Study on GPT-Image Generation Model for Image Restoration,官方/同 arXiv 编号最新题名,E00425; E00426; E00427,2026-12-05,可同步,字段修正
+L071,P071,2.1.1 Text-Conditioned Injection,191,Venue,NeurIPS,NEURIPS 2025,已匹配官方出版记录；不以作者接收声明替代,E01076; E01077; E01078; E01079; E01080,2026-12-05,可同步,会议年份/展示类型规范
+L071,P071,2.1.1 Text-Conditioned Injection,191,论文链接,https://arxiv.org/abs/2505.18600,https://neurips.cc/virtual/2025/loc/san-diego/poster/118846,正式出版入口；原 arXiv 链接保留为最早日期证据,E01076; E01077; E01078; E01079; E01080,2026-12-05,可同步,字段修正
+L072,P072,2.1.1 Text-Conditioned Injection,192,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00420; E00421; E00422; E00423; E00424,2026-12-05,可同步,真实 Venue 升级/更正
+L072,P072,2.1.1 Text-Conditioned Injection,192,论文链接,https://arxiv.org/abs/2506.09993,https://proceedings.iclr.cc/paper_files/paper/2026/hash/6e5112eaa45f8c30b242c5f576213a92-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00420; E00421; E00422; E00423; E00424,2026-12-05,可同步,字段修正
+L073,P073,2.1.1 Text-Conditioned Injection,193,Venue,ICCV,ICCV 2025,已匹配官方出版记录；不以作者接收声明替代,E01072; E01073; E01074; E01075,2026-12-05,可同步,会议年份/展示类型规范
+L073,P073,2.1.1 Text-Conditioned Injection,193,论文链接,https://arxiv.org/abs/2507.00790,https://openaccess.thecvf.com/content/ICCV2025/html/Li_LD-RPS_Zero-Shot_Unified_Image_Restoration_via_Latent_Diffusion_Recurrent_Posterior_ICCV_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01072; E01073; E01074; E01075,2026-12-05,可同步,字段修正
+L074,P074,2.1.1 Text-Conditioned Injection,194,Venue,InfFus,Information Fusion,已匹配官方出版记录；不以作者接收声明替代,E01070; E01071,2026-12-05,可同步,刊名缩写展开
+L075,P075,2.1.1 Text-Conditioned Injection,195,Venue,SIGGRAPH Asia,ACM Transactions on Graphics,已匹配官方出版记录；不以作者接收声明替代,E01066; E01067; E01068; E01069,2026-12-05,可同步,真实 Venue 升级/更正
+L075,P075,2.1.1 Text-Conditioned Injection,195,论文链接,https://arxiv.org/abs/2507.20590,https://doi.org/10.1145/3763346,正式出版入口；原 arXiv 链接保留为最早日期证据,E01066; E01067; E01068; E01069,2026-12-05,可同步,字段修正
+L079,P079,2.1.1 Text-Conditioned Injection,199,Venue,arXiv,IEEE Transactions on Image Processing,已匹配官方出版记录；不以作者接收声明替代,E00407; E00408; E00409; E00410,2026-12-05,可同步,真实 Venue 升级/更正
+L079,P079,2.1.1 Text-Conditioned Injection,199,论文链接,https://arxiv.org/abs/2508.16881,https://doi.org/10.1109/tip.2026.3690324,正式出版入口；原 arXiv 链接保留为最早日期证据,E00407; E00408; E00409; E00410,2026-12-05,可同步,字段修正
+L081,P081,2.1.1 Text-Conditioned Injection,201,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00401; E00402; E00403; E00404; E00405,2026-12-05,可同步,真实 Venue 升级/更正
+L081,P081,2.1.1 Text-Conditioned Injection,201,论文链接,https://arxiv.org/abs/2509.22414,https://iclr.cc/virtual/2026/poster/10007207,正式出版入口；原 arXiv 链接保留为最早日期证据,E00401; E00402; E00403; E00404; E00405,2026-12-05,可同步,字段修正
+L082,P082,2.1.1 Text-Conditioned Injection,202,Venue,arXiv,Image and Vision Computing,已匹配官方出版记录；不以作者接收声明替代,E00399; E00400,2026-12-05,可同步,真实 Venue 升级/更正
+L082,P082,2.1.1 Text-Conditioned Injection,202,论文链接,https://arxiv.org/abs/2512.17292,https://doi.org/10.1016/j.imavis.2026.106091,正式出版入口；原 arXiv 链接保留为最早日期证据,E00399; E00400,2026-12-05,可同步,字段修正
+L083,P083,2.1.1 Text-Conditioned Injection,203,预印本平台,arXiv,Research Square,DOI 注册类型 posted-content；Research Square 预印本，不是正式发表,E00397; E00398,2026-12-05,可同步,字段修正
+L089,P089,2.1.1 Text-Conditioned Injection,209,Venue,TIP,IEEE Transactions on Image Processing,已匹配官方出版记录；不以作者接收声明替代,E01056; E01057; E01058; E01059,2026-12-05,可同步,刊名缩写展开
+L089,P089,2.1.1 Text-Conditioned Injection,209,论文链接,https://arxiv.org/abs/2602.23890,https://doi.org/10.1109/tip.2026.3671639,正式出版入口；原 arXiv 链接保留为最早日期证据,E01056; E01057; E01058; E01059,2026-12-05,可同步,字段修正
+L093,P093,2.1.2 Language-Driven Manipulation,218,Venue,CVPR,CVPR 2023,已匹配官方出版记录；不以作者接收声明替代,E01049; E01050; E01051; E01052,2026-12-05,可同步,会议年份/展示类型规范
+L093,P093,2.1.2 Language-Driven Manipulation,218,论文链接,https://arxiv.org/abs/2211.09800,https://openaccess.thecvf.com/content/CVPR2023/html/Brooks_InstructPix2Pix_Learning_To_Follow_Image_Editing_Instructions_CVPR_2023_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01049; E01050; E01051; E01052,2026-12-05,可同步,字段修正
+L094,P094,2.1.2 Language-Driven Manipulation,219,Venue,ICCV,ICCV 2023,已匹配官方出版记录；不以作者接收声明替代,E01045; E01046; E01047; E01048,2026-12-05,可同步,会议年份/展示类型规范
+L094,P094,2.1.2 Language-Driven Manipulation,219,论文链接,https://arxiv.org/abs/2303.09268,https://openaccess.thecvf.com/content/ICCV2023/html/Xu_StylerDALLE_Language-Guided_Style_Transfer_Using_a_Vector-Quantized_Tokenizer_of_a_ICCV_2023_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01045; E01046; E01047; E01048,2026-12-05,可同步,字段修正
+L095,P095,2.1.2 Language-Driven Manipulation,220,Venue,NeurIPS,NEURIPS 2023,已匹配官方出版记录；不以作者接收声明替代,E01040; E01041; E01042; E01043; E01044,2026-12-05,可同步,会议年份/展示类型规范
+L095,P095,2.1.2 Language-Driven Manipulation,220,论文链接,https://arxiv.org/abs/2305.15217,https://proceedings.neurips.cc/paper_files/paper/2023/hash/f3bfbd65743e60c685a3845bd61ce15f-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01040; E01041; E01042; E01043; E01044,2026-12-05,可同步,字段修正
+L096,P096,2.1.2 Language-Driven Manipulation,221,Venue,CVPR,CVPR 2023,已匹配官方出版记录；不以作者接收声明替代,E01036; E01037; E01038; E01039,2026-12-05,可同步,会议年份/展示类型规范
+L098,P098,2.1.2 Language-Driven Manipulation,223,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E01029; E01030; E01031; E01032,2026-12-05,可同步,会议年份/展示类型规范
+L098,P098,2.1.2 Language-Driven Manipulation,223,论文链接,https://arxiv.org/abs/2311.16500,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5554_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E01029; E01030; E01031; E01032,2026-12-05,可同步,字段修正
+L099,P099,2.1.2 Language-Driven Manipulation,224,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E01027; E01028,2026-12-05,可同步,会议年份/展示类型规范
+L099,P099,2.1.2 Language-Driven Manipulation,224,论文链接,https://arxiv.org/abs/2312.11595,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5700_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E01027; E01028,2026-12-05,可同步,字段修正
+L100,P100,2.1.2 Language-Driven Manipulation,225,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E01023; E01024; E01025; E01026,2026-12-05,可同步,会议年份/展示类型规范
+L100,P100,2.1.2 Language-Driven Manipulation,225,论文链接,https://arxiv.org/abs/2401.16468,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5238_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E01023; E01024; E01025; E01026,2026-12-05,可同步,字段修正
+L101,P101,2.1.2 Language-Driven Manipulation,226,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01019; E01020; E01021; E01022,2026-12-05,可同步,会议年份/展示类型规范
+L101,P101,2.1.2 Language-Driven Manipulation,226,论文链接,https://arxiv.org/abs/2403.01124,https://openaccess.thecvf.com/content/CVPR2024/html/Gandikota_Text-guided_Explorable_Image_Super-resolution_CVPR_2024_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01019; E01020; E01021; E01022,2026-12-05,可同步,字段修正
+L102,P102,2.1.2 Language-Driven Manipulation,227,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E01015; E01016; E01017; E01018,2026-12-05,可同步,会议年份/展示类型规范
+L102,P102,2.1.2 Language-Driven Manipulation,227,论文链接,https://arxiv.org/abs/2404.18212,https://openaccess.thecvf.com/content/CVPR2025/html/Wasserman_Paint_by_Inpaint_Learning_to_Add_Image_Objects_by_Removing_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01015; E01016; E01017; E01018,2026-12-05,可同步,字段修正
+L103,P103,2.1.2 Language-Driven Manipulation,228,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E01013; E01014,2026-12-05,可同步,会议年份/展示类型规范
+L106,P106,2.1.2 Language-Driven Manipulation,231,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E01009; E01010; E01011; E01012,2026-12-05,可同步,会议年份/展示类型规范
+L106,P106,2.1.2 Language-Driven Manipulation,231,论文链接,https://arxiv.org/abs/2503.18406,https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Instruct-CLIP_Improving_Instruction-Guided_Image_Editing_with_Automated_Data_Refinement_Using_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E01009; E01010; E01011; E01012,2026-12-05,可同步,字段修正
+L107,P107,2.1.2 Language-Driven Manipulation,232,Venue,ICML,ICML 2025,已匹配官方出版记录；不以作者接收声明替代,E01005; E01006; E01007; E01008,2026-12-05,可同步,会议年份/展示类型规范
+L107,P107,2.1.2 Language-Driven Manipulation,232,论文链接,https://arxiv.org/abs/2505.17649,https://icml.cc/virtual/2025/poster/45263,正式出版入口；原 arXiv 链接保留为最早日期证据,E01005; E01006; E01007; E01008,2026-12-05,可同步,字段修正
+L109,P109,2.1.2 Language-Driven Manipulation,234,Venue,arXiv,Optica,已匹配官方出版记录；不以作者接收声明替代,E00383; E00384; E00385; E00386,2026-12-05,可同步,真实 Venue 升级/更正
+L109,P109,2.1.2 Language-Driven Manipulation,234,论文链接,https://arxiv.org/abs/2509.04513,https://doi.org/10.1364/optica.579456,正式出版入口；原 arXiv 链接保留为最早日期证据,E00383; E00384; E00385; E00386,2026-12-05,可同步,字段修正
+L110,P110,2.1.2 Language-Driven Manipulation,235,Venue,NeurIPS,NEURIPS 2025,已匹配官方出版记录；不以作者接收声明替代,E01002; E01003; E01004,2026-12-05,可同步,会议年份/展示类型规范
+L110,P110,2.1.2 Language-Driven Manipulation,235,论文链接,https://arxiv.org/abs/2506.16806,https://neurips.cc/virtual/2025/loc/san-diego/poster/119062,正式出版入口；原 arXiv 链接保留为最早日期证据,E01002; E01003; E01004,2026-12-05,可同步,字段修正
+L111,P111,2.1.2 Language-Driven Manipulation,236,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00380; E00381; E00382,2026-12-05,可同步,真实 Venue 升级/更正
+L111,P111,2.1.2 Language-Driven Manipulation,236,论文链接,https://arxiv.org/abs/2509.25731,https://iclr.cc/virtual/2026/poster/10011283,正式出版入口；原 arXiv 链接保留为最早日期证据,E00380; E00381; E00382,2026-12-05,可同步,字段修正
+L112,P112,2.1.2 Language-Driven Manipulation,237,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00378; E00379,2026-12-05,可同步,真实 Venue 升级/更正
+L112,P112,2.1.2 Language-Driven Manipulation,237,论文链接,https://arxiv.org/abs/2509.26641,https://eccv.ecva.net/virtual/2026/poster/3482,正式出版入口；原 arXiv 链接保留为最早日期证据,E00378; E00379,2026-12-05,可同步,字段修正
+L113,P113,2.1.2 Language-Driven Manipulation,238,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00373; E00374; E00375; E00376; E00377,2026-12-05,可同步,真实 Venue 升级/更正
+L113,P113,2.1.2 Language-Driven Manipulation,238,论文链接,https://arxiv.org/abs/2508.15772,https://iclr.cc/virtual/2026/poster/10008288,正式出版入口；原 arXiv 链接保留为最早日期证据,E00373; E00374; E00375; E00376; E00377,2026-12-05,可同步,字段修正
+L114,P114,2.1.2 Language-Driven Manipulation,239,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00369; E00370; E00371; E00372,2026-12-05,可同步,真实 Venue 升级/更正
+L114,P114,2.1.2 Language-Driven Manipulation,239,论文链接,https://arxiv.org/abs/2510.08532,https://openaccess.thecvf.com/content/CVPR2026/html/Parihar_Kontinuous_Kontext_Continuous_Strength_Control_for_Instruction-based_Image_Editing_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00369; E00370; E00371; E00372,2026-12-05,可同步,字段修正
+L115,P115,2.1.2 Language-Driven Manipulation,240,题名,Region in Context: Text-Conditioned Image Editing with Human-Like Semantic Reasoning,Region in Context: Text-condition Image editing with Human-like semantic reasoning,官方/同 arXiv 编号最新题名,E00366; E00367; E00368,2026-12-05,可同步,字段修正
+L116,P116,2.1.2 Language-Driven Manipulation,241,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00364; E00365,2026-12-05,可同步,真实 Venue 升级/更正
+L116,P116,2.1.2 Language-Driven Manipulation,241,论文链接,https://arxiv.org/abs/2511.14183,https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniSER_A_Foundation_Model_for_Unified_Soft_Effects_Removal_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00364; E00365,2026-12-05,可同步,字段修正
+L117,P117,2.1.2 Language-Driven Manipulation,242,Venue,CVPR,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00998; E00999; E01000; E01001,2026-12-05,可同步,会议年份/展示类型规范
+L117,P117,2.1.2 Language-Driven Manipulation,242,论文链接,https://arxiv.org/abs/2512.00993,https://openaccess.thecvf.com/content/CVPR2026/html/You_PhotoFramer_Multi-modal_Image_Composition_Instruction_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00998; E00999; E01000; E01001,2026-12-05,可同步,字段修正
+L120,P120,2.1.2 Language-Driven Manipulation,245,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00995; E00996; E00997,2026-12-05,可同步,会议年份/展示类型规范
+L120,P120,2.1.2 Language-Driven Manipulation,245,论文链接,https://arxiv.org/abs/2602.07993,https://doi.org/10.1609/aaai.v40i4.37225,正式出版入口；原 arXiv 链接保留为最早日期证据,E00995; E00996; E00997,2026-12-05,可同步,字段修正
+L121,P121,2.1.2 Language-Driven Manipulation,246,题名,EditCaption: Human-Aligned Instruction Synthesis for Image Editing via Supervised Fine-Tuning and Direct Preference Optimization,EditCaption: Human-Refined SFT and HAE-DPO for Image Editing Instruction Synthesis,官方/同 arXiv 编号最新题名,E00359,2026-12-05,可同步,字段修正
+L127,P127,2.1.3 Subject-Aware Restoration,257,Venue,ICLR,ICLR 2025,已匹配官方出版记录；不以作者接收声明替代,E00992; E00993; E00994,2026-12-05,可同步,会议年份/展示类型规范
+L127,P127,2.1.3 Subject-Aware Restoration,257,论文链接,https://arxiv.org/abs/2410.04161,https://proceedings.iclr.cc/paper_files/paper/2025/hash/7ded9f389a6f9fd1ef6151bac4e7a04a-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00992; E00993; E00994,2026-12-05,可同步,字段修正
+L129,P129,2.1.3 Subject-Aware Restoration,259,Venue,arXiv,NEURIPS 2025,已匹配官方出版记录；不以作者接收声明替代,E00344; E00345; E00346; E00347; E00348,2026-12-05,可同步,真实 Venue 升级/更正
+L129,P129,2.1.3 Subject-Aware Restoration,259,论文链接,https://arxiv.org/abs/2503.24357,https://neurips.cc/virtual/2025/loc/san-diego/poster/115458,正式出版入口；原 arXiv 链接保留为最早日期证据,E00344; E00345; E00346; E00347; E00348,2026-12-05,可同步,字段修正
+L133,P133,2.1.3 Subject-Aware Restoration,263,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00986; E00987; E00988,2026-12-05,可同步,会议年份/展示类型规范
+L133,P133,2.1.3 Subject-Aware Restoration,263,论文链接,https://arxiv.org/abs/2603.12773,https://doi.org/10.1609/aaai.v40i5.37376,正式出版入口；原 arXiv 链接保留为最早日期证据,E00986; E00987; E00988,2026-12-05,可同步,字段修正
+L136,P136,2.2.1 Degradation Classification,273,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E00980; E00981; E00982; E00983; E00984,2026-12-05,可同步,会议年份/展示类型规范
+L137,P137,2.2.1 Degradation Classification,274,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E00976; E00977; E00978; E00979,2026-12-05,可同步,会议年份/展示类型规范
+L137,P137,2.2.1 Degradation Classification,274,论文链接,https://arxiv.org/abs/2310.10123,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5684_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E00976; E00977; E00978; E00979,2026-12-05,可同步,字段修正
+L138,P138,2.2.1 Degradation Classification,275,Venue,ICML,ICML 2024,已匹配官方出版记录；不以作者接收声明替代,E00972; E00973; E00974; E00975,2026-12-05,可同步,会议年份/展示类型规范
+L138,P138,2.2.1 Degradation Classification,275,论文链接,https://arxiv.org/abs/2310.10513,https://icml.cc/virtual/2024/poster/34237,正式出版入口；原 arXiv 链接保留为最早日期证据,E00972; E00973; E00974; E00975,2026-12-05,可同步,字段修正
+L139,P139,2.2.1 Degradation Classification,276,首次公开年月,2024-02,2023-10,arXiv published/v1，保留早于会议的日期,E00967; E00968; E00969; E00970; E00971,2026-12-05,可同步,字段修正
+L139,P139,2.2.1 Degradation Classification,276,Venue,ICLR,ICLR 2024,已匹配官方出版记录；不以作者接收声明替代,E00967; E00968; E00969; E00970; E00971,2026-12-05,可同步,会议年份/展示类型规范
+L139,P139,2.2.1 Degradation Classification,276,论文链接,https://arxiv.org/abs/2310.01018,https://iclr.cc/virtual/2024/poster/17626,正式出版入口；原 arXiv 链接保留为最早日期证据,E00967; E00968; E00969; E00970; E00971,2026-12-05,可同步,字段修正
+L140,P140,2.2.1 Degradation Classification,277,Venue,arXiv,Image and Vision Computing,已匹配官方出版记录；不以作者接收声明替代,E00335; E00336; E00337; E00338,2026-12-05,可同步,真实 Venue 升级/更正
+L140,P140,2.2.1 Degradation Classification,277,论文链接,https://arxiv.org/abs/2406.16477,https://doi.org/10.1016/j.imavis.2026.105978,正式出版入口；原 arXiv 链接保留为最早日期证据,E00335; E00336; E00337; E00338,2026-12-05,可同步,字段修正
+L145,P145,2.2.1 Degradation Classification,282,首次公开年月,2024-12,2024-10,arXiv published/v1，保留早于会议的日期,E00960; E00961; E00962,2026-12-05,可同步,字段修正
+L145,P145,2.2.1 Degradation Classification,282,Venue,MMAsia,MMAsia 2024,已匹配官方出版记录；不以作者接收声明替代,E00960; E00961; E00962,2026-12-05,可同步,真实 Venue 升级/更正
+L146,P146,2.2.1 Degradation Classification,283,Venue,TFS,IEEE Transactions on Fuzzy Systems,已匹配官方出版记录；不以作者接收声明替代,E00956; E00957; E00958; E00959,2026-12-05,可同步,刊名缩写展开
+L146,P146,2.2.1 Degradation Classification,283,论文链接,https://doi.org/10.1109/TFUZZ.2024.3512864,https://doi.org/10.1109/tfuzz.2024.3512864,正式出版入口；原 arXiv 链接保留为最早日期证据,E00956; E00957; E00958; E00959,2026-12-05,可同步,字段修正
+L147,P147,2.2.1 Degradation Classification,284,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E00952; E00953; E00954; E00955,2026-12-05,可同步,会议年份/展示类型规范
+L147,P147,2.2.1 Degradation Classification,284,论文链接,https://arxiv.org/abs/2503.16930,https://openaccess.thecvf.com/content/CVPR2025/html/Zeng_Vision-Language_Gradient_Descent-driven_All-in-One_Deep_Unfolding_Networks_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00952; E00953; E00954; E00955,2026-12-05,可同步,字段修正
+L149,P149,2.2.1 Degradation Classification,286,Venue,ICME,ACM MM 2025,已匹配官方出版记录；不以作者接收声明替代,E00866; E00867,2026-12-05,可同步,真实 Venue 升级/更正
+L149,P149,2.2.1 Degradation Classification,286,论文链接,https://arxiv.org/abs/2504.08219,https://doi.org/10.1109/icme59968.2025.11209564,正式出版入口；原 arXiv 链接保留为最早日期证据,E00866; E00867,2026-12-05,可同步,字段修正
+L150,P150,2.2.1 Degradation Classification,287,Venue,IVC,Image and Vision Computing,已匹配官方出版记录；不以作者接收声明替代,E00950; E00951,2026-12-05,可同步,刊名缩写展开
+L153,P153,2.2.1 Degradation Classification,290,Venue,TIP,IEEE Transactions on Image Processing,已匹配官方出版记录；不以作者接收声明替代,E00944; E00945; E00946; E00947,2026-12-05,可同步,刊名缩写展开
+L153,P153,2.2.1 Degradation Classification,290,论文链接,https://arxiv.org/abs/2506.07814,https://doi.org/10.1109/tip.2025.3638662,正式出版入口；原 arXiv 链接保留为最早日期证据,E00944; E00945; E00946; E00947,2026-12-05,可同步,字段修正
+L154,P154,2.2.1 Degradation Classification,291,Venue,Sci Rep,Scientific Reports,已匹配官方出版记录；不以作者接收声明替代,E00878; E00879,2026-12-05,可同步,刊名缩写展开
+L155,P155,2.2.1 Degradation Classification,292,Venue,arXiv,Proceedings of the AAAI Conference on Artificial Intelligence,已匹配官方出版记录；不以作者接收声明替代,E00330; E00331,2026-12-05,可同步,真实 Venue 升级/更正
+L155,P155,2.2.1 Degradation Classification,292,论文链接,https://arxiv.org/abs/2511.16024,https://ojs.aaai.org/index.php/AAAI/article/view/42469,正式出版入口；原 arXiv 链接保留为最早日期证据,E00330; E00331,2026-12-05,可同步,字段修正
+L156,P156,2.2.1 Degradation Classification,293,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00939; E00940; E00941; E00942; E00943,2026-12-05,可同步,会议年份/展示类型规范
+L156,P156,2.2.1 Degradation Classification,293,论文链接,https://arxiv.org/abs/2511.18591,https://doi.org/10.1609/aaai.v40i5.37363,正式出版入口；原 arXiv 链接保留为最早日期证据,E00939; E00940; E00941; E00942; E00943,2026-12-05,可同步,字段修正
+L159,P159,2.2.1 Degradation Classification,296,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00933; E00934; E00935; E00936; E00937,2026-12-05,可同步,会议年份/展示类型规范
+L159,P159,2.2.1 Degradation Classification,296,论文链接,https://arxiv.org/abs/2602.19828,https://doi.org/10.1609/aaai.v40i10.37814,正式出版入口；原 arXiv 链接保留为最早日期证据,E00933; E00934; E00935; E00936; E00937,2026-12-05,可同步,字段修正
+L164,P164,2.2.2 Description-based Restoration,306,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E00928; E00929; E00930; E00931; E00932,2026-12-05,可同步,会议年份/展示类型规范
+L164,P164,2.2.2 Description-based Restoration,306,论文链接,https://openaccess.thecvf.com/content/CVPR2024/papers/Yang_Language-driven_All-in-one_Adverse_Weather_Removal_CVPR_2024_paper.pdf,https://openaccess.thecvf.com/content/CVPR2024/html/Yang_Language-driven_All-in-one_Adverse_Weather_Removal_CVPR_2024_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00928; E00929; E00930; E00931; E00932,2026-12-05,可同步,字段修正
+L166,P166,2.2.2 Description-based Restoration,308,Venue,arXiv,IEEE Transactions on Circuits and Systems for Video Technology,已匹配官方出版记录；不以作者接收声明替代,E00319; E00320; E00321; E00322,2026-12-05,可同步,真实 Venue 升级/更正
+L166,P166,2.2.2 Description-based Restoration,308,论文链接,https://arxiv.org/abs/2407.03636,https://doi.org/10.1109/tcsvt.2025.3629686,正式出版入口；原 arXiv 链接保留为最早日期证据,E00319; E00320; E00321; E00322,2026-12-05,可同步,字段修正
+L168,P168,2.2.2 Description-based Restoration,310,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E00924; E00925; E00926; E00927,2026-12-05,可同步,会议年份/展示类型规范
+L168,P168,2.2.2 Description-based Restoration,310,论文链接,https://arxiv.org/abs/2407.20928,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8399_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E00924; E00925; E00926; E00927,2026-12-05,可同步,字段修正
+L169,P169,2.2.2 Description-based Restoration,311,Venue,AAAI,AAAI 2025,已匹配官方出版记录；不以作者接收声明替代,E00919; E00920; E00921; E00922; E00923,2026-12-05,可同步,会议年份/展示类型规范
+L169,P169,2.2.2 Description-based Restoration,311,论文链接,https://arxiv.org/abs/2409.00263,https://doi.org/10.1609/aaai.v39i6.32716,正式出版入口；原 arXiv 链接保留为最早日期证据,E00919; E00920; E00921; E00922; E00923,2026-12-05,可同步,字段修正
+L170,P170,2.2.2 Description-based Restoration,312,Venue,NeurIPS,NEURIPS 2024,已匹配官方出版记录；不以作者接收声明替代,E00914; E00915; E00916; E00917; E00918,2026-12-05,可同步,会议年份/展示类型规范
+L170,P170,2.2.2 Description-based Restoration,312,论文链接,https://arxiv.org/abs/2410.18666,https://proceedings.neurips.cc/paper_files/paper/2024/hash/6452474601429509f3035dc81c233226-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00914; E00915; E00916; E00917; E00918,2026-12-05,可同步,字段修正
+L171,P171,2.2.2 Description-based Restoration,313,Venue,CVIU,Computer Vision and Image Understanding,已匹配官方出版记录；不以作者接收声明替代,E00912; E00913,2026-12-05,可同步,刊名缩写展开
+L171,P171,2.2.2 Description-based Restoration,313,论文链接,https://www.sciencedirect.com/science/article/abs/pii/S1077314224003035,https://doi.org/10.1016/j.cviu.2024.104222,正式出版入口；原 arXiv 链接保留为最早日期证据,E00912; E00913,2026-12-05,可同步,字段修正
+L173,P173,2.2.2 Description-based Restoration,315,Venue,-,Applied Intelligence,已匹配官方出版记录；不以作者接收声明替代,E00906; E00907; E00908,2026-12-05,可同步,真实 Venue 升级/更正
+L173,P173,2.2.2 Description-based Restoration,315,论文链接,https://link.springer.com/article/10.1007/s10489-024-06226-y,https://doi.org/10.1007/s10489-024-06226-y,正式出版入口；原 arXiv 链接保留为最早日期证据,E00906; E00907; E00908,2026-12-05,可同步,字段修正
+L174,P174,2.2.2 Description-based Restoration,316,Venue,arXiv,NEURIPS 2025,已匹配官方出版记录；不以作者接收声明替代,E00313; E00314; E00315; E00316; E00317,2026-12-05,可同步,真实 Venue 升级/更正
+L174,P174,2.2.2 Description-based Restoration,316,论文链接,https://arxiv.org/abs/2503.23356,https://neurips.cc/virtual/2025/loc/san-diego/poster/117275,正式出版入口；原 arXiv 链接保留为最早日期证据,E00313; E00314; E00315; E00316; E00317,2026-12-05,可同步,字段修正
+L175,P175,2.2.2 Description-based Restoration,317,Venue,TIP,IEEE Transactions on Image Processing,已匹配官方出版记录；不以作者接收声明替代,E00902; E00903; E00904; E00905,2026-12-05,可同步,刊名缩写展开
+L175,P175,2.2.2 Description-based Restoration,317,论文链接,https://arxiv.org/abs/2503.09013,https://doi.org/10.1109/tip.2025.3627860,正式出版入口；原 arXiv 链接保留为最早日期证据,E00902; E00903; E00904; E00905,2026-12-05,可同步,字段修正
+L176,P176,2.2.2 Description-based Restoration,318,Venue,WACV,WACV 2026,已匹配官方出版记录；不以作者接收声明替代,E00898; E00899; E00900; E00901,2026-12-05,可同步,会议年份/展示类型规范
+L176,P176,2.2.2 Description-based Restoration,318,论文链接,https://arxiv.org/abs/2503.15868,https://openaccess.thecvf.com/content/WACV2026/html/Mandal_UniCoRN_Latent_Diffusion-based_Unified_Controllable_Image_Restoration_Network_across_Multiple_WACV_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00898; E00899; E00900; E00901,2026-12-05,可同步,字段修正
+L177,P177,2.2.2 Description-based Restoration,319,Venue,AAAI,Proceedings of the AAAI Conference on Artificial Intelligence,已匹配官方出版记录；不以作者接收声明替代,E00894; E00895; E00896; E00897,2026-12-05,可同步,真实 Venue 升级/更正
+L178,P178,2.2.2 Description-based Restoration,320,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E00889; E00890; E00891; E00892; E00893,2026-12-05,可同步,会议年份/展示类型规范
+L179,P179,2.2.2 Description-based Restoration,321,Venue,ASOC,Applied Soft Computing,已匹配官方出版记录；不以作者接收声明替代,E00885; E00886; E00887; E00888,2026-12-05,可同步,刊名缩写展开
+L180,P180,2.2.2 Description-based Restoration,322,Venue,TVC,The Visual Computer,已匹配官方出版记录；不以作者接收声明替代,E00880; E00881; E00882; E00883; E00884,2026-12-05,可同步,刊名缩写展开
+L182,P182,2.2.2 Description-based Restoration,324,Venue,arXiv,Infrared Physics &amp; Technology,已匹配官方出版记录；不以作者接收声明替代,E00310; E00311,2026-12-05,可同步,真实 Venue 升级/更正
+L182,P182,2.2.2 Description-based Restoration,324,论文链接,https://arxiv.org/abs/2509.05000,https://doi.org/10.1016/j.infrared.2026.106561,正式出版入口；原 arXiv 链接保留为最早日期证据,E00310; E00311,2026-12-05,可同步,字段修正
+L186,P184,2.2.2 Description-based Restoration,328,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00873; E00874; E00875; E00876; E00877,2026-12-05,可同步,会议年份/展示类型规范
+L186,P184,2.2.2 Description-based Restoration,328,论文链接,https://arxiv.org/abs/2511.12525,https://doi.org/10.1609/aaai.v40i8.37548,正式出版入口；原 arXiv 链接保留为最早日期证据,E00873; E00874; E00875; E00876; E00877,2026-12-05,可同步,字段修正
+L187,P185,2.2.2 Description-based Restoration,329,Venue,Sci Rep,Scientific Reports,已匹配官方出版记录；不以作者接收声明替代,E00868; E00869; E00870; E00871; E00872,2026-12-05,可同步,刊名缩写展开
+L188,P186,2.2.2 Description-based Restoration,330,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00304; E00305; E00306,2026-12-05,可同步,真实 Venue 升级/更正
+L188,P186,2.2.2 Description-based Restoration,330,论文链接,https://arxiv.org/abs/2511.18164,https://doi.org/10.1007/978-3-032-37372-4_12,正式出版入口；原 arXiv 链接保留为最早日期证据,E00304; E00305; E00306,2026-12-05,可同步,字段修正
+L189,P149,2.2.2 Description-based Restoration,331,Venue,arXiv,ACM MM 2025,已匹配官方出版记录；不以作者接收声明替代,E00866; E00867,2026-12-05,可同步,真实 Venue 升级/更正
+L189,P149,2.2.2 Description-based Restoration,331,论文链接,https://arxiv.org/abs/2504.08219,https://doi.org/10.1109/icme59968.2025.11209564,正式出版入口；原 arXiv 链接保留为最早日期证据,E00866; E00867,2026-12-05,可同步,字段修正
+L190,P187,2.2.2 Description-based Restoration,332,首次公开年月,2025-11,2025-08,arXiv published/v1，保留早于会议的日期,E00302; E00303,2026-12-05,可同步,字段修正
+L190,P187,2.2.2 Description-based Restoration,332,Venue,arXiv,ICAC 2025,已匹配官方出版记录；不以作者接收声明替代,E00302; E00303,2026-12-05,可同步,真实 Venue 升级/更正
+L190,P187,2.2.2 Description-based Restoration,332,论文链接,https://arxiv.org/abs/2511.16998,https://doi.org/10.1109/icac65379.2025.11196306,正式出版入口；原 arXiv 链接保留为最早日期证据,E00302; E00303,2026-12-05,可同步,字段修正
+L191,P188,2.3.1 No-Reference Quality Assessment,340,Venue,AAAI,AAAI 2023,已匹配官方出版记录；不以作者接收声明替代,E00861; E00862; E00863; E00864; E00865,2026-12-05,可同步,会议年份/展示类型规范
+L191,P188,2.3.1 No-Reference Quality Assessment,340,论文链接,https://arxiv.org/abs/2207.12396,https://doi.org/10.1609/aaai.v37i2.25353,正式出版入口；原 arXiv 链接保留为最早日期证据,E00861; E00862; E00863; E00864; E00865,2026-12-05,可同步,字段修正
+L192,P189,2.3.1 No-Reference Quality Assessment,341,Venue,CVPR,CVPR 2023,已匹配官方出版记录；不以作者接收声明替代,E00857; E00858; E00859; E00860,2026-12-05,可同步,会议年份/展示类型规范
+L192,P189,2.3.1 No-Reference Quality Assessment,341,论文链接,https://arxiv.org/abs/2303.14968,https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_Blind_Image_Quality_Assessment_via_Vision-Language_Correspondence_A_Multitask_Learning_CVPR_2023_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00857; E00858; E00859; E00860,2026-12-05,可同步,字段修正
+L193,P190,2.3.1 No-Reference Quality Assessment,342,Venue,CVPR,CVPR 2023,已匹配官方出版记录；不以作者接收声明替代,E00853; E00854; E00855; E00856,2026-12-05,可同步,会议年份/展示类型规范
+L193,P190,2.3.1 No-Reference Quality Assessment,342,论文链接,https://arxiv.org/abs/2303.14302,https://openaccess.thecvf.com/content/CVPR2023/html/Ke_VILA_Learning_Image_Aesthetics_From_User_Comments_With_Vision-Language_Pretraining_CVPR_2023_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00853; E00854; E00855; E00856,2026-12-05,可同步,字段修正
+L194,P191,2.3.1 No-Reference Quality Assessment,343,Venue,CVPR,CVPR 2023,已匹配官方出版记录；不以作者接收声明替代,E00849; E00850; E00851; E00852,2026-12-05,可同步,会议年份/展示类型规范
+L195,P192,2.3.1 No-Reference Quality Assessment,344,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E00844; E00845; E00846; E00847; E00848,2026-12-05,可同步,会议年份/展示类型规范
+L195,P192,2.3.1 No-Reference Quality Assessment,344,论文链接,https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06356.pdf,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6356_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E00844; E00845; E00846; E00847; E00848,2026-12-05,可同步,字段修正
+L196,P193,2.3.1 No-Reference Quality Assessment,345,题名,Quality-Aware Image-Text Alignment for Opinion-Unaware Image Quality Assessment (QualiCLIP),Quality-Aware Image-Text Alignment for Opinion-Unaware Image Quality Assessment,官方/同 arXiv 编号最新题名,E00299; E00300; E00301,2026-12-05,可同步,字段修正
+L197,P194,2.3.1 No-Reference Quality Assessment,346,题名,Descriptive Image Quality Assessment in the Wild,Enhancing Descriptive Image Quality Assessment With a Large-Scale Multi-Modal Dataset,官方/同 arXiv 编号最新题名,E00295; E00296; E00297; E00298,2026-12-05,可同步,字段修正
+L197,P194,2.3.1 No-Reference Quality Assessment,346,Venue,arXiv,IEEE Transactions on Image Processing,已匹配官方出版记录；不以作者接收声明替代,E00295; E00296; E00297; E00298,2026-12-05,可同步,真实 Venue 升级/更正
+L197,P194,2.3.1 No-Reference Quality Assessment,346,论文链接,https://arxiv.org/abs/2405.18842,https://doi.org/10.1109/tip.2025.3639998,正式出版入口；原 arXiv 链接保留为最早日期证据,E00295; E00296; E00297; E00298,2026-12-05,可同步,字段修正
+L201,P198,2.3.1 No-Reference Quality Assessment,350,Venue,NeurIPS,NEURIPS 2025,已匹配官方出版记录；不以作者接收声明替代,E00836; E00837; E00838; E00839; E00840,2026-12-05,可同步,会议年份/展示类型规范
+L201,P198,2.3.1 No-Reference Quality Assessment,350,论文链接,https://arxiv.org/abs/2411.12448,https://neurips.cc/virtual/2025/loc/san-diego/poster/119033,正式出版入口；原 arXiv 链接保留为最早日期证据,E00836; E00837; E00838; E00839; E00840,2026-12-05,可同步,字段修正
+L202,P199,2.3.1 No-Reference Quality Assessment,351,Venue,AAAI,AAAI 2025,已匹配官方出版记录；不以作者接收声明替代,E00832; E00833; E00834; E00835,2026-12-05,可同步,会议年份/展示类型规范
+L202,P199,2.3.1 No-Reference Quality Assessment,351,论文链接,https://arxiv.org/abs/2411.09449,https://doi.org/10.1609/aaai.v39i6.32651,正式出版入口；原 arXiv 链接保留为最早日期证据,E00832; E00833; E00834; E00835,2026-12-05,可同步,字段修正
+L203,P200,2.3.1 No-Reference Quality Assessment,352,Venue,AAAI,AAAI 2025,已匹配官方出版记录；不以作者接收声明替代,E00827; E00828; E00829; E00830; E00831,2026-12-05,可同步,会议年份/展示类型规范
+L203,P200,2.3.1 No-Reference Quality Assessment,352,论文链接,https://arxiv.org/abs/2412.20916,https://doi.org/10.1609/aaai.v39i10.33168,正式出版入口；原 arXiv 链接保留为最早日期证据,E00827; E00828; E00829; E00830; E00831,2026-12-05,可同步,字段修正
+L204,P201,2.3.1 No-Reference Quality Assessment,353,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E00823; E00824; E00825; E00826,2026-12-05,可同步,会议年份/展示类型规范
+L204,P201,2.3.1 No-Reference Quality Assessment,353,论文链接,https://arxiv.org/abs/2501.11561,https://openaccess.thecvf.com/content/CVPR2025/html/You_Teaching_Large_Language_Models_to_Regress_Accurate_Image_Quality_Scores_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00823; E00824; E00825; E00826,2026-12-05,可同步,字段修正
+L208,P205,2.3.1 No-Reference Quality Assessment,357,Venue,TIP,IEEE Transactions on Image Processing,已匹配官方出版记录；不以作者接收声明替代,E00816; E00817; E00818; E00819,2026-12-05,可同步,刊名缩写展开
+L208,P205,2.3.1 No-Reference Quality Assessment,357,论文链接,https://arxiv.org/abs/2408.15994,https://doi.org/10.1109/tip.2025.3566300,正式出版入口；原 arXiv 链接保留为最早日期证据,E00816; E00817; E00818; E00819,2026-12-05,可同步,字段修正
+L210,P207,2.3.1 No-Reference Quality Assessment,359,Venue,NeurIPS,NEURIPS 2025,已匹配官方出版记录；不以作者接收声明替代,E00811; E00812; E00813; E00814; E00815,2026-12-05,可同步,会议年份/展示类型规范
+L210,P207,2.3.1 No-Reference Quality Assessment,359,论文链接,https://arxiv.org/abs/2505.20275,https://neurips.cc/virtual/2025/loc/san-diego/poster/121410,正式出版入口；原 arXiv 链接保留为最早日期证据,E00811; E00812; E00813; E00814; E00815,2026-12-05,可同步,字段修正
+L211,P208,2.3.1 No-Reference Quality Assessment,360,Venue,ICCV,ICCV 2025,已匹配官方出版记录；不以作者接收声明替代,E00807; E00808; E00809; E00810,2026-12-05,可同步,会议年份/展示类型规范
+L211,P208,2.3.1 No-Reference Quality Assessment,360,论文链接,https://arxiv.org/abs/2505.20405,https://openaccess.thecvf.com/content/ICCV2025/html/Baraldi_What_Changed_Detecting_and_Evaluating_Instruction-Guided_Image_Edits_with_Multimodal_ICCV_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00807; E00808; E00809; E00810,2026-12-05,可同步,字段修正
+L214,P211,2.3.1 No-Reference Quality Assessment,363,Venue,TCSVT,IEEE Transactions on Circuits and Systems for Video Technology,已匹配官方出版记录；不以作者接收声明替代,E00804; E00805,2026-12-05,可同步,刊名缩写展开
+L214,P211,2.3.1 No-Reference Quality Assessment,363,论文链接,https://arxiv.org/abs/2506.20832,https://doi.org/10.1109/tcsvt.2025.3585092,正式出版入口；原 arXiv 链接保留为最早日期证据,E00804; E00805,2026-12-05,可同步,字段修正
+L216,P213,2.3.1 No-Reference Quality Assessment,365,Venue,VisIntell,Visual Intelligence,已匹配官方出版记录；不以作者接收声明替代,E00801; E00802; E00803,2026-12-05,可同步,刊名缩写展开
+L218,P215,2.3.1 No-Reference Quality Assessment,367,Venue,arXiv,ICML 2026,已匹配官方出版记录；不以作者接收声明替代,E00275; E00276,2026-12-05,可同步,真实 Venue 升级/更正
+L218,P215,2.3.1 No-Reference Quality Assessment,367,论文链接,https://arxiv.org/abs/2508.06092,https://icml.cc/virtual/2026/poster/60488,正式出版入口；原 arXiv 链接保留为最早日期证据,E00275; E00276,2026-12-05,可同步,字段修正
+L219,P216,2.3.1 No-Reference Quality Assessment,368,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00796; E00797; E00798; E00799; E00800,2026-12-05,可同步,会议年份/展示类型规范
+L219,P216,2.3.1 No-Reference Quality Assessment,368,论文链接,https://arxiv.org/abs/2508.14475,https://doi.org/10.1609/aaai.v40i11.37846,正式出版入口；原 arXiv 链接保留为最早日期证据,E00796; E00797; E00798; E00799; E00800,2026-12-05,可同步,字段修正
+L220,P217,2.3.1 No-Reference Quality Assessment,369,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00791; E00792; E00793; E00794; E00795,2026-12-05,可同步,会议年份/展示类型规范
+L220,P217,2.3.1 No-Reference Quality Assessment,369,论文链接,https://arxiv.org/abs/2508.03763,https://doi.org/10.1609/aaai.v40i27.39387,正式出版入口；原 arXiv 链接保留为最早日期证据,E00791; E00792; E00793; E00794; E00795,2026-12-05,可同步,字段修正
+L223,P220,2.3.1 No-Reference Quality Assessment,372,题名,Describe-to-Score: Text-Guided Efficient Image Complexity Assessment,Describe-to-Score: A text-guided framework for image complexity assessment,官方/同 arXiv 编号最新题名,E00269; E00270; E00271; E00272,2026-12-05,可同步,字段修正
+L223,P220,2.3.1 No-Reference Quality Assessment,372,Venue,arXiv,Pattern Recognition,已匹配官方出版记录；不以作者接收声明替代,E00269; E00270; E00271; E00272,2026-12-05,可同步,真实 Venue 升级/更正
+L223,P220,2.3.1 No-Reference Quality Assessment,372,论文链接,https://arxiv.org/abs/2509.16609,https://doi.org/10.1016/j.patcog.2026.114549,正式出版入口；原 arXiv 链接保留为最早日期证据,E00269; E00270; E00271; E00272,2026-12-05,可同步,字段修正
+L225,P222,2.3.1 No-Reference Quality Assessment,374,Venue,WACV,WACV 2026,已匹配官方出版记录；不以作者接收声明替代,E00789; E00790,2026-12-05,可同步,会议年份/展示类型规范
+L225,P222,2.3.1 No-Reference Quality Assessment,374,论文链接,https://arxiv.org/abs/2509.17374,https://openaccess.thecvf.com/content/WACV2026/html/Yadav_Revisiting_Vision-Language_Foundations_for_No-Reference_Image_Quality_Assessment_WACV_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00789; E00790,2026-12-05,可同步,字段修正
+L226,P223,2.3.1 No-Reference Quality Assessment,375,Venue,arXiv,WACV 2026,已匹配官方出版记录；不以作者接收声明替代,E00262; E00263; E00264; E00265,2026-12-05,可同步,真实 Venue 升级/更正
+L226,P223,2.3.1 No-Reference Quality Assessment,375,论文链接,https://arxiv.org/abs/2510.03906,https://openaccess.thecvf.com/content/WACV2026W/WVAQ/html/Aryashad_From_Filters_to_VLMs_Benchmarking_Defogging_Methods_through_Object_Detection_WACVW_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00262; E00263; E00264; E00265,2026-12-05,可同步,字段修正
+L228,P225,2.3.1 No-Reference Quality Assessment,377,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00781; E00782; E00783; E00784; E00785,2026-12-05,可同步,会议年份/展示类型规范
+L228,P225,2.3.1 No-Reference Quality Assessment,377,论文链接,https://arxiv.org/abs/2601.02763,https://doi.org/10.1609/aaai.v40i15.38284,正式出版入口；原 arXiv 链接保留为最早日期证据,E00781; E00782; E00783; E00784; E00785,2026-12-05,可同步,字段修正
+L233,P230,2.3.1 No-Reference Quality Assessment,382,代码链接,-,https://github.com/AMAP-ML/Q-Hawkeye,arXiv 作者记录直接给出同篇仓库；已见实现文件/目录,E00251; E00252; E00253,2026-12-05,可同步,字段修正
+L236,P233,2.3.1 No-Reference Quality Assessment,385,Venue,arXiv,Array,已匹配官方出版记录；不以作者接收声明替代,E00243; E00244; E00245; E00246,2026-12-05,可同步,真实 Venue 升级/更正
+L236,P233,2.3.1 No-Reference Quality Assessment,385,论文链接,https://arxiv.org/abs/2602.12381,https://doi.org/10.1016/j.array.2026.101222,正式出版入口；原 arXiv 链接保留为最早日期证据,E00243; E00244; E00245; E00246,2026-12-05,可同步,字段修正
+L237,P234,2.3.1 No-Reference Quality Assessment,386,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00239; E00240; E00241; E00242,2026-12-05,可同步,真实 Venue 升级/更正
+L237,P234,2.3.1 No-Reference Quality Assessment,386,论文链接,https://arxiv.org/abs/2603.26174,https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CREval_An_Automated_Interpretable_Evaluation_for_Creative_Image_Manipulation_under_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00239; E00240; E00241; E00242,2026-12-05,可同步,字段修正
+L239,P236,2.3.1 No-Reference Quality Assessment,388,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00236; E00237,2026-12-05,可同步,真实 Venue 升级/更正
+L239,P236,2.3.1 No-Reference Quality Assessment,388,论文链接,https://arxiv.org/abs/2603.20785,https://eccv.ecva.net/virtual/2026/poster/4785,正式出版入口；原 arXiv 链接保留为最早日期证据,E00236; E00237,2026-12-05,可同步,字段修正
+L241,P238,2.3.1 No-Reference Quality Assessment,390,Venue,CVPR,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00777; E00778; E00779; E00780,2026-12-05,可同步,会议年份/展示类型规范
+L241,P238,2.3.1 No-Reference Quality Assessment,390,论文链接,https://arxiv.org/abs/2603.10578,https://openaccess.thecvf.com/content/CVPR2026/html/Li_R4-CGQA_Retrieval-based_Vision_Language_Models_for_Computer_Graphics_Image_Quality_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00777; E00778; E00779; E00780,2026-12-05,可同步,字段修正
+L242,P239,2.3.1 No-Reference Quality Assessment,391,题名,Vision-Language Models vs Human: Perceptual Image Quality Assessment,Evaluating Vision-Language Models for Image Quality Assessment using Psychophysical Data,官方/同 arXiv 编号最新题名,E00232,2026-12-05,可同步,字段修正
+L251,P247,2.3.1 No-Reference Quality Assessment,400,Venue,arXiv,2026 18th International Conference on Quality of Multimedia Experience (QoMEX),已匹配官方出版记录；不以作者接收声明替代,E00222; E00223; E00224; E00225,2026-12-05,可同步,真实 Venue 升级/更正
+L251,P247,2.3.1 No-Reference Quality Assessment,400,论文链接,https://arxiv.org/abs/2606.07938,https://doi.org/10.1109/qomex69967.2026.11618383,正式出版入口；原 arXiv 链接保留为最早日期证据,E00222; E00223; E00224; E00225,2026-12-05,可同步,字段修正
+L254,P250,2.3.1 No-Reference Quality Assessment,403,Venue,arXiv,NEURIPS 2026,已匹配官方出版记录；不以作者接收声明替代,E00211; E00212; E00213; E00214; E00215,2026-12-05,可同步,真实 Venue 升级/更正
+L254,P250,2.3.1 No-Reference Quality Assessment,403,论文链接,https://arxiv.org/abs/2606.02535,https://neurips.cc/virtual/2026/loc/sydney/poster/139208,正式出版入口；原 arXiv 链接保留为最早日期证据,E00211; E00212; E00213; E00214; E00215,2026-12-05,可同步,字段修正
+L255,P251,2.3.1 No-Reference Quality Assessment,404,Venue,arXiv,NEURIPS 2026,已匹配官方出版记录；不以作者接收声明替代,E00206; E00207; E00208; E00209; E00210,2026-12-05,可同步,真实 Venue 升级/更正
+L255,P251,2.3.1 No-Reference Quality Assessment,404,论文链接,https://arxiv.org/abs/2606.16082,https://neurips.cc/virtual/2026/loc/sydney/poster/154321,正式出版入口；原 arXiv 链接保留为最早日期证据,E00206; E00207; E00208; E00209; E00210,2026-12-05,可同步,字段修正
+L257,P253,2.3.2 Semantic Consistency Loss,411,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E00764; E00765; E00766; E00767,2026-12-05,可同步,会议年份/展示类型规范
+L259,P255,2.3.2 Semantic Consistency Loss,413,首次公开年月,2025-06,2025-04,arXiv published/v1，保留早于会议的日期,E00759; E00760; E00761; E00762; E00763,2026-12-05,可同步,字段修正
+L259,P255,2.3.2 Semantic Consistency Loss,413,Venue,PR,Pattern Recognition,已匹配官方出版记录；不以作者接收声明替代,E00759; E00760; E00761; E00762; E00763,2026-12-05,可同步,刊名缩写展开
+L260,P256,2.3.2 Semantic Consistency Loss,414,Venue,arXiv,Neurocomputing,已匹配官方出版记录；不以作者接收声明替代,E00200; E00201,2026-12-05,可同步,真实 Venue 升级/更正
+L260,P256,2.3.2 Semantic Consistency Loss,414,论文链接,https://arxiv.org/abs/2506.02605,https://doi.org/10.1016/j.neucom.2026.133066,正式出版入口；原 arXiv 链接保留为最早日期证据,E00200; E00201,2026-12-05,可同步,字段修正
+L261,P257,2.3.2 Semantic Consistency Loss,415,Venue,ICCV,ICCV 2025,已匹配官方出版记录；不以作者接收声明替代,E00755; E00756; E00757; E00758,2026-12-05,可同步,会议年份/展示类型规范
+L261,P257,2.3.2 Semantic Consistency Loss,415,论文链接,https://arxiv.org/abs/2507.08380,https://openaccess.thecvf.com/content/ICCV2025/html/Wang_From_Enhancement_to_Understanding_Build_a_Generalized_Bridge_for_Low-light_ICCV_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00755; E00756; E00757; E00758,2026-12-05,可同步,字段修正
+L263,P259,2.3.2 Semantic Consistency Loss,417,Venue,arXiv,NEURIPS 2026,已匹配官方出版记录；不以作者接收声明替代,E00194; E00195; E00196; E00197; E00198,2026-12-05,可同步,真实 Venue 升级/更正
+L263,P259,2.3.2 Semantic Consistency Loss,417,论文链接,https://arxiv.org/abs/2606.06113,https://neurips.cc/virtual/2026/loc/sydney/poster/153460,正式出版入口；原 arXiv 链接保留为最早日期证据,E00194; E00195; E00196; E00197; E00198,2026-12-05,可同步,字段修正
+L265,P261,2.3.3 Feedback Loops,424,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E00748; E00749; E00750; E00751,2026-12-05,可同步,会议年份/展示类型规范
+L265,P261,2.3.3 Feedback Loops,424,论文链接,https://arxiv.org/abs/2409.02101,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2698_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E00748; E00749; E00750; E00751,2026-12-05,可同步,字段修正
+L267,P263,2.3.3 Feedback Loops,426,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E00744; E00745; E00746; E00747,2026-12-05,可同步,会议年份/展示类型规范
+L268,P264,2.3.3 Feedback Loops,427,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00188; E00189; E00190; E00191; E00192,2026-12-05,可同步,真实 Venue 升级/更正
+L268,P264,2.3.3 Feedback Loops,427,论文链接,https://arxiv.org/abs/2509.26346,https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d68af3056842229f8b356d686aec914-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00188; E00189; E00190; E00191; E00192,2026-12-05,可同步,字段修正
+L269,P265,2.3.3 Feedback Loops,428,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00183; E00184; E00185; E00186; E00187,2026-12-05,可同步,真实 Venue 升级/更正
+L269,P265,2.3.3 Feedback Loops,428,论文链接,https://arxiv.org/abs/2509.25787,https://proceedings.iclr.cc/paper_files/paper/2026/hash/424403b4d2553f16d8ad11635a8214b3-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00183; E00184; E00185; E00186; E00187,2026-12-05,可同步,字段修正
+L270,P266,2.3.3 Feedback Loops,429,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00180; E00181; E00182,2026-12-05,可同步,真实 Venue 升级/更正
+L270,P266,2.3.3 Feedback Loops,429,论文链接,https://arxiv.org/abs/2510.14978,https://iclr.cc/virtual/2026/poster/10009797,正式出版入口；原 arXiv 链接保留为最早日期证据,E00180; E00181; E00182,2026-12-05,可同步,字段修正
+L273,P269,2.3.3 Feedback Loops,432,题名,"UARE: Unified Vision-Language Model for Image Quality Assessment, Restoration, and Enhancement","UARE: A Unified Vision-Language Model for Image Quality Assessment, Restoration, and Enhancement",官方/同 arXiv 编号最新题名,E00173; E00174; E00175; E00176,2026-12-05,可同步,字段修正
+L273,P269,2.3.3 Feedback Loops,432,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00173; E00174; E00175; E00176,2026-12-05,可同步,真实 Venue 升级/更正
+L273,P269,2.3.3 Feedback Loops,432,论文链接,https://arxiv.org/abs/2512.06750,https://openaccess.thecvf.com/content/CVPR2026/html/Li_UARE_A_Unified_Vision-Language_Model_for_Image_Quality_Assessment_Restoration_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00173; E00174; E00175; E00176,2026-12-05,可同步,字段修正
+L274,P270,2.3.3 Feedback Loops,433,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00170; E00171; E00172,2026-12-05,可同步,真实 Venue 升级/更正
+L274,P270,2.3.3 Feedback Loops,433,论文链接,https://arxiv.org/abs/2601.02918,https://doi.org/10.1007/978-3-032-37026-6_34,正式出版入口；原 arXiv 链接保留为最早日期证据,E00170; E00171; E00172,2026-12-05,可同步,字段修正
+L275,P271,2.3.3 Feedback Loops,434,Venue,IJCAI,ICML 2026,已匹配官方出版记录；不以作者接收声明替代,E00737; E00738; E00739; E00740,2026-12-05,可同步,真实 Venue 升级/更正
+L275,P271,2.3.3 Feedback Loops,434,论文链接,https://arxiv.org/abs/2602.14068,https://icml.cc/virtual/2026/poster/63440,正式出版入口；原 arXiv 链接保留为最早日期证据,E00737; E00738; E00739; E00740,2026-12-05,可同步,字段修正
+L276,P272,2.3.3 Feedback Loops,435,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00166; E00167; E00168; E00169,2026-12-05,可同步,真实 Venue 升级/更正
+L276,P272,2.3.3 Feedback Loops,435,论文链接,https://arxiv.org/abs/2603.14916,https://eccv.ecva.net/virtual/2026/poster/4044,正式出版入口；原 arXiv 链接保留为最早日期证据,E00166; E00167; E00168; E00169,2026-12-05,可同步,字段修正
+L277,P273,2.3.3 Feedback Loops,436,Venue,CVPR,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00735; E00736,2026-12-05,可同步,会议年份/展示类型规范
+L277,P273,2.3.3 Feedback Loops,436,论文链接,https://arxiv.org/abs/2604.19406,https://openaccess.thecvf.com/content/CVPR2026/html/Li_HP-Edit_A_Human-Preference_Post-Training_Framework_for_Image_Editing_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00735; E00736,2026-12-05,可同步,字段修正
+L281,P277,2.3.3 Feedback Loops,440,Venue,CVPR,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00731; E00732; E00733; E00734,2026-12-05,可同步,会议年份/展示类型规范
+L281,P277,2.3.3 Feedback Loops,440,论文链接,https://arxiv.org/abs/2605.19613,https://openaccess.thecvf.com/content/CVPR2026/html/Li_White-Balance_First_Adjust_Later_Cross-Camera_Color_Constancy_via_Vision-Language_Evaluation_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00731; E00732; E00733; E00734,2026-12-05,可同步,字段修正
+L283,P279,2.4.2 Tool Usage & Orchestration,451,Venue,IJCAI,IJCAI 2025,已匹配官方出版记录；不以作者接收声明替代,E00728; E00729; E00730,2026-12-05,可同步,会议年份/展示类型规范
+L283,P279,2.4.2 Tool Usage & Orchestration,451,论文链接,https://arxiv.org/abs/2401.03105,https://doi.org/10.24963/ijcai.2025/123,正式出版入口；原 arXiv 链接保留为最早日期证据,E00728; E00729; E00730,2026-12-05,可同步,字段修正
+L285,P281,2.4.2 Tool Usage & Orchestration,453,Venue,NeurIPS,NEURIPS 2024,已匹配官方出版记录；不以作者接收声明替代,E00722; E00723; E00724,2026-12-05,可同步,会议年份/展示类型规范
+L285,P281,2.4.2 Tool Usage & Orchestration,453,论文链接,https://arxiv.org/abs/2407.18035,https://proceedings.neurips.cc/paper_files/paper/2024/hash/c78f639424b8d89ceb4f2efbb4dfe4f4-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00722; E00723; E00724,2026-12-05,可同步,字段修正
+L286,P282,2.4.2 Tool Usage & Orchestration,454,Venue,NeurIPS,NEURIPS 2024,已匹配官方出版记录；不以作者接收声明替代,E00717; E00718; E00719; E00720; E00721,2026-12-05,可同步,会议年份/展示类型规范
+L286,P282,2.4.2 Tool Usage & Orchestration,454,论文链接,https://arxiv.org/abs/2412.19806,https://proceedings.neurips.cc/paper_files/paper/2024/hash/68bad5506f0f9eea7ae75f01ae00d5e2-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00717; E00718; E00719; E00720; E00721,2026-12-05,可同步,字段修正
+L287,P283,2.4.2 Tool Usage & Orchestration,455,Venue,ECCV,ECCV 2024,已匹配官方出版记录；不以作者接收声明替代,E00715; E00716,2026-12-05,可同步,会议年份/展示类型规范
+L287,P283,2.4.2 Tool Usage & Orchestration,455,论文链接,https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/09585.pdf,https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9585_ECCV_2024_paper.php,正式出版入口；原 arXiv 链接保留为最早日期证据,E00715; E00716,2026-12-05,可同步,字段修正
+L288,P284,2.4.2 Tool Usage & Orchestration,456,Venue,WACV,2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV),已匹配官方出版记录；不以作者接收声明替代,E00710; E00711; E00712; E00713; E00714,2026-12-05,可同步,真实 Venue 升级/更正
+L288,P284,2.4.2 Tool Usage & Orchestration,456,论文链接,https://arxiv.org/abs/2411.19050,https://doi.org/10.1109/wacv61041.2025.00592,正式出版入口；原 arXiv 链接保留为最早日期证据,E00710; E00711; E00712; E00713; E00714,2026-12-05,可同步,字段修正
+L290,P286,2.4.2 Tool Usage & Orchestration,458,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00154; E00155,2026-12-05,可同步,真实 Venue 升级/更正
+L290,P286,2.4.2 Tool Usage & Orchestration,458,论文链接,https://arxiv.org/abs/2503.10120,https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hybrid_Agents_for_Image_Restoration_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00154; E00155,2026-12-05,可同步,字段修正
+L291,P287,2.4.2 Tool Usage & Orchestration,459,Venue,arXiv,International Journal of Computer Vision,已匹配官方出版记录；不以作者接收声明替代,E00152; E00153,2026-12-05,可同步,真实 Venue 升级/更正
+L291,P287,2.4.2 Tool Usage & Orchestration,459,论文链接,https://arxiv.org/abs/2503.09403,https://doi.org/10.1007/s11263-026-02792-5,正式出版入口；原 arXiv 链接保留为最早日期证据,E00152; E00153,2026-12-05,可同步,字段修正
+L292,P288,2.4.2 Tool Usage & Orchestration,460,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E00703; E00704; E00705; E00706,2026-12-05,可同步,会议年份/展示类型规范
+L292,P288,2.4.2 Tool Usage & Orchestration,460,论文链接,https://arxiv.org/abs/2504.04158,https://openaccess.thecvf.com/content/CVPR2025/html/Lin_JarvisIR_Elevating_Autonomous_Driving_Perception_with_Intelligent_Image_Restoration_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00703; E00704; E00705; E00706,2026-12-05,可同步,字段修正
+L294,P290,2.4.2 Tool Usage & Orchestration,462,Venue,PR,Pattern Recognition,已匹配官方出版记录；不以作者接收声明替代,E00699; E00700; E00701; E00702,2026-12-05,可同步,刊名缩写展开
+L296,P292,2.4.2 Tool Usage & Orchestration,464,Venue,TOG,ACM Transactions on Graphics,已匹配官方出版记录；不以作者接收声明替代,E00695; E00696; E00697; E00698,2026-12-05,可同步,真实 Venue 升级/更正
+L296,P292,2.4.2 Tool Usage & Orchestration,464,论文链接,https://arxiv.org/abs/2505.06176,https://doi.org/10.1145/3730926,正式出版入口；原 arXiv 链接保留为最早日期证据,E00695; E00696; E00697; E00698,2026-12-05,可同步,字段修正
+L298,P294,2.4.2 Tool Usage & Orchestration,466,Venue,NeurIPS,NEURIPS 2025,已匹配官方出版记录；不以作者接收声明替代,E00690; E00691; E00692; E00693; E00694,2026-12-05,可同步,会议年份/展示类型规范
+L298,P294,2.4.2 Tool Usage & Orchestration,466,论文链接,https://arxiv.org/abs/2506.17612,https://neurips.cc/virtual/2025/loc/san-diego/poster/117513,正式出版入口；原 arXiv 链接保留为最早日期证据,E00690; E00691; E00692; E00693; E00694,2026-12-05,可同步,字段修正
+L299,P295,2.4.2 Tool Usage & Orchestration,467,题名,"EdiVal-Agent: An Object-Centric Framework for Automated, Scalable, Fine-Grained Evaluation of Multi-Turn Editing","EdiVal-Agent: An Object-Centric Framework for Automated, Fine-Grained Evaluation of Multi-Turn Editing",官方/同 arXiv 编号最新题名,E00144; E00145; E00146; E00147; E00148,2026-12-05,可同步,字段修正
+L299,P295,2.4.2 Tool Usage & Orchestration,467,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00144; E00145; E00146; E00147; E00148,2026-12-05,可同步,真实 Venue 升级/更正
+L299,P295,2.4.2 Tool Usage & Orchestration,467,论文链接,https://arxiv.org/abs/2509.13399,https://iclr.cc/virtual/2026/poster/10008872,正式出版入口；原 arXiv 链接保留为最早日期证据,E00144; E00145; E00146; E00147; E00148,2026-12-05,可同步,字段修正
+L305,P301,2.4.2 Tool Usage & Orchestration,473,题名,T2T-VICL: Unlocking the Boundaries of Cross-Task Visual In-Context Learning via Implicit Text-Driven VLMs,T2T-VICL: Cross-Task Visual In-Context Learning via Implicit Text-Driven VLMs,官方/同 arXiv 编号最新题名,E00140,2026-12-05,可同步,字段修正
+L306,P302,2.4.2 Tool Usage & Orchestration,474,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00136; E00137; E00138; E00139,2026-12-05,可同步,真实 Venue 升级/更正
+L306,P302,2.4.2 Tool Usage & Orchestration,474,论文链接,https://arxiv.org/abs/2512.16864,https://eccv.ecva.net/virtual/2026/poster/3410,正式出版入口；原 arXiv 链接保留为最早日期证据,E00136; E00137; E00138; E00139,2026-12-05,可同步,字段修正
+L309,P305,2.4.2 Tool Usage & Orchestration,477,题名,MSRAMIE: Multimodal Structured Reasoning Agent for Multi-instruction Image Editing,Improve Multi-Instruction Image Editing with Multimodal Structured Reasoning Runtime Control (MSRAMIE: Multimodal Structured Reasoning Agent for Multi-instruction Image Editing),官方/同 arXiv 编号最新题名,E00131,2026-12-05,可同步,字段修正
+L311,P307,2.4.2 Tool Usage & Orchestration,479,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00126; E00127,2026-12-05,可同步,真实 Venue 升级/更正
+L311,P307,2.4.2 Tool Usage & Orchestration,479,论文链接,https://arxiv.org/abs/2603.27742,https://eccv.ecva.net/virtual/2026/poster/5122,正式出版入口；原 arXiv 链接保留为最早日期证据,E00126; E00127,2026-12-05,可同步,字段修正
+L316,P312,2.4.2 Tool Usage & Orchestration,484,Venue,arXiv,ECCV 2026,已匹配官方出版记录；不以作者接收声明替代,E00118; E00119,2026-12-05,可同步,真实 Venue 升级/更正
+L316,P312,2.4.2 Tool Usage & Orchestration,484,论文链接,https://arxiv.org/abs/2606.28971,https://eccv.ecva.net/virtual/2026/poster/3370,正式出版入口；原 arXiv 链接保留为最早日期证据,E00118; E00119,2026-12-05,可同步,字段修正
+L318,P314,2.4.3 Iterative Refinement,491,Venue,AAAI,AAAI 2025,已匹配官方出版记录；不以作者接收声明替代,E00676; E00677; E00678; E00679; E00680,2026-12-05,可同步,会议年份/展示类型规范
+L318,P314,2.4.3 Iterative Refinement,491,论文链接,https://arxiv.org/abs/2404.18598,https://doi.org/10.1609/aaai.v39i7.32797,正式出版入口；原 arXiv 链接保留为最早日期证据,E00676; E00677; E00678; E00679; E00680,2026-12-05,可同步,字段修正
+L319,P315,2.4.3 Iterative Refinement,492,Venue,ASSETS,The 26th International ACM SIGACCESS Conference on Computers and Accessibility,已匹配官方出版记录；不以作者接收声明替代,E00674; E00675,2026-12-05,可同步,真实 Venue 升级/更正
+L319,P315,2.4.3 Iterative Refinement,492,论文链接,https://arxiv.org/abs/2408.06632,https://doi.org/10.1145/3663548.3675599,正式出版入口；原 arXiv 链接保留为最早日期证据,E00674; E00675,2026-12-05,可同步,字段修正
+L320,P316,2.4.3 Iterative Refinement,493,Venue,ICLR,ICLR 2025,已匹配官方出版记录；不以作者接收声明替代,E00669; E00670; E00671; E00672; E00673,2026-12-05,可同步,会议年份/展示类型规范
+L320,P316,2.4.3 Iterative Refinement,493,论文链接,https://arxiv.org/abs/2410.17809,https://proceedings.iclr.cc/paper_files/paper/2025/hash/921ac785fa9edc73cacaf2664f43d234-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00669; E00670; E00671; E00672; E00673,2026-12-05,可同步,字段修正
+L323,P319,2.4.3 Iterative Refinement,496,Venue,NeurIPS,NEURIPS 2025,已匹配官方出版记录；不以作者接收声明替代,E00663; E00664; E00665; E00666; E00667,2026-12-05,可同步,会议年份/展示类型规范
+L323,P319,2.4.3 Iterative Refinement,496,论文链接,https://arxiv.org/abs/2507.07105,https://neurips.cc/virtual/2025/loc/san-diego/poster/118816,正式出版入口；原 arXiv 链接保留为最早日期证据,E00663; E00664; E00665; E00666; E00667,2026-12-05,可同步,字段修正
+L327,P322,2.4.3 Iterative Refinement,500,Venue,arXiv,NEURIPS 2026,已匹配官方出版记录；不以作者接收声明替代,E00105; E00106; E00107,2026-12-05,可同步,真实 Venue 升级/更正
+L327,P322,2.4.3 Iterative Refinement,500,论文链接,https://arxiv.org/abs/2601.15356,https://neurips.cc/virtual/2026/loc/sydney/poster/150587,正式出版入口；原 arXiv 链接保留为最早日期证据,E00105; E00106; E00107,2026-12-05,可同步,字段修正
+L331,P326,3.1.1 Biomedical VLMs,515,Venue,ACL,Findings of the Association for Computational Linguistics: ACL 2024,已匹配官方出版记录；不以作者接收声明替代,E00652; E00653; E00654; E00655,2026-12-05,可同步,真实 Venue 升级/更正
+L335,P330,3.1.1 Biomedical VLMs,519,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00099; E00100; E00101; E00102,2026-12-05,可同步,真实 Venue 升级/更正
+L335,P330,3.1.1 Biomedical VLMs,519,论文链接,https://arxiv.org/abs/2602.23791,https://openaccess.thecvf.com/content/CVPR2026/html/Park_FluoCLIP_Stain-Aware_Focus_Quality_Assessment_in_Fluorescence_Microscopy_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00099; E00100; E00101; E00102,2026-12-05,可同步,字段修正
+L337,P332,3.1.2 CT and MRI,526,Venue,WACV,WACV 2024,已匹配官方出版记录；不以作者接收声明替代,E00648; E00649,2026-12-05,可同步,会议年份/展示类型规范
+L341,P336,3.1.2 CT and MRI,530,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E00643; E00644; E00645; E00646,2026-12-05,可同步,会议年份/展示类型规范
+L341,P336,3.1.2 CT and MRI,530,论文链接,https://arxiv.org/abs/2503.00908,https://openaccess.thecvf.com/content/CVPR2025/html/Yang_Patient-Level_Anatomy_Meets_Scanning-Level_Physics_Personalized_Federated_Low-Dose_CT_Denoising_CVPR_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00643; E00644; E00645; E00646,2026-12-05,可同步,字段修正
+L342,P337,3.1.2 CT and MRI,531,Venue,ICASSP,ICASSP 2025,已匹配官方出版记录；不以作者接收声明替代,E00641; E00642,2026-12-05,可同步,会议年份/展示类型规范
+L342,P337,3.1.2 CT and MRI,531,论文链接,https://doi.org/10.1109/ICASSP49660.2025.10889309,https://doi.org/10.1109/icassp49660.2025.10889309,正式出版入口；原 arXiv 链接保留为最早日期证据,E00641; E00642,2026-12-05,可同步,字段修正
+L347,P342,3.1.2 CT and MRI,536,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00084; E00085; E00086; E00087,2026-12-05,可同步,真实 Venue 升级/更正
+L347,P342,3.1.2 CT and MRI,536,论文链接,https://arxiv.org/abs/2605.16431,https://openaccess.thecvf.com/content/CVPR2026W/VISION26/html/Taifour_CT-DegradBench_A_Physics-Informed_Benchmark_for_CT_Degradation_Detection_and_Severity_CVPRW_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00084; E00085; E00086; E00087,2026-12-05,可同步,字段修正
+L349,P344,3.2.1 Spatial-domain Tasks,545,Venue,IEEE,IEEE Transactions on Geoscience and Remote Sensing,已匹配官方出版记录；不以作者接收声明替代,E00631; E00632; E00633; E00634,2026-12-05,可同步,真实 Venue 升级/更正
+L349,P344,3.2.1 Spatial-domain Tasks,545,论文链接,https://ieeexplore.ieee.org/document/10824846,https://doi.org/10.1109/tgrs.2025.3525962,正式出版入口；原 arXiv 链接保留为最早日期证据,E00631; E00632; E00633; E00634,2026-12-05,可同步,字段修正
+L350,P345,3.2.1 Spatial-domain Tasks,546,Venue,GRSL,IEEE Geoscience and Remote Sensing Letters,已匹配官方出版记录；不以作者接收声明替代,E00629; E00630,2026-12-05,可同步,刊名缩写展开
+L350,P345,3.2.1 Spatial-domain Tasks,546,论文链接,https://dblp.org/rec/journals/lgrs/WuHW25.html,https://doi.org/10.1109/lgrs.2025.3534824,正式出版入口；原 arXiv 链接保留为最早日期证据,E00629; E00630,2026-12-05,可同步,字段修正
+L351,P346,3.2.1 Spatial-domain Tasks,547,Venue,TGRS,IEEE Transactions on Geoscience and Remote Sensing,已匹配官方出版记录；不以作者接收声明替代,E00625; E00626; E00627; E00628,2026-12-05,可同步,刊名缩写展开
+L351,P346,3.2.1 Spatial-domain Tasks,547,论文链接,https://arxiv.org/abs/2505.23010,https://doi.org/10.1109/tgrs.2025.3612420,正式出版入口；原 arXiv 链接保留为最早日期证据,E00625; E00626; E00627; E00628,2026-12-05,可同步,字段修正
+L352,P347,3.2.1 Spatial-domain Tasks,548,Venue,arXiv,NEURIPS 2026,已匹配官方出版记录；不以作者接收声明替代,E00076; E00077; E00078; E00079; E00080,2026-12-05,可同步,真实 Venue 升级/更正
+L352,P347,3.2.1 Spatial-domain Tasks,548,论文链接,https://arxiv.org/abs/2605.10576,https://neurips.cc/virtual/2026/loc/sydney/poster/139610,正式出版入口；原 arXiv 链接保留为最早日期证据,E00076; E00077; E00078; E00079; E00080,2026-12-05,可同步,字段修正
+L354,P349,3.2.2 Spectral-domain Tasks,555,Venue,WHISPERS,2024 14th Workshop on Hyperspectral Imaging and Signal Processing: Evolution in Remote Sensing (WHISPERS),已匹配官方出版记录；不以作者接收声明替代,E00621; E00622; E00623; E00624,2026-12-05,可同步,真实 Venue 升级/更正
+L354,P349,3.2.2 Spectral-domain Tasks,555,论文链接,https://doi.org/10.1109/WHISPERS65427.2024.10876515,https://doi.org/10.1109/whispers65427.2024.10876515,正式出版入口；原 arXiv 链接保留为最早日期证据,E00621; E00622; E00623; E00624,2026-12-05,可同步,字段修正
+L355,P350,3.2.2 Spectral-domain Tasks,556,Venue,ICCV,ICCV 2025,已匹配官方出版记录；不以作者接收声明替代,E00616; E00617; E00618; E00619; E00620,2026-12-05,可同步,会议年份/展示类型规范
+L356,P351,3.3.1 CAD,564,Venue,CVPR,CVPR 2025,已匹配官方出版记录；不以作者接收声明替代,E00611; E00612; E00613; E00614; E00615,2026-12-05,可同步,会议年份/展示类型规范
+L357,P352,3.3.1 CAD,565,Venue,ICASSP,ICASSP 2025,已匹配官方出版记录；不以作者接收声明替代,E00609; E00610,2026-12-05,可同步,会议年份/展示类型规范
+L357,P352,3.3.1 CAD,565,论文链接,https://dblp.org/rec/conf/icassp/TangXLWG25.html,https://doi.org/10.1109/icassp49660.2025.10890248,正式出版入口；原 arXiv 链接保留为最早日期证据,E00609; E00610,2026-12-05,可同步,字段修正
+L358,P003,3.3.1 CAD,566,题名,ImageRAG: Enhancing Ultra High Resolution Remote Sensing Imagery Analysis with ImageRAG,Enhancing Ultrahigh Resolution Remote Sensing Imagery Analysis With ImageRAG: A new framework,官方/同 arXiv 编号最新题名,E00605; E00606; E00607; E00608,2026-12-05,可同步,字段修正
+L358,P003,3.3.1 CAD,566,Venue,IEEE,IEEE Geoscience and Remote Sensing Magazine,已匹配官方出版记录；不以作者接收声明替代,E00605; E00606; E00607; E00608,2026-12-05,可同步,真实 Venue 升级/更正
+L358,P003,3.3.1 CAD,566,论文链接,https://arxiv.org/abs/2411.07688,https://doi.org/10.1109/mgrs.2025.3574742,正式出版入口；原 arXiv 链接保留为最早日期证据,E00605; E00606; E00607; E00608,2026-12-05,可同步,字段修正
+L359,P353,3.3.1 CAD,567,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00600; E00601; E00602; E00603; E00604,2026-12-05,可同步,会议年份/展示类型规范
+L359,P353,3.3.1 CAD,567,论文链接,https://arxiv.org/abs/2511.13478,https://doi.org/10.1609/aaai.v40i6.42464,正式出版入口；原 arXiv 链接保留为最早日期证据,E00600; E00601; E00602; E00603; E00604,2026-12-05,可同步,字段修正
+L360,P354,3.3.1 CAD,568,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00597; E00598; E00599,2026-12-05,可同步,会议年份/展示类型规范
+L360,P354,3.3.1 CAD,568,论文链接,https://arxiv.org/abs/2512.06328,https://doi.org/10.1609/aaai.v40i8.37544,正式出版入口；原 arXiv 链接保留为最早日期证据,E00597; E00598; E00599,2026-12-05,可同步,字段修正
+L361,P355,3.3.2 Video Processing Tasks,574,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E00593; E00594; E00595; E00596,2026-12-05,可同步,会议年份/展示类型规范
+L361,P355,3.3.2 Video Processing Tasks,574,论文链接,https://arxiv.org/abs/2401.10226,https://openaccess.thecvf.com/content/CVPR2024/html/Wu_Towards_Language-Driven_Video_Inpainting_via_Multimodal_Large_Language_Models_CVPR_2024_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00593; E00594; E00595; E00596,2026-12-05,可同步,字段修正
+L362,P356,3.3.2 Video Processing Tasks,575,Venue,IJCV,International Journal of Computer Vision,已匹配官方出版记录；不以作者接收声明替代,E00591; E00592,2026-12-05,可同步,刊名缩写展开
+L363,P357,3.3.2 Video Processing Tasks,576,Venue,ACML,ACML 2024,已匹配官方出版记录；不以作者接收声明替代,E00589; E00590,2026-12-05,可同步,会议年份/展示类型规范
+L365,P359,3.3.2 Video Processing Tasks,578,题名,Towards General-Purpose Video Reconstruction through Synergy of Grid-Splicing Diffusion and Large Language Models,Toward General-Purpose Video Reconstruction Through Synergy of Grid-Splicing Diffusion and Large Language Models,官方/同 arXiv 编号最新题名,E00587; E00588,2026-12-05,可同步,字段修正
+L365,P359,3.3.2 Video Processing Tasks,578,Venue,TCSVT,IEEE Transactions on Circuits and Systems for Video Technology,已匹配官方出版记录；不以作者接收声明替代,E00587; E00588,2026-12-05,可同步,刊名缩写展开
+L365,P359,3.3.2 Video Processing Tasks,578,论文链接,https://doi.org/10.1109/TCSVT.2025.3545795,https://doi.org/10.1109/tcsvt.2025.3545795,正式出版入口；原 arXiv 链接保留为最早日期证据,E00587; E00588,2026-12-05,可同步,字段修正
+L366,P360,3.3.2 Video Processing Tasks,579,Venue,arXiv,WACV 2026,已匹配官方出版记录；不以作者接收声明替代,E00068; E00069,2026-12-05,可同步,真实 Venue 升级/更正
+L366,P360,3.3.2 Video Processing Tasks,579,论文链接,https://arxiv.org/abs/2507.14851,https://openaccess.thecvf.com/content/WACV2026/html/Janjua_Grounding_Degradations_in_Natural_Language_for_All-In-One_Video_Restoration_WACV_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00068; E00069,2026-12-05,可同步,字段修正
+L367,P361,3.3.2 Video Processing Tasks,580,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00065; E00066; E00067,2026-12-05,可同步,真实 Venue 升级/更正
+L367,P361,3.3.2 Video Processing Tasks,580,论文链接,https://arxiv.org/abs/2509.24258,https://proceedings.iclr.cc/paper_files/paper/2026/hash/0cf3e7eefb9d643e93e16ff1d94090a7-Abstract-Conference.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00065; E00066; E00067,2026-12-05,可同步,字段修正
+L369,P363,3.3.2 Video Processing Tasks,582,Venue,WACV,WACV 2026,已匹配官方出版记录；不以作者接收声明替代,E00583; E00584; E00585; E00586,2026-12-05,可同步,会议年份/展示类型规范
+L369,P363,3.3.2 Video Processing Tasks,582,论文链接,https://arxiv.org/abs/2511.18537,https://openaccess.thecvf.com/content/WACV2026/html/Varanka_Zero-Shot_Video_Deraining_with_Video_Diffusion_Models_WACV_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00583; E00584; E00585; E00586,2026-12-05,可同步,字段修正
+L370,P364,3.3.2 Video Processing Tasks,583,题名,ReViSE: Towards Reason-Informed Video Editing in Unified Models with Self-Reflective Learning,Towards Reason-Informed Video Editing in Unified Models with Self-Reflective Learning,官方/同 arXiv 编号最新题名,E00060; E00061; E00062,2026-12-05,可同步,字段修正
+L372,P366,3.3.2 Video Processing Tasks,585,题名,Video-Rate Streaming Stylization on a Vision-Aware MLLM-Conditioned Edit Diffusion: Asymmetric Batched Inference on a Distilled UNet + MLLM Text Encoder,Inverting the Streaming-Diffusion Bottleneck: Video-Rate MLLM-Conditioned Edit Diffusion on a Consumer GPU,官方/同 arXiv 编号最新题名,E00057; E00058; E00059,2026-12-05,可同步,字段修正
+L374,P368,3.3.3 3D Processing Tasks,593,Venue,arXiv,ICLR 2026,已匹配官方出版记录；不以作者接收声明替代,E00052; E00053; E00054; E00055; E00056,2026-12-05,可同步,真实 Venue 升级/更正
+L374,P368,3.3.3 3D Processing Tasks,593,论文链接,https://arxiv.org/abs/2509.25413,https://iclr.cc/virtual/2026/poster/10009767,正式出版入口；原 arXiv 链接保留为最早日期证据,E00052; E00053; E00054; E00055; E00056,2026-12-05,可同步,字段修正
+L375,P369,3.3.3 3D Processing Tasks,594,Venue,AAAI,AAAI 2026,已匹配官方出版记录；不以作者接收声明替代,E00572; E00573; E00574; E00575; E00576,2026-12-05,可同步,会议年份/展示类型规范
+L375,P369,3.3.3 3D Processing Tasks,594,论文链接,https://arxiv.org/abs/2511.12040,https://doi.org/10.1609/aaai.v40i6.42499,正式出版入口；原 arXiv 链接保留为最早日期证据,E00572; E00573; E00574; E00575; E00576,2026-12-05,可同步,字段修正
+L376,P370,3.3.3 3D Processing Tasks,595,题名,GS-Light: Training-Free Multi-View Extension of IC-Light for Textual Position-Aware Scene Relighting,Training-Free Multi-View Extension of IC-Light for Textual Position-Aware Scene Relighting,官方/同 arXiv 编号最新题名,E00051,2026-12-05,可同步,字段修正
+L377,P371,3.3.3 3D Processing Tasks,596,Venue,SIGGRAPH Asia,Proceedings of the SIGGRAPH Asia 2025 Conference Papers,已匹配官方出版记录；不以作者接收声明替代,E00568; E00569; E00570; E00571,2026-12-05,可同步,真实 Venue 升级/更正
+L377,P371,3.3.3 3D Processing Tasks,596,论文链接,https://arxiv.org/abs/2512.07807,https://doi.org/10.1145/3757377.3763973,正式出版入口；原 arXiv 链接保留为最早日期证据,E00568; E00569; E00570; E00571,2026-12-05,可同步,字段修正
+L378,P001,Related Surveys Recommended,632,Venue,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,已匹配官方出版记录；不以作者接收声明替代,E00564; E00565; E00566; E00567,2026-12-05,可同步,刊名缩写展开
+L378,P001,Related Surveys Recommended,632,论文链接,https://arxiv.org/abs/2406.11138,https://doi.org/10.1109/tpami.2025.3545047,正式出版入口；原 arXiv 链接保留为最早日期证据,E00564; E00565; E00566; E00567,2026-12-05,可同步,字段修正
+L379,P372,Related Surveys Recommended,633,题名,"A Survey on All-in-One Image Restoration: Taxonomy, Methods, and Future Directions","A Survey on All-in-One Image Restoration: Taxonomy, Evaluation and Future Trends",官方/同 arXiv 编号最新题名,E00047; E00048; E00049; E00050,2026-12-05,可同步,字段修正
+L379,P372,Related Surveys Recommended,633,Venue,arXiv,IEEE Transactions on Pattern Analysis and Machine Intelligence,已匹配官方出版记录；不以作者接收声明替代,E00047; E00048; E00049; E00050,2026-12-05,可同步,真实 Venue 升级/更正
+L379,P372,Related Surveys Recommended,633,论文链接,https://arxiv.org/abs/2410.15067,https://doi.org/10.1109/tpami.2025.3598132,正式出版入口；原 arXiv 链接保留为最早日期证据,E00047; E00048; E00049; E00050,2026-12-05,可同步,字段修正
+L380,P373,Related Surveys Recommended,634,题名,Instruction Guided Editing Controls for Images and Multimedia: A Survey in the Era of Large Language Models,Instruction-Guided Editing Controls for Images and Multimedia: A Survey in LLM era,官方/同 arXiv 编号最新题名,E00044; E00045; E00046,2026-12-05,可同步,字段修正
+L383,P376,Related Surveys Recommended,637,Venue,NSR,National Science Review,已匹配官方出版记录；不以作者接收声明替代,E00554; E00555; E00556; E00557,2026-12-05,可同步,真实 Venue 升级/更正
+L383,P376,Related Surveys Recommended,637,论文链接,https://arxiv.org/abs/2306.13549,https://doi.org/10.1093/nsr/nwae403,正式出版入口；原 arXiv 链接保留为最早日期证据,E00554; E00555; E00556; E00557,2026-12-05,可同步,字段修正
+L387,P380,Other Awesome VLM Papers,649,Venue,arXiv,ICCV 2025,已匹配官方出版记录；不以作者接收声明替代,E00038; E00039; E00040; E00041,2026-12-05,可同步,真实 Venue 升级/更正
+L387,P380,Other Awesome VLM Papers,649,论文链接,https://arxiv.org/abs/2503.14944,https://openaccess.thecvf.com/content/ICCV2025/html/Cao_MMAIF_Multi-task_and_Multi-degradation_All-in-One_for_Image_Fusion_with_Language_ICCV_2025_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00038; E00039; E00040; E00041,2026-12-05,可同步,字段修正
+L388,P381,Other Awesome VLM Papers,650,Venue,ICCV,ICCV 2023,已匹配官方出版记录；不以作者接收声明替代,E00548; E00549; E00550; E00551,2026-12-05,可同步,会议年份/展示类型规范
+L388,P381,Other Awesome VLM Papers,650,论文链接,https://arxiv.org/abs/2302.05543,https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00548; E00549; E00550; E00551,2026-12-05,可同步,字段修正
+L390,P383,Other Awesome VLM Papers,652,Venue,CVPR,CVPR 2024,已匹配官方出版记录；不以作者接收声明替代,E00541; E00542; E00543; E00544,2026-12-05,可同步,会议年份/展示类型规范
+L390,P383,Other Awesome VLM Papers,652,论文链接,https://arxiv.org/abs/2311.08046,https://openaccess.thecvf.com/content/CVPR2024/html/Jin_Chat-UniVi_Unified_Visual_Representation_Empowers_Large_Language_Models_with_Image_CVPR_2024_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00541; E00542; E00543; E00544,2026-12-05,可同步,字段修正
+L392,P385,Other Awesome VLM Papers,654,Venue,AAAI,AAAI 2024,已匹配官方出版记录；不以作者接收声明替代,E00533; E00534; E00535; E00536; E00537,2026-12-05,可同步,会议年份/展示类型规范
+L392,P385,Other Awesome VLM Papers,654,论文链接,https://arxiv.org/abs/2401.08206,https://doi.org/10.1609/aaai.v38i17.29837,正式出版入口；原 arXiv 链接保留为最早日期证据,E00533; E00534; E00535; E00536; E00537,2026-12-05,可同步,字段修正
+L393,P386,Other Awesome VLM Papers,655,Venue,arXiv,Findings of the Association for Computational Linguistics ACL 2024,已匹配官方出版记录；不以作者接收声明替代,E00033; E00034; E00035; E00036; E00037,2026-12-05,可同步,真实 Venue 升级/更正
+L393,P386,Other Awesome VLM Papers,655,论文链接,https://arxiv.org/abs/2402.11248,https://doi.org/10.18653/v1/2024.findings-acl.66,正式出版入口；原 arXiv 链接保留为最早日期证据,E00033; E00034; E00035; E00036; E00037,2026-12-05,可同步,字段修正
+L394,P387,Other Awesome VLM Papers,656,Venue,ACL,Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),已匹配官方出版记录；不以作者接收声明替代,E00528; E00529; E00530; E00531; E00532,2026-12-05,可同步,真实 Venue 升级/更正
+L396,P389,Other Awesome VLM Papers,658,Venue,NeurIPS,NEURIPS 2024,已匹配官方出版记录；不以作者接收声明替代,E00520; E00521; E00522; E00523; E00524,2026-12-05,可同步,会议年份/展示类型规范
+L396,P389,Other Awesome VLM Papers,658,论文链接,https://arxiv.org/abs/2406.19389,https://neurips.cc/virtual/2024/poster/94820,正式出版入口；原 arXiv 链接保留为最早日期证据,E00520; E00521; E00522; E00523; E00524,2026-12-05,可同步,字段修正
+L397,P390,Other Awesome VLM Papers,659,Venue,arXiv,IEEE Transactions on Circuits and Systems for Video Technology,已匹配官方出版记录；不以作者接收声明替代,E00029; E00030; E00031; E00032,2026-12-05,可同步,真实 Venue 升级/更正
+L397,P390,Other Awesome VLM Papers,659,论文链接,https://arxiv.org/abs/2407.19139,https://doi.org/10.1109/tcsvt.2024.3516074,正式出版入口；原 arXiv 链接保留为最早日期证据,E00029; E00030; E00031; E00032,2026-12-05,可同步,字段修正
+L400,P393,Other Awesome VLM Papers,662,Venue,EMNLP,Findings of the Association for Computational Linguistics: EMNLP 2025,已匹配官方出版记录；不以作者接收声明替代,E00509; E00510; E00511; E00512; E00513,2026-12-05,可同步,真实 Venue 升级/更正
+L400,P393,Other Awesome VLM Papers,662,论文链接,https://arxiv.org/abs/2411.19930,https://doi.org/10.18653/v1/2025.findings-emnlp.17,正式出版入口；原 arXiv 链接保留为最早日期证据,E00509; E00510; E00511; E00512; E00513,2026-12-05,可同步,字段修正
+L401,P394,Other Awesome VLM Papers,663,题名,ForgeryGPT: Multimodal Large Language Model For Explainable Image Forgery Detection and Localization,ForgeryGPT: A Multimodal LLM for Interpretable Image Forgery Detection and Localization,官方/同 arXiv 编号最新题名,E00028,2026-12-05,可同步,字段修正
+L402,P395,Other Awesome VLM Papers,664,Venue,SPL,IEEE Signal Processing Letters,已匹配官方出版记录；不以作者接收声明替代,E00507; E00508,2026-12-05,可同步,刊名缩写展开
+L402,P395,Other Awesome VLM Papers,664,论文链接,https://doi.org/10.1109/LSP.2025.3540371,https://doi.org/10.1109/lsp.2025.3540371,正式出版入口；原 arXiv 链接保留为最早日期证据,E00507; E00508,2026-12-05,可同步,字段修正
+L403,P396,Other Awesome VLM Papers,665,Venue,arXiv,Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing,已匹配官方出版记录；不以作者接收声明替代,E00023; E00024; E00025; E00026; E00027,2026-12-05,可同步,真实 Venue 升级/更正
+L403,P396,Other Awesome VLM Papers,665,论文链接,https://arxiv.org/abs/2503.02519,https://doi.org/10.18653/v1/2025.emnlp-main.892,正式出版入口；原 arXiv 链接保留为最早日期证据,E00023; E00024; E00025; E00026; E00027,2026-12-05,可同步,字段修正
+L405,P398,Other Awesome VLM Papers,667,Venue,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,已匹配官方出版记录；不以作者接收声明替代,E00502; E00503; E00504; E00505,2026-12-05,可同步,刊名缩写展开
+L405,P398,Other Awesome VLM Papers,667,论文链接,https://doi.org/10.1109/TPAMI.2025.3568433,https://doi.org/10.1109/tpami.2025.3568433,正式出版入口；原 arXiv 链接保留为最早日期证据,E00502; E00503; E00504; E00505,2026-12-05,可同步,字段修正
+L407,P400,Other Awesome VLM Papers,669,Venue,SPL,IEEE Signal Processing Letters,已匹配官方出版记录；不以作者接收声明替代,E00500; E00501,2026-12-05,可同步,刊名缩写展开
+L407,P400,Other Awesome VLM Papers,669,论文链接,https://doi.org/10.1109/LSP.2025.3578250,https://doi.org/10.1109/lsp.2025.3578250,正式出版入口；原 arXiv 链接保留为最早日期证据,E00500; E00501,2026-12-05,可同步,字段修正
+L408,P401,Other Awesome VLM Papers,670,Venue,arXiv,CVPR 2026,已匹配官方出版记录；不以作者接收声明替代,E00020; E00021,2026-12-05,可同步,真实 Venue 升级/更正
+L408,P401,Other Awesome VLM Papers,670,论文链接,https://arxiv.org/abs/2507.23685,https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_UniLDiff_Unlocking_the_Power_of_Diffusion_Priors_for_All-in-One_Image_CVPR_2026_paper.html,正式出版入口；原 arXiv 链接保留为最早日期证据,E00020; E00021,2026-12-05,可同步,字段修正
+L411,P404,Other Awesome VLM Papers,673,Venue,arXiv,2026 IEEE 16th Annual Computing and Communication Workshop and Conference (CCWC),已匹配官方出版记录；不以作者接收声明替代,E00014; E00015,2026-12-05,可同步,真实 Venue 升级/更正
+L411,P404,Other Awesome VLM Papers,673,论文链接,https://arxiv.org/abs/2509.12492,https://doi.org/10.1109/ccwc67433.2026.11393772,正式出版入口；原 arXiv 链接保留为最早日期证据,E00014; E00015,2026-12-05,可同步,字段修正
+L412,P405,Other Awesome VLM Papers,674,论文链接,https://doi.org/10.33851/JMIS.2025.12.3.87,https://doi.org/10.33851/jmis.2025.12.3.87,正式出版入口；原 arXiv 链接保留为最早日期证据,E00497; E00498; E00499,2026-12-05,可同步,字段修正
+L413,P406,Other Awesome VLM Papers,675,Venue,arXiv,IEEE Transactions on Intelligent Transportation Systems,已匹配官方出版记录；不以作者接收声明替代,E00010; E00011; E00012; E00013,2026-12-05,可同步,真实 Venue 升级/更正
+L413,P406,Other Awesome VLM Papers,675,论文链接,https://arxiv.org/abs/2510.09228,https://doi.org/10.1109/tits.2026.3681601,正式出版入口；原 arXiv 链接保留为最早日期证据,E00010; E00011; E00012; E00013,2026-12-05,可同步,字段修正

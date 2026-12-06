@@ -1,5 +1,5 @@
 {
-  "current_scope": "原标 arXiv 的区间发表与当前配套代码",
+  "current_scope": "原有条目截至核验日的正式发表与配套代码；发表日期无下限",
   "source_commit": "8d1421e",
   "input_exact_rows": 419,
   "unique_ids": 411,
@@ -14,32 +14,30 @@
     "papers": 411,
     "arxiv_positions": 203,
     "arxiv_papers": 199,
-    "changes": 52,
-    "changed_positions": 45,
+    "changes": 123,
+    "changed_positions": 108,
     "fields": {
-      "Venue": 26,
+      "Venue": 97,
       "代码链接": 26
     },
     "change_types": {
-      "更新后正式发表": 26,
+      "补正式发表 Venue": 97,
       "补官方项目仓（源码待发布）": 1,
       "补公开代码": 24,
       "定位综述配套仓": 1
     },
     "publication": {
       "保留已有 Venue": 216,
-      "已查正式版在上次更新前": 57,
-      "区间内正式发表": 26,
-      "待确认区间内正式发表": 112,
-      "正式发表；区间待确认": 3,
-      "会议录用；论文集公开日期待确认": 5
+      "已核实正式发表": 97,
+      "正式发表待确认": 101,
+      "已核实录用；正式论文集待确认": 5
     },
     "code": {
       "公开说明或素材；未见实现": 34,
-      "可见公开实现": 192,
+      "可见公开实现": 193,
       "官方项目仓公开；作者说明源码待发布": 1,
       "未核实公开实现": 129,
-      "可见实现；论文关联待确认": 19,
+      "可见实现；论文关联待确认": 18,
       "仓库公开；实现范围待确认": 29,
       "模型与模型卡已公开": 1,
       "原路径返回 404；现址待确认": 2,
@@ -50,17 +48,19 @@
       "综述配套资源已公开": 1,
       "数据集已公开": 1
     },
-    "evidence": 1753
+    "evidence": 1823,
+    "publication_lower_bound": null
   },
   "all_checks_passed": true,
   "saved_workbook": {
     "sheets": 5,
     "data_sheets_equal_json": true,
     "filterable_tables": 5,
-    "native_hyperlinks": 4251,
+    "native_hyperlinks": 4321,
     "freeze_panes_verified": true,
     "csv_equal_json": true,
     "original_fields_equal_input": true,
     "action_evidence_checked": true
-  }
+  },
+  "all_dates_crossref_success": 199
 }

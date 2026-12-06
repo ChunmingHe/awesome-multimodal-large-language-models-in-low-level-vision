@@ -1,53 +1,124 @@
 ﻿位置号,篇号,章节,README行,字段,旧值,新值,依据,证据编号,核验日期,执行状态,修改类型
-L007,P007,1.1.1 Resolution Scaling,80,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01264,2026-12-05,已写入本分支 README,更新后正式发表
+L005,P005,1.1.1 Resolution Scaling,78,Venue,arXiv,ICLR,ICLR 2026。正式题名 GenDR: Lighten Generative Detail Restoration；ICLR 论文集列有相同的五位作者。,E01754,2026-12-05,已写入本分支 README,补正式发表 Venue
+L006,P006,1.1.1 Resolution Scaling,79,Venue,arXiv,ICCV,ICCV 2025。核对了同篇论文的发表记录与作者。,E01755,2026-12-05,已写入本分支 README,补正式发表 Venue
+L007,P007,1.1.1 Resolution Scaling,80,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01264,2026-12-05,已写入本分支 README,补正式发表 Venue
 L007,P007,1.1.1 Resolution Scaling,80,代码链接,-,https://github.com/JunxinLu001/GLoTran/tree/main,仓库 README 引用同一 arXiv 编号 2602.21956，题名及第一作者 Junxin Lu 一致。作者说明源码和评测脚本仍在准备。,E01752; E01753,2026-12-05,已写入本分支 README,补官方项目仓（源码待发布）
+L012,P012,1.1.2 Feature Fusion,90,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01756,2026-12-05,已写入本分支 README,补正式发表 Venue
 L012,P012,1.1.2 Feature Fusion,90,代码链接,-,https://github.com/Tambe-Lab/GaussianVision,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 GS-Fitting-pipeline/compile_cuda.sh；GS-Fitting-pipeline/gaussianlig.py；GS-Fitting-pipeline/gaussianlig_sparse.py,E01271; E01272,2026-12-05,已写入本分支 README,补公开代码
 L016,P016,1.2.1 Prompt Learning Strategies,101,代码链接,-,https://github.com/hhb072/MPerceiver-Code,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 MPerceiver_Release/main.py,E01277; E01278,2026-12-05,已写入本分支 README,补公开代码
-L023,P023,1.2.2 Instruction Tuning for Restoration,113,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01289,2026-12-05,已写入本分支 README,更新后正式发表
+L018,P018,1.2.1 Prompt Learning Strategies,103,Venue,arXiv,CVPR,CVPR 2025。核对了同篇论文的发表记录与作者。,E01757,2026-12-05,已写入本分支 README,补正式发表 Venue
+L023,P023,1.2.2 Instruction Tuning for Restoration,113,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01289,2026-12-05,已写入本分支 README,补正式发表 Venue
 L023,P023,1.2.2 Instruction Tuning for Restoration,113,代码链接,-,https://github.com/Andrew0613/Lumina-Omnilv,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 demo.py；entry_point.py；grad_norm.py；imgproc.py,E01290; E01291,2026-12-05,已写入本分支 README,补公开代码
-L070,P070,2.1.1 Text-Conditioned Injection,190,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01353,2026-12-05,已写入本分支 README,更新后正式发表
-L077,P077,2.1.1 Text-Conditioned Injection,197,Venue,arXiv,TCSVT,正式期刊与作者据出版商登记；区间日期用同一正式 DOI 的 OpenAlex publication_date 交叉核对。https://api.openalex.org/works/https://doi.org/10.1109/tcsvt.2026.3710237,E01365; E01366,2026-12-05,已写入本分支 README,更新后正式发表
-L078,P078,2.1.1 Text-Conditioned Injection,198,Venue,arXiv,J. Imaging,出版商和 Crossref published-online 同为 2026-11-09，逐项核对论文题名与作者。,E01368,2026-12-05,已写入本分支 README,更新后正式发表
+L028,P028,1.3.1 Tokenizer–Decoder Framework,125,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01758,2026-12-05,已写入本分支 README,补正式发表 Venue
+L038,P038,1.4.1 LoRA & Adapter Integration,142,Venue,arXiv,PR,Pattern Recognition。核对了同篇论文的发表记录与作者。,E01759,2026-12-05,已写入本分支 README,补正式发表 Venue
+L039,P039,1.4.1 LoRA & Adapter Integration,143,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01760,2026-12-05,已写入本分支 README,补正式发表 Venue
+L061,P061,2.1.1 Text-Conditioned Injection,181,Venue,arXiv,TVC,The Visual Computer。核对了同篇论文的发表记录与作者。,E01761,2026-12-05,已写入本分支 README,补正式发表 Venue
+L062,P062,2.1.1 Text-Conditioned Injection,182,Venue,arXiv,PR,Pattern Recognition。核对了同篇论文的发表记录与作者。,E01762,2026-12-05,已写入本分支 README,补正式发表 Venue
+L067,P067,2.1.1 Text-Conditioned Injection,187,Venue,arXiv,ICMR,Proceedings of the 2025 International Conference on Multimedia Retrieval。核对了同篇论文的发表记录与作者。,E01763,2026-12-05,已写入本分支 README,补正式发表 Venue
+L070,P070,2.1.1 Text-Conditioned Injection,190,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01353,2026-12-05,已写入本分支 README,补正式发表 Venue
+L072,P072,2.1.1 Text-Conditioned Injection,192,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01764,2026-12-05,已写入本分支 README,补正式发表 Venue
+L076,P076,2.1.1 Text-Conditioned Injection,196,Venue,arXiv,CVPR Findings,2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)。IEEE 登记论文集为 CVPR Findings。,E01765,2026-12-05,已写入本分支 README,补正式发表 Venue
+L077,P077,2.1.1 Text-Conditioned Injection,197,Venue,arXiv,TCSVT,正式期刊与作者据出版商登记；区间日期用同一正式 DOI 的 OpenAlex publication_date 交叉核对。https://api.openalex.org/works/https://doi.org/10.1109/tcsvt.2026.3710237,E01365; E01366,2026-12-05,已写入本分支 README,补正式发表 Venue
+L078,P078,2.1.1 Text-Conditioned Injection,198,Venue,arXiv,J. Imaging,出版商和 Crossref published-online 同为 2026-11-09，逐项核对论文题名与作者。,E01368,2026-12-05,已写入本分支 README,补正式发表 Venue
+L079,P079,2.1.1 Text-Conditioned Injection,199,Venue,arXiv,TIP,IEEE Transactions on Image Processing。核对了同篇论文的发表记录与作者。,E01766,2026-12-05,已写入本分支 README,补正式发表 Venue
+L081,P081,2.1.1 Text-Conditioned Injection,201,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01767,2026-12-05,已写入本分支 README,补正式发表 Venue
+L082,P082,2.1.1 Text-Conditioned Injection,202,Venue,arXiv,IVC,Image and Vision Computing。核对了同篇论文的发表记录与作者。,E01768,2026-12-05,已写入本分支 README,补正式发表 Venue
+L083,P083,2.1.1 Text-Conditioned Injection,203,Venue,arXiv,SIVP,"Signal, Image and Video Processing。核对了同篇论文的发表记录与作者。",E01769,2026-12-05,已写入本分支 README,补正式发表 Venue
+L109,P109,2.1.2 Language-Driven Manipulation,234,Venue,arXiv,Optica,Optica。核对了同篇论文的发表记录与作者。,E01770,2026-12-05,已写入本分支 README,补正式发表 Venue
+L111,P111,2.1.2 Language-Driven Manipulation,236,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01771,2026-12-05,已写入本分支 README,补正式发表 Venue
 L111,P111,2.1.2 Language-Driven Manipulation,236,代码链接,-,https://github.com/alibaba/landmark-tokenized-dit,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 1_get_landmarks.py；2_landmark_predictor.py；3_lato_inference.py；sampling.py,E01404; E01405,2026-12-05,已写入本分支 README,补公开代码
-L112,P112,2.1.2 Language-Driven Manipulation,237,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01406,2026-12-05,已写入本分支 README,更新后正式发表
+L112,P112,2.1.2 Language-Driven Manipulation,237,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01406,2026-12-05,已写入本分支 README,补正式发表 Venue
+L113,P113,2.1.2 Language-Driven Manipulation,238,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01772,2026-12-05,已写入本分支 README,补正式发表 Venue
+L114,P114,2.1.2 Language-Driven Manipulation,239,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01773,2026-12-05,已写入本分支 README,补正式发表 Venue
+L116,P116,2.1.2 Language-Driven Manipulation,241,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01774,2026-12-05,已写入本分支 README,补正式发表 Venue
 L122,P122,2.1.2 Language-Driven Manipulation,247,代码链接,-,https://github.com/GeorgeMLP/sketch_edit,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 scripts/compute_fid.py；scripts/create_10percent_subset.py；scripts/evaluate.py；scripts/generate_dataset.py,E01416; E01417,2026-12-05,已写入本分支 README,补公开代码
+L129,P129,2.1.3 Subject-Aware Restoration,259,Venue,arXiv,NeurIPS,NEURIPS 2025。核对了同篇论文的发表记录与作者。,E01775,2026-12-05,已写入本分支 README,补正式发表 Venue
+L140,P140,2.2.1 Degradation Classification,277,Venue,arXiv,IVC,Image and Vision Computing。核对了同篇论文的发表记录与作者。,E01776,2026-12-05,已写入本分支 README,补正式发表 Venue
 L141,P141,2.2.1 Degradation Classification,278,代码链接,-,https://github.com/DavisWANG0/DAP-LED,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 options_lolblur.py；train_lolblur.py,E01436; E01437,2026-12-05,已写入本分支 README,补公开代码
+L144,P144,2.2.1 Degradation Classification,281,Venue,arXiv,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence。期刊更改了题名。五位作者相同，期刊摘要明确给出 AllRestorer。,E01777,2026-12-05,已写入本分支 README,补正式发表 Venue
 L145,P145,2.2.1 Degradation Classification,282,代码链接,-,https://github.com/wangzrk/LMHaze,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 preprocess_logits.py,E01438; E01439,2026-12-05,已写入本分支 README,补公开代码
-L161,P161,2.2.1 Degradation Classification,298,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01448,2026-12-05,已写入本分支 README,更新后正式发表
-L188,P186,2.2.2 Description-based Restoration,330,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026。比对作者及版本，日期取 First Online。,E01473,2026-12-05,已写入本分支 README,更新后正式发表
+L152,P152,2.2.1 Degradation Classification,289,Venue,arXiv,MIPR,2025 IEEE 8th International Conference on Multimedia Information Processing and Retrieval (MIPR)。核对了同篇论文的发表记录与作者。,E01778,2026-12-05,已写入本分支 README,补正式发表 Venue
+L155,P155,2.2.1 Degradation Classification,292,Venue,arXiv,AAAI,Proceedings of the AAAI Conference on Artificial Intelligence。核对了同篇论文的发表记录与作者。,E01779,2026-12-05,已写入本分支 README,补正式发表 Venue
+L161,P161,2.2.1 Degradation Classification,298,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01448,2026-12-05,已写入本分支 README,补正式发表 Venue
+L166,P166,2.2.2 Description-based Restoration,308,Venue,arXiv,TCSVT,IEEE Transactions on Circuits and Systems for Video Technology。核对了同篇论文的发表记录与作者。,E01780,2026-12-05,已写入本分支 README,补正式发表 Venue
+L174,P174,2.2.2 Description-based Restoration,316,Venue,arXiv,NeurIPS,NEURIPS 2025。核对了同篇论文的发表记录与作者。,E01781,2026-12-05,已写入本分支 README,补正式发表 Venue
+L182,P182,2.2.2 Description-based Restoration,324,Venue,arXiv,Infrared Physics & Technology,Infrared Physics & Technology。核对了同篇论文的发表记录与作者。,E01782,2026-12-05,已写入本分支 README,补正式发表 Venue
+L184,P183,2.2.2 Description-based Restoration,326,Venue,arXiv,Sci Rep,Scientific Reports。出版商的正式题名有调整，作者仓同时注明 Scientific Reports 和 VGDCFusion。,E01783,2026-12-05,已写入本分支 README,补正式发表 Venue
+L185,P183,2.2.2 Description-based Restoration,327,Venue,arXiv,Sci Rep,Scientific Reports。出版商的正式题名有调整，作者仓同时注明 Scientific Reports 和 VGDCFusion。,E01783,2026-12-05,已写入本分支 README,补正式发表 Venue
+L188,P186,2.2.2 Description-based Restoration,330,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026。比对作者及版本，日期取 First Online。,E01473,2026-12-05,已写入本分支 README,补正式发表 Venue
 L188,P186,2.2.2 Description-based Restoration,330,代码链接,-,https://github.com/ChunmingHe/NUN,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 clean/Train_muti.py；clean/test_ddp.py；degrade/test_mae_cod10k.py；degrade/test_mae_enhancement.py；degrade/train_un.py,E01474; E01475,2026-12-05,已写入本分支 README,补公开代码
+L189,P149,2.2.2 Description-based Restoration,331,Venue,arXiv,ICME,2025 IEEE International Conference on Multimedia and Expo (ICME)。核对了同篇论文的发表记录与作者。,E01784,2026-12-05,已写入本分支 README,补正式发表 Venue
+L190,P187,2.2.2 Description-based Restoration,332,Venue,arXiv,ICAC,2025 30th International Conference on Automation and Computing (ICAC)。核对了同篇论文的发表记录与作者。,E01785,2026-12-05,已写入本分支 README,补正式发表 Venue
+L197,P194,2.3.1 No-Reference Quality Assessment,346,Venue,arXiv,TIP,IEEE Transactions on Image Processing。核对了同篇论文的发表记录与作者。,E01786,2026-12-05,已写入本分支 README,补正式发表 Venue
+L206,P203,2.3.1 No-Reference Quality Assessment,355,Venue,arXiv,TCSVT,IEEE Transactions on Circuits and Systems for Video Technology。核对了同篇论文的发表记录与作者。,E01787,2026-12-05,已写入本分支 README,补正式发表 Venue
+L215,P212,2.3.1 No-Reference Quality Assessment,364,Venue,arXiv,AAAI,Proceedings of the AAAI Conference on Artificial Intelligence。核对了同篇论文的发表记录与作者。,E01788,2026-12-05,已写入本分支 README,补正式发表 Venue
 L215,P212,2.3.1 No-Reference Quality Assessment,364,代码链接,-,https://github.com/xuanyuzhang21/VQ-Insight,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 src；setup.sh,E01510; E01511,2026-12-05,已写入本分支 README,补公开代码
-L218,P215,2.3.1 No-Reference Quality Assessment,367,Venue,arXiv,ICML,PMLR 第 306 卷列有同篇论文与作者，日期取论文页 citation_publication_date。,E01512,2026-12-05,已写入本分支 README,更新后正式发表
+L218,P215,2.3.1 No-Reference Quality Assessment,367,Venue,arXiv,ICML,PMLR 第 306 卷列有同篇论文与作者，日期取论文页 citation_publication_date。,E01512,2026-12-05,已写入本分支 README,补正式发表 Venue
 L218,P215,2.3.1 No-Reference Quality Assessment,367,代码链接,-,https://github.com/xiao-mi-d/Q-CLIP,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 train.py,E01513; E01514,2026-12-05,已写入本分支 README,补公开代码
-L223,P220,2.3.1 No-Reference Quality Assessment,372,Venue,arXiv,PR,正式期刊与作者据出版商登记；区间日期用同一正式 DOI 的 OpenAlex publication_date 交叉核对。https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.114549,E01518; E01519,2026-12-05,已写入本分支 README,更新后正式发表
+L223,P220,2.3.1 No-Reference Quality Assessment,372,Venue,arXiv,PR,正式期刊与作者据出版商登记；区间日期用同一正式 DOI 的 OpenAlex publication_date 交叉核对。https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.114549,E01518; E01519,2026-12-05,已写入本分支 README,补正式发表 Venue
 L225,P222,2.3.1 No-Reference Quality Assessment,374,代码链接,-,https://github.com/drkkgy/NR_IQA_AGM,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 dataset.py；eval.py；eval_all.py；eval_checkpoint.py；seed.py,E01524; E01525,2026-12-05,已写入本分支 README,补公开代码
-L229,P226,2.3.1 No-Reference Quality Assessment,378,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01531,2026-12-05,已写入本分支 README,更新后正式发表
+L226,P223,2.3.1 No-Reference Quality Assessment,375,Venue,arXiv,WACVW,WACV 2026 Workshops (WVAQ)。CVF 详情标为 WACV Workshops，分会为 WVAQ。,E01789,2026-12-05,已写入本分支 README,补正式发表 Venue
+L229,P226,2.3.1 No-Reference Quality Assessment,378,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01531,2026-12-05,已写入本分支 README,补正式发表 Venue
 L229,P226,2.3.1 No-Reference Quality Assessment,378,代码链接,-,https://github.com/ZedFu/IQARAG,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 code/features.py；code/query_image_score_qwen.py；code/query_image_score_qwen_rag.py,E01532; E01533,2026-12-05,已写入本分支 README,补公开代码
-L232,P229,2.3.1 No-Reference Quality Assessment,381,Venue,arXiv,ACM MM,ACM Multimedia 2026 正式论文集，出版商登记 published-online 为 2026-11-09，已匹配题名和作者。,E01535,2026-12-05,已写入本分支 README,更新后正式发表
+L232,P229,2.3.1 No-Reference Quality Assessment,381,Venue,arXiv,ACM MM,ACM Multimedia 2026 正式论文集，出版商登记 published-online 为 2026-11-09，已匹配题名和作者。,E01535,2026-12-05,已写入本分支 README,补正式发表 Venue
 L233,P230,2.3.1 No-Reference Quality Assessment,382,代码链接,-,https://github.com/AMAP-ML/Q-Hawkeye,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 inference.py,E01537; E01538,2026-12-05,已写入本分支 README,补公开代码
-L236,P233,2.3.1 No-Reference Quality Assessment,385,Venue,arXiv,Array,机构库保存的 Elsevier 正式版首页列明 Available online 17 September 2026，DOI 10.1016/j.array.2026.101222。,E01540,2026-12-05,已写入本分支 README,更新后正式发表
-L239,P236,2.3.1 No-Reference Quality Assessment,388,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01545,2026-12-05,已写入本分支 README,更新后正式发表
-L252,P248,2.3.1 No-Reference Quality Assessment,401,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01557,2026-12-05,已写入本分支 README,更新后正式发表
+L234,P231,2.3.1 No-Reference Quality Assessment,383,Venue,arXiv,TCSVT,IEEE Transactions on Circuits and Systems for Video Technology。核对了同篇论文的发表记录与作者。,E01790,2026-12-05,已写入本分支 README,补正式发表 Venue
+L236,P233,2.3.1 No-Reference Quality Assessment,385,Venue,arXiv,Array,机构库保存的 Elsevier 正式版首页列明 Available online 17 September 2026，DOI 10.1016/j.array.2026.101222。,E01540,2026-12-05,已写入本分支 README,补正式发表 Venue
+L237,P234,2.3.1 No-Reference Quality Assessment,386,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01791,2026-12-05,已写入本分支 README,补正式发表 Venue
+L238,P235,2.3.1 No-Reference Quality Assessment,387,Venue,arXiv,Displays,Displays。核对了同篇论文的发表记录与作者。,E01792,2026-12-05,已写入本分支 README,补正式发表 Venue
+L239,P236,2.3.1 No-Reference Quality Assessment,388,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01545,2026-12-05,已写入本分支 README,补正式发表 Venue
+L251,P247,2.3.1 No-Reference Quality Assessment,400,Venue,arXiv,QoMEX,2026 18th International Conference on Quality of Multimedia Experience (QoMEX)。核对了同篇论文的发表记录与作者。,E01793,2026-12-05,已写入本分支 README,补正式发表 Venue
+L252,P248,2.3.1 No-Reference Quality Assessment,401,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01557,2026-12-05,已写入本分支 README,补正式发表 Venue
+L253,P249,2.3.1 No-Reference Quality Assessment,402,Venue,arXiv,QoMEX,2026 18th International Conference on Quality of Multimedia Experience (QoMEX)。核对了同篇论文的发表记录与作者。,E01794,2026-12-05,已写入本分支 README,补正式发表 Venue
+L258,P254,2.3.2 Semantic Consistency Loss,412,Venue,arXiv,PR,Pattern Recognition。核对了同篇论文的发表记录与作者。,E01795,2026-12-05,已写入本分支 README,补正式发表 Venue
 L258,P254,2.3.2 Semantic Consistency Loss,412,代码链接,-,https://github.com/BRAIN-Lab-AI/UDAN-CLIP,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 eval.py；final_calculate_metrics.py；infer.py；infer_demo.py；metrics_util.py,E01568; E01569,2026-12-05,已写入本分支 README,补公开代码
 L259,P255,2.3.2 Semantic Consistency Loss,413,代码链接,-,https://github.com/Ave001025/UIE_CLIP,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 loss.py；runner.py；uie_demo.py；uie_main_test.py；uie_main_train.py,E01570; E01571,2026-12-05,已写入本分支 README,补公开代码
-L266,P262,2.3.3 Feedback Loops,425,Venue,arXiv,ACM MM,ACM Multimedia 2026 正式论文集，出版商登记 published-online 为 2026-11-09，已匹配题名和作者。,E01578,2026-12-05,已写入本分支 README,更新后正式发表
+L260,P256,2.3.2 Semantic Consistency Loss,414,Venue,arXiv,Neurocomputing,Neurocomputing。核对了同篇论文的发表记录与作者。,E01796,2026-12-05,已写入本分支 README,补正式发表 Venue
+L262,P258,2.3.2 Semantic Consistency Loss,416,Venue,arXiv,TCSVT,IEEE Transactions on Circuits and Systems for Video Technology。核对了同篇论文的发表记录与作者。,E01797,2026-12-05,已写入本分支 README,补正式发表 Venue
+L266,P262,2.3.3 Feedback Loops,425,Venue,arXiv,ACM MM,ACM Multimedia 2026 正式论文集，出版商登记 published-online 为 2026-11-09，已匹配题名和作者。,E01578,2026-12-05,已写入本分支 README,补正式发表 Venue
+L268,P264,2.3.3 Feedback Loops,427,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01798,2026-12-05,已写入本分支 README,补正式发表 Venue
+L269,P265,2.3.3 Feedback Loops,428,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01799,2026-12-05,已写入本分支 README,补正式发表 Venue
 L269,P265,2.3.3 Feedback Loops,428,代码链接,-,https://github.com/bytedance/EvoQuality,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 verl/recipe/；verl/scripts/；verl/verl/,E01583; E01584,2026-12-05,已写入本分支 README,补公开代码
+L270,P266,2.3.3 Feedback Loops,429,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01800,2026-12-05,已写入本分支 README,补正式发表 Venue
 L270,P266,2.3.3 Feedback Loops,429,代码链接,-,https://github.com/nupurkmr9/npedit,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 entrypoint.py,E01585; E01586,2026-12-05,已写入本分支 README,补公开代码
-L274,P270,2.3.3 Feedback Loops,433,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01591,2026-12-05,已写入本分支 README,更新后正式发表
+L272,P268,2.3.3 Feedback Loops,431,Venue,arXiv,CVPR,CVPR。论文集将 Reinforcement Learning 缩写为 RL。八名作者一致。,E01801,2026-12-05,已写入本分支 README,补正式发表 Venue
+L273,P269,2.3.3 Feedback Loops,432,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01802,2026-12-05,已写入本分支 README,补正式发表 Venue
+L274,P270,2.3.3 Feedback Loops,433,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01591,2026-12-05,已写入本分支 README,补正式发表 Venue
 L274,P270,2.3.3 Feedback Loops,433,代码链接,-,https://github.com/EthanLiang99/Zoom-IQA,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 src/zoomiqa/；tests/；pyproject.toml,E01592; E01593,2026-12-05,已写入本分支 README,补公开代码
-L276,P272,2.3.3 Feedback Loops,435,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01596,2026-12-05,已写入本分支 README,更新后正式发表
+L276,P272,2.3.3 Feedback Loops,435,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01596,2026-12-05,已写入本分支 README,补正式发表 Venue
+L290,P286,2.4.2 Tool Usage & Orchestration,458,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01803,2026-12-05,已写入本分支 README,补正式发表 Venue
+L291,P287,2.4.2 Tool Usage & Orchestration,459,Venue,arXiv,IJCV,International Journal of Computer Vision。核对了同篇论文的发表记录与作者。,E01804,2026-12-05,已写入本分支 README,补正式发表 Venue
+L297,P293,2.4.2 Tool Usage & Orchestration,465,Venue,arXiv,CVPR Findings,2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)。论文集题名省略 PhotoArtAgent 前缀。匹配作者和题名，论文集为 CVPR Findings。,E01805,2026-12-05,已写入本分支 README,补正式发表 Venue
+L299,P295,2.4.2 Tool Usage & Orchestration,467,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01806,2026-12-05,已写入本分支 README,补正式发表 Venue
 L305,P301,2.4.2 Tool Usage & Orchestration,473,代码链接,-,https://github.com/ZhangHuixin1103/Task-Transfer-VICL-VLMs,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 analyze_prompt_leakage.py；data.py；data_process.py；eval.py；eval.sh,E01627; E01628,2026-12-05,已写入本分支 README,补公开代码
-L306,P302,2.4.2 Tool Usage & Orchestration,474,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01629,2026-12-05,已写入本分支 README,更新后正式发表
-L307,P303,2.4.2 Tool Usage & Orchestration,475,Venue,arXiv,ACM MM,ACM Multimedia 2026 正式论文集，出版商登记 published-online 为 2026-11-09，已匹配题名和作者。,E01632,2026-12-05,已写入本分支 README,更新后正式发表
+L306,P302,2.4.2 Tool Usage & Orchestration,474,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01629,2026-12-05,已写入本分支 README,补正式发表 Venue
+L307,P303,2.4.2 Tool Usage & Orchestration,475,Venue,arXiv,ACM MM,ACM Multimedia 2026 正式论文集，出版商登记 published-online 为 2026-11-09，已匹配题名和作者。,E01632,2026-12-05,已写入本分支 README,补正式发表 Venue
 L308,P304,2.4.2 Tool Usage & Orchestration,476,代码链接,-,https://github.com/TainanKyle/REORM,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 run_api_llm.sh；run_multi_llm.sh,E01634; E01635,2026-12-05,已写入本分支 README,补公开代码
-L311,P307,2.4.2 Tool Usage & Orchestration,479,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01637,2026-12-05,已写入本分支 README,更新后正式发表
-L316,P312,2.4.2 Tool Usage & Orchestration,484,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01643,2026-12-05,已写入本分支 README,更新后正式发表
-L324,P320,2.4.3 Iterative Refinement,497,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026。比对作者及版本，日期取 First Online。,E01652,2026-12-05,已写入本分支 README,更新后正式发表
+L311,P307,2.4.2 Tool Usage & Orchestration,479,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01637,2026-12-05,已写入本分支 README,补正式发表 Venue
+L316,P312,2.4.2 Tool Usage & Orchestration,484,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01643,2026-12-05,已写入本分支 README,补正式发表 Venue
+L324,P320,2.4.3 Iterative Refinement,497,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026。比对作者及版本，日期取 First Online。,E01652,2026-12-05,已写入本分支 README,补正式发表 Venue
 L325,P321,2.4.3 Iterative Refinement,498,代码链接,-,https://github.com/KAIST-AILab/VL-DNP,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 code/dpm_with_VLM.py；code/eval_negative_prompt.py；code/evaluation.ipynb；code/negative_prompt.py,E01654; E01655,2026-12-05,已写入本分支 README,补公开代码
 L328,P323,2.4.3 Iterative Refinement,501,代码链接,-,https://github.com/KlingAIResearch/ATR,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 core/agent_session_banana.py；core/agent_session_qwen.py；core/captioner.py；core/router.py,E01656; E01657,2026-12-05,已写入本分支 README,补公开代码
+L335,P330,3.1.1 Biomedical VLMs,519,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01807,2026-12-05,已写入本分支 README,补正式发表 Venue
+L338,P333,3.1.2 CT and MRI,527,Venue,arXiv,BIBM,2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)。核对了同篇论文的发表记录与作者。,E01808,2026-12-05,已写入本分支 README,补正式发表 Venue
+L347,P342,3.1.2 CT and MRI,536,Venue,arXiv,CVPRW,CVPR 2026 Workshops (VISION26)。CVF 详情标为 CVPR Workshops，分会为 VISION26。,E01809,2026-12-05,已写入本分支 README,补正式发表 Venue
+L353,P348,3.2.2 Spectral-domain Tasks,554,Venue,arXiv,TGRS,IEEE Transactions on Geoscience and Remote Sensing。核对了同篇论文的发表记录与作者。,E01810,2026-12-05,已写入本分支 README,补正式发表 Venue
+L366,P360,3.3.2 Video Processing Tasks,579,Venue,arXiv,WACV,WACV 2026。核对了同篇论文的发表记录与作者。,E01811,2026-12-05,已写入本分支 README,补正式发表 Venue
+L367,P361,3.3.2 Video Processing Tasks,580,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01812,2026-12-05,已写入本分支 README,补正式发表 Venue
 L367,P361,3.3.2 Video Processing Tasks,580,代码链接,-,https://github.com/jmliu206/CoTAM,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 scripts/eval_cotam_adapter.sh；scripts/train_base_codec.sh；scripts/train_cotam_adapter.sh,E01695; E01696,2026-12-05,已写入本分支 README,补公开代码
-L368,P362,3.3.2 Video Processing Tasks,581,Venue,arXiv,PR,Pattern Recognition 出版商论文页列明 Available online 9 October 2026。,E01697,2026-12-05,已写入本分支 README,更新后正式发表
+L368,P362,3.3.2 Video Processing Tasks,581,Venue,arXiv,PR,Pattern Recognition 出版商论文页列明 Available online 9 October 2026。,E01697,2026-12-05,已写入本分支 README,补正式发表 Venue
 L368,P362,3.3.2 Video Processing Tasks,581,代码链接,-,https://github.com/yiiizuo/Edit-Your-Interest,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 extract_masks.py；run.py,E01698; E01699,2026-12-05,已写入本分支 README,补公开代码
-L401,P394,Other Awesome VLM Papers,663,Venue,arXiv,TIP,IEEE Signal Processing Society 论文页列出 September 2026，与期刊 DOI 10.1109/TIP.2026.3735628 和六位作者吻合。,E01742,2026-12-05,已写入本分支 README,更新后正式发表
+L374,P368,3.3.3 3D Processing Tasks,593,Venue,arXiv,ICLR,ICLR 2026。核对了同篇论文的发表记录与作者。,E01813,2026-12-05,已写入本分支 README,补正式发表 Venue
+L379,P372,Related Surveys Recommended,633,Venue,arXiv,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence。核对了同篇论文的发表记录与作者。,E01814,2026-12-05,已写入本分支 README,补正式发表 Venue
+L387,P380,Other Awesome VLM Papers,649,Venue,arXiv,ICCV,ICCV 2025。核对了同篇论文的发表记录与作者。,E01815,2026-12-05,已写入本分支 README,补正式发表 Venue
+L393,P386,Other Awesome VLM Papers,655,Venue,arXiv,ACL Findings,Findings of the Association for Computational Linguistics ACL 2024。ACL Anthology 收录在 Findings of ACL。,E01816,2026-12-05,已写入本分支 README,补正式发表 Venue
+L397,P390,Other Awesome VLM Papers,659,Venue,arXiv,TCSVT,IEEE Transactions on Circuits and Systems for Video Technology。核对了同篇论文的发表记录与作者。,E01817,2026-12-05,已写入本分支 README,补正式发表 Venue
+L401,P394,Other Awesome VLM Papers,663,Venue,arXiv,TIP,IEEE Signal Processing Society 论文页列出 September 2026，与期刊 DOI 10.1109/TIP.2026.3735628 和六位作者吻合。,E01742,2026-12-05,已写入本分支 README,补正式发表 Venue
+L403,P396,Other Awesome VLM Papers,665,Venue,arXiv,EMNLP,Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing。核对了同篇论文的发表记录与作者。,E01818,2026-12-05,已写入本分支 README,补正式发表 Venue
+L406,P399,Other Awesome VLM Papers,668,Venue,arXiv,Neural Networks,Neural Networks。期刊在标题前增加 SegVLM，两位作者相同。2026-10-08 在线发表，纸本卷期为 2027-02。,E01819,2026-12-05,已写入本分支 README,补正式发表 Venue
+L408,P401,Other Awesome VLM Papers,670,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01820,2026-12-05,已写入本分支 README,补正式发表 Venue
+L410,P403,Other Awesome VLM Papers,672,Venue,arXiv,SPL,IEEE Signal Processing Letters。核对了同篇论文的发表记录与作者。,E01821,2026-12-05,已写入本分支 README,补正式发表 Venue
+L411,P404,Other Awesome VLM Papers,673,Venue,arXiv,CCWC,2026 IEEE 16th Annual Computing and Communication Workshop and Conference (CCWC)。核对了同篇论文的发表记录与作者。,E01822,2026-12-05,已写入本分支 README,补正式发表 Venue
+L413,P406,Other Awesome VLM Papers,675,Venue,arXiv,TITS,IEEE Transactions on Intelligent Transportation Systems。核对了同篇论文的发表记录与作者。,E01823,2026-12-05,已写入本分支 README,补正式发表 Venue
 L413,P406,Other Awesome VLM Papers,675,代码链接,https://github.com/ChaudharyUPES/,https://github.com/ChaudharyUPES/A-comprehensive-review-on-Multi-weather-restoration,作者在论文中链接配套仓，原入口仅到作者主页。综述配套仓。已查 implementations/；benchmarks/；CITATION.md,E01748; E01749,2026-12-05,已写入本分支 README,定位综述配套仓
-L418,P161,Other Awesome VLM Papers,680,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01448,2026-12-05,已写入本分支 README,更新后正式发表
+L418,P161,Other Awesome VLM Papers,680,Venue,arXiv,ICME,IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。,E01448,2026-12-05,已写入本分支 README,补正式发表 Venue

@@ -6889,3 +6889,501 @@ E01253,P002,代码可用性；仓库归属,代码仓库,https://raw.githubuserco
 - **2023-11-21:** We release this repository.
 
 > **Abstract:** Illumination degradation image restoration (IDIR) techniques aim to improve the visibility of degraded images and mitigate the adverse effects of deteriorated illumination. Among these algorithms, diffusion model (DM)-based methods have shown promising performance but are often burdened by heavy computational demands and pixel misalignment issues when predicting the image-level distribu"
+E01254,P001,代码状态；可见文件,代码发布复核,https://github.com/ChunmingHe/awesome-diffusion-models-in-low-level-vision,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01255,P002,代码状态；可见文件,代码发布复核,https://github.com/ChunmingHe/Reti-Diff,2026-12-05,有效,可见公开实现 | pip.sh；test_Backlit.sh；test_LLIE_real.sh；test_LLIE_syn.sh；test_UIE_LSUI.sh
+E01256,P002,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ChunmingHe/Reti-Diff/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Reti-Diff: Illumination Degradation Image Restoration with Retinex-based Latent Diffusion Model
+E01257,P003,代码状态；可见文件,代码发布复核,https://github.com/om-ai-lab/ImageRAG/tree/HEAD/script,2026-12-05,有效,可见公开实现 | script/clip_cc.sh；script/clip_grid.sh；script/clip_vit.sh；script/georsclip_cc.sh
+E01258,P003,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/om-ai-lab/ImageRAG/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Enhancing Ultra High Resolution Remote Sensing Imagery Analysis with ImageRAG
+E01259,P004,代码状态；可见文件,代码发布复核,https://github.com/NVlabs/FeatSharp,2026-12-05,有效,可见公开实现 | upsample_image.py
+E01260,P004,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/NVlabs/FeatSharp/HEAD/README.md,2026-12-05,有效,"论文或作者记录直接给出该仓 | FeatSharp: Your Vision Model Features, Sharper"
+E01261,P005,代码状态；可见文件,代码发布复核,https://github.com/icandle/GenDR,2026-12-05,有效,公开说明或素材；未见实现 | figures；README.md | 当前所查分支仅见说明或素材
+E01262,P006,代码状态；可见文件,代码发布复核,https://github.com/Roveer/Patch-Based-Adapter,2026-12-05,有效,可见公开实现 | infer.py
+E01263,P006,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Roveer/Patch-Based-Adapter/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Ultra High-Resolution Image Inpainting with Patch-Based Content Consistency Adapter
+E01264,P007,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37041-9_12,2026-12-05,有效,ECCV | 2026-09-10 | Springer 论文章节列入 ECCV 2026，日期取 First Online。
+E01265,P008,代码状态；可见文件,代码发布复核,https://github.com/IceClear/StableSR,2026-12-05,有效,可见公开实现 | app.py；main.py；predict.py
+E01266,P008,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/IceClear/StableSR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Exploiting Diffusion Prior for Real-World Image Super-Resolution
+E01267,P009,代码状态；可见文件,代码发布复核,https://github.com/TempleX98/MoVA/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/convert_docvqa_for_submission.py；scripts/convert_gqa_for_eval.py；scripts/convert_mmbench_for_submission.py；scripts/convert_mmvet_for_eval.py
+E01268,P009,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/TempleX98/MoVA/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | MoVA: Adapting Mixture of Vision Experts to Multimodal Context
+E01269,P011,代码状态；可见文件,代码发布复核,https://github.com/DragonisCV/RAM,2026-12-05,有效,可见公开实现 | install.sh；test.sh；train.sh
+E01270,P011,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/DragonisCV/RAM/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | RAM++: Robust Representation Learning via Adaptive Mask for All-in-One Image Restoration
+E01271,P012,代码状态；可见文件,代码发布复核,https://github.com/Tambe-Lab/GaussianVision,2026-12-05,有效,可见公开实现 | GS-Fitting-pipeline/compile_cuda.sh；GS-Fitting-pipeline/gaussianlig.py；GS-Fitting-pipeline/gaussianlig_sparse.py
+E01272,P012,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Tambe-Lab/GaussianVision/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting
+E01273,P014,代码状态；可见文件,代码发布复核,https://github.com/Yuhan-Luo/Semantic-Fine-grained-Alignment-and-Mixture-of-Experts,2026-12-05,有效,可见公开实现 | training
+E01274,P014,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Yuhan-Luo/Semantic-Fine-grained-Alignment-and-Mixture-of-Experts/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Rethinking Cross-Domain Evaluation for Face Forgery Detection with Semantic Fine-grained Alignment and Mixture-of-Experts
+E01275,P015,代码状态；可见文件,代码发布复核,https://github.com/ZhexinLiang/CLIP-LIT,2026-12-05,有效,可见公开实现 | clip_score.py；dataloader_images.py；dataloader_prompt_add.py；dataloader_prompt_margin.py；model_small.py
+E01276,P015,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ZhexinLiang/CLIP-LIT/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Iterative Prompt Learning for Unsupervised Backlit Image Enhancement
+E01277,P016,代码状态；可见文件,代码发布复核,https://github.com/hhb072/MPerceiver-Code,2026-12-05,有效,可见公开实现 | MPerceiver_Release/main.py
+E01278,P016,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/hhb072/MPerceiver-Code/HEAD/README.md,2026-12-05,有效,"仓库说明、作者项目页或论文引用可对应同篇工作 | Multimodal Prompt Perceiver: Empower Adaptiveness, Generalizability and Fidelity for All-in-One Image Restoration"
+E01279,P017,代码状态；可见文件,代码发布复核,https://github.com/Yaphabates/RESTORE_,2026-12-05,有效,可见实现；论文关联待确认 | parse_test_res.py；run.sh；run_cocoop.sh；run_coop.sh；run_dpt.sh
+E01280,P018,代码状态；可见文件,代码发布复核,https://github.com/MIV-XJTU/FLAME,2026-12-05,有效,可见公开实现 | src
+E01281,P018,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/MIV-XJTU/FLAME/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | FLAME: Frozen Large Language Models Enable Data-Efficient Language-Image Pre-training
+E01282,P019,代码状态；可见文件,代码发布复核,https://github.com/W-JG/RAP-SR,2026-12-05,有效,仓库公开；实现范围待确认 | RPEF；figs；test_model/SeeSR-main；LICENSE；README.md | 缺少足以确认本论文实现的文件证据
+E01283,P020,代码状态；可见文件,代码发布复核,https://github.com/GaoMY-521/CaPL_Code,2026-12-05,有效,可见公开实现 | granule.py；test.py
+E01284,P020,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/GaoMY-521/CaPL_Code/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Causality-guided Prompt Learning for Vision-language Models via Visual Granulation
+E01285,P021,代码状态；可见文件,代码发布复核,https://github.com/OUC-YER/SePL-DeepfakeDetection,2026-12-05,有效,可见公开实现 | install.sh
+E01286,P021,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/OUC-YER/SePL-DeepfakeDetection/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Generalizable Face Forgery Detection via Separable Prompt Learning
+E01287,P022,代码状态；可见文件,代码发布复核,https://github.com/Q-Future/Q-Instruct,2026-12-05,有效,可见公开实现 | scripts
+E01288,P022,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Q-Future/Q-Instruct/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Q-Instruct: Improving Low-Level Visual Abilities for Multi-Modality Foundation Models
+E01289,P023,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37041-9_22,2026-12-05,有效,ECCV | 2026-09-10 | Springer 论文章节列入 ECCV 2026，日期取 First Online。
+E01290,P023,代码状态；可见文件,代码发布复核,https://github.com/Andrew0613/Lumina-Omnilv,2026-12-05,有效,可见公开实现 | demo.py；entry_point.py；grad_norm.py；imgproc.py
+E01291,P023,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Andrew0613/Lumina-Omnilv/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Lumina-OmniLV: A Unified Multimodal Framework for General Low-Level Vision
+E01292,P024,代码状态；可见文件,代码发布复核,https://huggingface.co/microsoft/Florence-2-large,2026-12-05,有效,模型与模型卡已公开 | 模型卡及权重
+E01293,P025,代码状态；可见文件,代码发布复核,https://github.com/dvlab-research/LISA,2026-12-05,有效,可见公开实现 | app.py；chat.py；merge_lora_weights_and_save_hf_model.py；train_ds.py
+E01294,P025,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/dvlab-research/LISA/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | LISA: Reasoning Segmentation via Large Language Model
+E01295,P026,代码状态；可见文件,代码发布复核,https://github.com/zh460045050/V2L-Tokenizer,2026-12-05,有效,可见公开实现 | Run.sh；RunEval.sh；eval_denoising_generation.py；eval_reconstruction.py；eval_understanding.py
+E01296,P026,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/zh460045050/V2L-Tokenizer/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Beyond Text: Frozen Large Language Models in Visual Signal Comprehension
+E01297,P027,代码状态；可见文件,代码发布复核,https://github.com/nonwhy/PURE,2026-12-05,有效,仓库公开；实现范围待确认 | figs；pure；xllmx；LICENSE；README.md | 缺少足以确认本论文实现的文件证据
+E01298,P029,代码状态；可见文件,代码发布复核,https://github.com/Joyies/TVT,2026-12-05,有效,可见公开实现 | scripts
+E01299,P029,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Joyies/TVT/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Fine-structure Preserved Real-world Image Super-resolution via Transfer VAE Training
+E01300,P030,代码状态；可见文件,代码发布复核,https://github.com/jqtangust/Robust-U1,2026-12-05,有效,可见公开实现 | app.py；demo.py
+E01301,P030,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/jqtangust/Robust-U1/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Robust-U1: Can MLLMs Self-Recover Corrupted Visual Content for Robust Understanding?
+E01302,P031,代码状态；可见文件,代码发布复核,https://github.com/NiFangBaAGe/Explicit-Visual-Prompt,2026-12-05,有效,可见公开实现 | demo.py；sod_metric.py；test.py；train.py；utils.py
+E01303,P031,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/NiFangBaAGe/Explicit-Visual-Prompt/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Explicit Visual Prompting for Low-Level Structure Segmentations
+E01304,P032,代码状态；可见文件,代码发布复核,https://github.com/cswry/OSEDiff,2026-12-05,有效,可见公开实现 | osediff.py；test_inference_time.py；test_metrics.py；test_osediff.py；train_osediff.py
+E01305,P032,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/cswry/OSEDiff/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | One-Step Effective Diffusion Network for Real-World Image Super-Resolution
+E01306,P033,代码状态；可见文件,代码发布复核,https://github.com/shallowdream204/LoRA-IR,2026-12-05,有效,可见公开实现 | test_3input.py
+E01307,P033,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/shallowdream204/LoRA-IR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | LoRA-IR: Taming Low-Rank Experts for Efficient All-in-One Image Restoration
+E01308,P034,代码状态；可见文件,代码发布复核,https://github.com/Microtreei/TSD-SR/tree/HEAD/models,2026-12-05,有效,可见公开实现 | models/autoencoder_kl.py
+E01309,P034,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Microtreei/TSD-SR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | TSD-SR: One-Step Diffusion with Target Score Distillation for Real-World Image Super-Resolution
+E01310,P037,代码状态；可见文件,代码发布复核,https://github.com/YanCHEN-fr/RDDM,2026-12-05,有效,公开说明或素材；未见实现 | images；LICENSE；README.md | 当前所查分支仅见说明或素材
+E01311,P039,代码状态；可见文件,代码发布复核,https://github.com/RedMediaTech/ODTSR,2026-12-05,有效,可见公开实现 | models
+E01312,P039,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/RedMediaTech/ODTSR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | One-Step Diffusion Transformer for Controllable Real-World Image Super-Resolution
+E01313,P040,代码状态；可见文件,代码发布复核,https://github.com/kohjingyu/fromage,2026-12-05,有效,可见公开实现 | FROMAGe_example_notebook.ipynb；main.py；test_main.py
+E01314,P040,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/kohjingyu/fromage/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Grounding Language Models to Images for Multimodal Inputs and Outputs
+E01315,P041,代码状态；可见文件,代码发布复核,https://github.com/NVlabs/prismer,2026-12-05,有效,可见公开实现 | demo.py；demo_vis.py；download_checkpoints.py；train_caption.py；train_classification.py
+E01316,P041,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/NVlabs/prismer/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Prismer: A Vision-Language Model with Multi-Task Experts
+E01317,P042,代码状态；可见文件,代码发布复核,https://github.com/bytetriper/LM4LV/tree/HEAD/src,2026-12-05,有效,可见公开实现 | src/batch_generate.py；src/conversations.py；src/evaluate.py；src/header.py
+E01318,P042,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/bytetriper/LM4LV/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | LM4LV: A Frozen Large Language Model for Low-level Vision Tasks
+E01319,P043,代码状态；可见文件,代码发布复核,https://github.com/ziqipang/LM4VisualEncoding,2026-12-05,有效,仓库公开；实现范围待确认 | assets；image_classification；pointcloud_classification；video_understanding；.gitignore | 缺少足以确认本论文实现的文件证据
+E01320,P044,代码状态；可见文件,代码发布复核,https://github.com/yunpeng1998/TextIR/tree/HEAD/inference,2026-12-05,有效,可见公开实现 | inference/inference_gcfsr.py；inference/inference_gcfsr_modulation.py；inference/inference_stylegan2.py；inference/inference_textIR.py
+E01321,P044,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/yunpeng1998/TextIR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | TextIR: A Simple Framework for Text-based Editable Image Restoration
+E01322,P045,代码状态；可见文件,代码发布复核,https://github.com/yangxy/PASD,2026-12-05,有效,可见公开实现 | gradio_pasd.py；test_pasd.py；test_pasd_sdxl.py；train_pasd.py；train_pasd.sh
+E01323,P045,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/yangxy/PASD/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Pixel-Aware Stable Diffusion for Realistic Image Super-Resolution and Personalized Stylization
+E01324,P046,代码状态；可见文件,代码发布复核,https://github.com/cswry/SeeSR,2026-12-05,有效,可见公开实现 | gradio_seesr.py；gradio_seesr_turbo.py；predict.py；test_seesr.py
+E01325,P046,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/cswry/SeeSR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | SeeSR: Towards Semantics-Aware Real-World Image Super-Resolution
+E01326,P047,代码状态；可见文件,代码发布复核,https://github.com/MoTong-AI-studio/TextPromptIR,2026-12-05,有效,可见公开实现 | options.py；test.py；train.py
+E01327,P047,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/MoTong-AI-studio/TextPromptIR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Textual Prompt Guided Image Restoration
+E01328,P048,代码状态；可见文件,代码发布复核,https://github.com/hejh8/CFWD,2026-12-05,有效,可见公开实现 | datasets.py；test.py
+E01329,P048,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/hejh8/CFWD/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Low-light Image Enhancement via CLIP-Fourier Guided Wavelet Diffusion
+E01330,P049,代码状态；可见文件,代码发布复核,https://github.com/Fanghua-Yu/SUPIR,2026-12-05,有效,可见实现；论文关联待确认 | CKPT_PTH.py；gradio_demo.py；gradio_demo_face.py；gradio_demo_tiled.py；test.py
+E01331,P050,代码状态；可见文件,代码发布复核,https://github.com/Zhaozixiang1228/IF-FILM,2026-12-05,有效,可见公开实现 | data_process.py；test.py；train.py
+E01332,P050,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Zhaozixiang1228/IF-FILM/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Image Fusion via Vision-Language Model
+E01333,P051,代码状态；可见文件,代码发布复核,https://github.com/xiaogang00/pretrain_model_boost_restoration,2026-12-05,有效,可见公开实现 | test.py；train.py
+E01334,P051,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/xiaogang00/pretrain_model_boost_restoration/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Boosting Image Restoration via Priors from Pre-trained Models
+E01335,P052,代码状态；可见文件,代码发布复核,https://github.com/skipper-zc/MMGInpainting,2026-12-05,有效,可见实现；论文关联待确认 | test.py
+E01336,P053,代码状态；可见文件,代码发布复核,https://github.com/XunpengYi/Text-IF,2026-12-05,有效,可见公开实现 | test_from_dataset.py；train_fusion.py；transforms.py
+E01337,P053,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/XunpengYi/Text-IF/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Text-IF: Leveraging Semantic Text Guidance for Degradation-Aware and Interactive Image Fusion
+E01338,P054,代码状态；可见文件,代码发布复核,https://github.com/qyp2000/XPSR,2026-12-05,有效,可见公开实现 | test.py；train.py
+E01339,P054,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/qyp2000/XPSR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | XPSR: Cross-modal Priors for Diffusion-based Image Super-Resolution
+E01340,P055,代码状态；可见文件,代码发布复核,https://github.com/Algolzw/daclip-uir,2026-12-05,有效,可见公开实现 | predict.py
+E01341,P055,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Algolzw/daclip-uir/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Photo-Realistic Image Restoration in the Wild with Controlled Vision-Language Models
+E01342,P057,代码状态；可见文件,代码发布复核,https://github.com/zyhrainbow/SSP-IR,2026-12-05,有效,可见公开实现 | CKPT_PTH.py；test.py；test.sh；train.py
+E01343,P057,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/zyhrainbow/SSP-IR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | SSP-IR: Semantic and Structure Priors for Diffusion-based Realistic Image Restoration
+E01344,P059,代码状态；可见文件,代码发布复核,https://github.com/hengliusky/CLIP-SR,2026-12-05,有效,仓库公开；实现范围待确认 | CLIP；Code；img；.gitignore；README.md | 缺少足以确认本论文实现的文件证据
+E01345,P061,代码状态；可见文件,代码发布复核,https://github.com/ncfjd/TVI-Derain,2026-12-05,有效,可见实现；论文关联待确认 | test.py
+E01346,P062,代码状态；可见文件,代码发布复核,https://github.com/hejh8/CycleRDM,2026-12-05,有效,可见公开实现 | datasets.py
+E01347,P062,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/hejh8/CycleRDM/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Unified Image Restoration and Enhancement: Degradation Calibrated Cycle Reconstruction Diffusion Model
+E01348,P063,代码状态；可见文件,代码发布复核,https://github.com/zhaolb4080/MTG-Fusion,2026-12-05,有效,可见公开实现 | evaluate.py；infer.py；train.py
+E01349,P063,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/zhaolb4080/MTG-Fusion/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Multi-Text Guidance Is Important: Multi-Modality Image Fusion via Large Generative Vision-Language Model
+E01350,P064,代码状态；可见文件,代码发布复核,https://github.com/striveAgain/MegaSR,2026-12-05,有效,公开说明或素材；未见实现 | figs；README.md | 当前所查分支仅见说明或素材
+E01351,P069,代码状态；可见文件,代码发布复核,https://github.com/ywxjm/Diff-Dehazer,2026-12-05,有效,可见公开实现 | cyclegan_turbo.py；cyclegan_turbo_test.py；environment.sh；model.py；test_unpaired.sh
+E01352,P069,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ywxjm/Diff-Dehazer/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Exploiting Diffusion Prior for Real-World Image Dehazing with Unpaired Training
+E01353,P070,正式发表；本轮日期,出版记录及区间核对,https://doi.org/10.1109/ICME66108.2026.11791466,2026-12-05,有效,ICME | 2026-07 | IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。
+E01354,P070,代码状态；可见文件,代码发布复核,https://github.com/noxsine/GPT_Restoration,2026-12-05,有效,仓库公开；实现范围待确认 | doc；LICENSE；README.md | 缺少足以确认本论文实现的文件证据
+E01355,P071,代码状态；可见文件,代码发布复核,https://github.com/bryanswkim/Chain-of-Zoom,2026-12-05,有效,可见公开实现 | inference_coz.py；inference_coz_full.py；osediff_sd3.py；train_osediff_sd3.py
+E01356,P071,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/bryanswkim/Chain-of-Zoom/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Chain-of-Zoom: Extreme Super-Resolution via Scale Autoregression and Preference Alignment
+E01357,P072,代码状态；可见文件,代码发布复核,https://github.com/cvlab-kaist/TAIR,2026-12-05,有效,可见公开实现 | download_weights.sh；initialize.py；train.py；val.py
+E01358,P072,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/cvlab-kaist/TAIR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Text-Aware Image Restoration with Diffusion Models
+E01359,P073,代码状态；可见文件,代码发布复核,https://github.com/AMAP-ML/LD-RPS,2026-12-05,有效,可见公开实现 | evaluation.sh；get_prompts.py；multi_gpu.sh
+E01360,P073,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/AMAP-ML/LD-RPS/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | LD-RPS: Zero-Shot Unified Image Restoration via Latent Diffusion Recurrent Posterior Sampling
+E01361,P075,代码状态；可见文件,代码发布复核,https://github.com/XPixelGroup/HYPIR,2026-12-05,有效,可见公开实现 | app.py；app_openxlab.py；predict.py；test.py；train.py
+E01362,P075,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/XPixelGroup/HYPIR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Harnessing Diffusion-Yielded Score Priors for Image Restoration
+E01363,P076,代码状态；可见文件,代码发布复核,https://github.com/sunxiaoran01/VLM-IMI,2026-12-05,有效,可见公开实现 | infer.py；train.py
+E01364,P076,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/sunxiaoran01/VLM-IMI/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Adapting Large VLMs with Iterative and Manual Instructions for Generative Low-light Enhancement
+E01365,P077,正式发表；本轮日期,出版记录及区间核对,https://doi.org/10.1109/tcsvt.2026.3710237,2026-12-05,有效,TCSVT | 2026-07-06 | 正式期刊与作者据出版商登记；区间日期用同一正式 DOI 的 OpenAlex publication_date 交叉核对。https://api.openalex.org/works/https://doi.org/10.1109/tcsvt.2026.3710237
+E01366,P077,正式发表日期,同一 DOI 的补充书目日期,https://api.openalex.org/works/https://doi.org/10.1109/tcsvt.2026.3710237,2026-12-05,有效,期刊记录 publication_date = 2026-07-06
+E01367,P077,代码状态；可见文件,代码发布复核,https://github.com/Fediory/HVI-CIDNet,2026-12-05,有效,可见实现；论文关联待确认 | app.py；eval.py；eval_SID_blur.py；eval_hf.py；eval_uhd4k.py
+E01368,P078,正式发表；本轮日期,出版记录及区间核对,https://www.mdpi.com/2313-433X/12/11/566,2026-12-05,有效,J. Imaging | 2026-11-09 | 出版商和 Crossref published-online 同为 2026-11-09，逐项核对论文题名与作者。
+E01369,P078,代码状态；可见文件,代码发布复核,https://github.com/albrateanu/ModalFormer,2026-12-05,有效,可见公开实现 | basicsr；environment_setup.sh
+E01370,P078,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/albrateanu/ModalFormer/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | ModalFormer: Multimodal Transformer for Low-Light Image Enhancement
+E01371,P079,代码状态；可见文件,代码发布复核,https://github.com/Feecuin/AWM-Fuse,2026-12-05,有效,可见公开实现 | test.py；train.py
+E01372,P079,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Feecuin/AWM-Fuse/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | AWM-Fuse: Multi-Modality Image Fusion for Adverse Weather via Global and Local Text Perception
+E01373,P081,代码状态；可见文件,代码发布复核,https://github.com/W2GenAI-Lab/LucidFlux/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/inference-2k.py；scripts/inference.py；scripts/inference.sh；scripts/inference_pid.py
+E01374,P081,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/W2GenAI-Lab/LucidFlux/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | LucidFlux: Caption-Free Universal Image Restoration via a Large-Scale Diffusion Transformer
+E01375,P084,代码状态；可见文件,代码发布复核,https://github.com/bryanswkim/bryanswkim,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01376,P085,代码状态；可见文件,代码发布复核,https://github.com/liuyunjing0306/CINet,2026-12-05,有效,可见公开实现 | config.py；lmdbReader.py；lmdbWrite2.py；train2.py；util.py
+E01377,P087,代码状态；可见文件,代码发布复核,https://github.com/cvlab-kaist/UniT,2026-12-05,有效,可见公开实现 | CKPT_PTH.py；initialize.py
+E01378,P087,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/cvlab-kaist/UniT/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Unified Diffusion Transformer for High-fidelity Text-Aware Image Restoration
+E01379,P089,代码状态；可见文件,代码发布复核,https://github.com/nathan66666/DACESR/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/dist_test.sh；scripts/dist_train.sh；scripts/jaccard_sim.py
+E01380,P089,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/nathan66666/DACESR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | DACESR: Degradation-Aware Conditional Embedding for Real-World Image Super-Resolution
+E01381,P090,代码状态；可见文件,代码发布复核,https://github.com/oTvTog/QUSR,2026-12-05,有效,可见公开实现 | qusr.py；test_qusr.py；train_qusr.py
+E01382,P090,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/oTvTog/QUSR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | QUSR: Quality-Aware and Uncertainty-Guided Image Super-Resolution Diffusion Model
+E01383,P093,代码状态；可见文件,代码发布复核,https://github.com/timothybrooks/instruct-pix2pix,2026-12-05,有效,可见公开实现 | edit_app.py；edit_cli.py；edit_dataset.py；main.py；prompt_app.py
+E01384,P093,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/timothybrooks/instruct-pix2pix/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | InstructPix2Pix: Learning to Follow Image Editing Instructions
+E01385,P094,代码状态；可见文件,代码发布复核,https://github.com/zipengxuc/StylerDALLE,2026-12-05,有效,可见公开实现 | dataset.py；eval_rl.py；ic_utils.py；module.py；train.py
+E01386,P094,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/zipengxuc/StylerDALLE/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | StylerDALLE: Language-Guided Style Transfer Using a Vector-Quantized Tokenizer of a Large-Scale Generative Model
+E01387,P095,代码状态；可见文件,代码发布复核,https://github.com/changzheng123/L-CAD,2026-12-05,有效,可见公开实现 | colorization_dataset.py；colorization_main.py；config.py；inference.py；share.py
+E01388,P095,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/changzheng123/L-CAD/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | L-CAD: Language-based Colorization with Any-level Descriptions using Diffusion Priors
+E01389,P096,代码状态；可见文件,代码发布复核,https://github.com/changzheng123/L-CoIns,2026-12-05,有效,可见公开实现 | datasets.py；engine_for_colorization.py；modeling_colorization.py；modeling_finetune.py；run_colorization.py
+E01390,P096,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/changzheng123/L-CoIns/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | L-CoIns: Language-Based Colorization With Instance Awareness
+E01391,P097,代码状态；可见文件,代码发布复核,https://github.com/XPixelGroup/DiffBIR,2026-12-05,有效,可见公开实现 | inference.py；run_gradio.py；train_stage1.py；train_stage2.py
+E01392,P097,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/XPixelGroup/DiffBIR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | DiffBIR: Towards Blind Image Restoration with Generative Diffusion Prior
+E01393,P098,代码状态；可见文件,代码发布复核,https://github.com/dvlab-research/LLMGA,2026-12-05,有效,可见公开实现 | pip.sh
+E01394,P098,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/dvlab-research/LLMGA/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | LLMGA: Multimodal Large Language Model based Generation Assistant
+E01395,P100,代码状态；可见文件,代码发布复核,https://github.com/mv-lab/InstructIR,2026-12-05,有效,可见公开实现 | demo.ipynb；gradio_demo.py；utils.py
+E01396,P100,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/mv-lab/InstructIR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | InstructIR: High-Quality Image Restoration Following Human Instructions
+E01397,P101,代码状态；可见文件,代码发布复核,https://github.com/KVGandikota/Text-guidedSR,2026-12-05,有效,可见公开实现 | demo.ipynb；pipeline_if.py；pipeline_if_superresolution.py；run_dataset_imagen_ddnm.py；run_dataset_imagen_superresolution.py
+E01398,P101,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/KVGandikota/Text-guidedSR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Text-guided Explorable Image Super-resolution
+E01399,P102,代码状态；可见文件,代码发布复核,https://github.com/RotsteinNoam/Paint-by-Inpaint,2026-12-05,有效,仓库公开；实现范围待确认 | dataset；figures；LICENSE；README.md | 缺少足以确认本论文实现的文件证据
+E01400,P106,代码状态；可见文件,代码发布复核,https://github.com/SherryXTChen/Instruct-CLIP,2026-12-05,有效,可见公开实现 | dataset.py；get_edit_instruction.py；model.py；train_iclip.py；train_instruct_pix2pix.py
+E01401,P106,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/SherryXTChen/Instruct-CLIP/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Instruct-CLIP: Improving Instruction-Guided Image Editing with Automated Data Refinement Using Contrastive Learning
+E01402,P107,代码状态；可见文件,代码发布复核,https://jhscut.github.io/Instruct2See/,2026-12-05,有效,项目入口可访问；实现待确认 | 未证实可用实现
+E01403,P109,代码状态；可见文件,代码发布复核,https://github.com/AdvancedPhotonSource/aether,2026-12-05,有效,可见实现；论文关联待确认 | models
+E01404,P111,代码状态；可见文件,代码发布复核,https://github.com/alibaba/landmark-tokenized-dit,2026-12-05,有效,可见公开实现 | 1_get_landmarks.py；2_landmark_predictor.py；3_lato_inference.py；sampling.py
+E01405,P111,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/alibaba/landmark-tokenized-dit/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | LaTo: Landmark-Tokenized Diffusion Transformer for Fine-Grained Human Face Editing
+E01406,P112,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37026-6_16,2026-12-05,有效,ECCV | 2026-09-10 | Springer 论文章节列入 ECCV 2026，日期取 First Online。
+E01407,P113,代码状态；可见文件,代码发布复核,https://github.com/HiDream-ai/VAREdit,2026-12-05,有效,可见公开实现 | app.py；infer.py；train.py；trainer.py
+E01408,P113,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/HiDream-ai/VAREdit/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Visual Autoregressive Modeling for Instruction-Guided Image Editing
+E01409,P114,代码状态；可见文件,代码发布复核,https://github.com/snap-research/kontinuouskontext,2026-12-05,有效,可见实现；论文关联待确认 | gradio_demo.py；infer.sh；test_ksliders.py；train.sh；train_model.py
+E01410,P115,代码状态；可见文件,代码发布复核,https://github.com/thuyvuphuong/Region-in-Context,2026-12-05,有效,可见公开实现 | activation_saliency_utils.py；blip_finetuning.py；create_target_description.py；finetuning.py；finetuning_copy.py
+E01411,P115,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/thuyvuphuong/Region-in-Context/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Region in Context: Text-Conditioned Image Editing with Human-Like Semantic Reasoning
+E01412,P116,代码状态；可见文件,代码发布复核,https://github.com/Evergreen0929/UniSER-Datasets,2026-12-05,有效,数据合成和评测代码已公开；模型实现待确认 | scripts/synthesize_haze.py；eval/ | 暂保留空代码位，模型训练或推理入口待确认
+E01413,P117,代码状态；可见文件,代码发布复核,https://github.com/zhiyuanyou/PhotoFramer-Code/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/finetune_unified.sh；scripts/finetune_view_reverse.sh；scripts/infer.sh
+E01414,P117,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/zhiyuanyou/PhotoFramer-Code/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | PhotoFramer: Multi-modal Image Composition Instruction
+E01415,P119,代码状态；可见文件,代码发布复核,https://github.com/hwanyu112/VIBE-Benchmark,2026-12-05,有效,可见实现；论文关联待确认 | eval.sh；eval_multi_tasks.sh；gpt.py
+E01416,P122,代码状态；可见文件,代码发布复核,https://github.com/GeorgeMLP/sketch_edit/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/compute_fid.py；scripts/create_10percent_subset.py；scripts/evaluate.py；scripts/generate_dataset.py
+E01417,P122,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/GeorgeMLP/sketch_edit/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | ScribbleEdit: Synthetic Data for Image Editing with Scribbles and Text
+E01418,P124,代码状态；可见文件,代码发布复核,https://github.com/lvxiangyu11/SeamEdit,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01419,P125,代码状态；可见文件,代码发布复核,https://github.com/Tele-AI/TeleStyleV2,2026-12-05,有效,可见公开实现 | gradio_telestylev2_QIE2509_dmd_diffusers.py；pipeline_qwenimage_edit_plus.py
+E01420,P127,代码状态；可见文件,代码发布复核,https://github.com/KD-TAO/MGFR,2026-12-05,有效,公开说明或素材；未见实现 | fig；README.md | 当前所查分支仅见说明或素材
+E01421,P129,代码状态；可见文件,代码发布复核,https://github.com/shuaizhengliu/InstructRestore,2026-12-05,有效,可见公开实现 | demo.py；demo.sh；pipeline_instruct_restore.py；train_localbir_maskdecoder.py；train_localbir_maskdecoder.sh
+E01422,P129,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/shuaizhengliu/InstructRestore/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | InstructRestore: Region-Customized Image Restoration with Human Instructions
+E01423,P131,代码状态；可见文件,代码发布复核,https://miaorain.github.io/lowlight09.github.io/,2026-12-05,有效,项目入口可访问；实现待确认 | 未证实可用实现
+E01424,P134,代码状态；可见文件,代码发布复核,https://github.com/jd-opensource/JoyAI-Image,2026-12-05,有效,可见公开实现 | inference.py；inference_und.py
+E01425,P134,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/jd-opensource/JoyAI-Image/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | JoyAI-Image: Awaking Spatial Intelligence in Unified Multimodal Understanding and Generation
+E01426,P136,代码状态；可见文件,代码发布复核,https://github.com/noxsine/LDP,2026-12-05,有效,可见公开实现 | dp_image.py；single_image.py
+E01427,P136,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/noxsine/LDP/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | LDP: Language-driven Dual-Pixel Image Defocus Deblurring Network
+E01428,P137,代码状态；可见文件,代码发布复核,https://github.com/jiangyitong/AutoDIR,2026-12-05,有效,可见公开实现 | eval_w_SCM.py；wavelet_color_fix.py
+E01429,P137,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/jiangyitong/AutoDIR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | AutoDIR: Automatic All-in-One Image Restoration with Latent Diffusion
+E01430,P138,代码状态；可见文件,代码发布复核,https://github.com/lyh-18/PromptGIP,2026-12-05,有效,可见公开实现 | CNN_Head.py；engine_pretrain.py；evaluation_prompt.py；loss.py；models_mae_PromptGIP_CNN_Head.py
+E01431,P138,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/lyh-18/PromptGIP/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Unifying Image Processing as Visual Prompting Question Answering
+E01432,P139,代码状态；可见文件,代码发布复核,https://github.com/Algolzw/daclip-uir,2026-12-05,有效,可见公开实现 | predict.py
+E01433,P139,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Algolzw/daclip-uir/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Controlling Vision-Language Models for Multi-Task Image Restoration
+E01434,P140,代码状态；可见文件,代码发布复核,https://github.com/puppy210/DaLPSR,2026-12-05,有效,可见公开实现 | test.py
+E01435,P140,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/puppy210/DaLPSR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | DaLPSR: Leverage Degradation-Aligned Language Prompt for Real-World Image Super-Resolution
+E01436,P141,代码状态；可见文件,代码发布复核,https://github.com/DavisWANG0/DAP-LED,2026-12-05,有效,可见公开实现 | options_lolblur.py；train_lolblur.py
+E01437,P141,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/DavisWANG0/DAP-LED/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | DAP-LED: Learning Degradation-Aware Priors with CLIP for Joint Low-light Enhancement and Deblurring
+E01438,P145,代码状态；可见文件,代码发布复核,https://github.com/wangzrk/LMHaze,2026-12-05,有效,可见公开实现 | preprocess_logits.py
+E01439,P145,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/wangzrk/LMHaze/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | LMHaze: Intensity-aware Image Dehazing with a Large-scale Multi-intensity Real Haze Dataset
+E01440,P146,代码状态；可见文件,代码发布复核,https://github.com/jackliu63656/ADPforAIR,2026-12-05,有效,公开说明或素材；未见实现 | Figure.pdf；Figure1.pdf；Figure2.pdf；Figure3.pdf；Figure4.pdf | 当前所查分支仅见说明或素材
+E01441,P147,代码状态；可见文件,代码发布复核,https://github.com/xianggkl/VLU-Net,2026-12-05,有效,可见公开实现 | CLIP_degradation_extractor.ipynb；test.py；train.py
+E01442,P147,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/xianggkl/VLU-Net/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Vision-Language Gradient Descent-driven All-in-One Deep Unfolding Networks
+E01443,P153,代码状态；可见文件,代码发布复核,https://github.com/yz-wang/M2Restore,2026-12-05,有效,可见公开实现 | options.py；test.py；train.py
+E01444,P153,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/yz-wang/M2Restore/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | M2Restore: Mixture-of-Experts-based Mamba-CNN Fusion Framework for All-in-One Image Restoration
+E01445,P156,代码状态；可见文件,代码发布复核,https://github.com/LowLevelAI/VAR-LIDE,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01446,P159,代码状态；可见文件,代码发布复核,https://github.com/qcf-568/TextShield,2026-12-05,有效,可见公开实现 | convert_image_dir_to_json.py；eval_classification.py；eval_iou.py；eval_iou_with_ocr_rectification.py；eval_ocr.py
+E01447,P159,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/qcf-568/TextShield/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | TextShield-R1: Reinforced Reasoning for Tampered Text Detection
+E01448,P161,正式发表；本轮日期,出版记录及区间核对,https://doi.org/10.1109/ICME66108.2026.11791909,2026-12-05,有效,ICME | 2026-07 | IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。
+E01449,P163,代码状态；可见文件,代码发布复核,https://github.com/zhengchen1999/PromptSR,2026-12-05,有效,公开说明或素材；未见实现 | figs；.gitignore；README.md | 当前所查分支仅见说明或素材
+E01450,P164,代码状态；可见文件,代码发布复核,https://github.com/noxsine/LDR,2026-12-05,有效,可见公开实现 | src
+E01451,P164,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/noxsine/LDR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Language-driven All-in-one Adverse Weather Removal
+E01452,P168,代码状态；可见文件,代码发布复核,https://github.com/IntMeGroup/UniProcessor,2026-12-05,有效,可见公开实现 | test_lavis.py
+E01453,P168,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/IntMeGroup/UniProcessor/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | UniProcessor: A Text-induced Unified Low-level Image Processor
+E01454,P169,代码状态；可见文件,代码发布复核,https://github.com/sudraj2002/AWRaCLe,2026-12-05,有效,可见公开实现 | options.py；test.py；test.sh；train.py；train.sh
+E01455,P169,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/sudraj2002/AWRaCLe/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | AWRaCLe: All-Weather Image Restoration using Visual In-Context Learning
+E01456,P170,代码状态；可见文件,代码发布复核,https://github.com/shallowdream204/DreamClear,2026-12-05,有效,可见公开实现 | test.py；train_dreamclear.py；util_image.py
+E01457,P170,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/shallowdream204/DreamClear/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | DreamClear: High-Capacity Real-World Image Restoration with Privacy-Safe Dataset Curation
+E01458,P172,代码状态；可见文件,代码发布复核,https://github.com/igor-morawski/tmm-sem/tree/HEAD/A_prior,2026-12-05,有效,可见实现；论文关联待确认 | A_prior/dataloader.py；A_prior/train_prior.py
+E01459,P174,代码状态；可见文件,代码发布复核,https://github.com/Linfeng-Tang/ControlFusion,2026-12-05,有效,可见公开实现 | test.py；train.py；transforms.py
+E01460,P174,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Linfeng-Tang/ControlFusion/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | ControlFusion: A Controllable Image Fusion Network with Language-Vision Degradation Prompts
+E01461,P175,代码状态；可见文件,代码发布复核,https://github.com/RongxinL/CyclicPrompt/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/get_caption.py
+E01462,P175,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/RongxinL/CyclicPrompt/HEAD/README.md,2026-12-05,有效,"论文或作者记录直接给出该仓 | Prompt to Restore, Restore to Prompt: Cyclic Prompting for Universal Adverse Weather Removal"
+E01463,P177,代码状态；可见文件,代码发布复核,https://github.com/HXDreamChaser/CLIP-RestoreX,2026-12-05,有效,公开说明或素材；未见实现 | LICENSE；README.md | 当前所查分支仅见说明或素材
+E01464,P178,代码状态；可见文件,代码发布复核,https://github.com/kongdehong/DPIR,2026-12-05,有效,可见公开实现 | test_cnext_sd3_sw_image_prompt.py；train_cnext_sd3_image_prompt.py
+E01465,P178,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/kongdehong/DPIR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Dual Prompting Image Restoration with Diffusion Transformers
+E01466,P179,代码状态；可见文件,代码发布复核,https://github.com/CV-Rookie/A-single-image-deraining-algorithm-guided-by-text-generation-based-on-depth-information-conditions,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01467,P180,代码状态；可见文件,代码发布复核,https://github.com/buuzhangsen/AM-PromptIR,2026-12-05,有效,可见公开实现 | My_loss.py；demo.py；options.py；test.py；train.py
+E01468,P180,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/buuzhangsen/AM-PromptIR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Adaptive multi-modal prompting for universal image restoration amidst diverse degradations
+E01469,P183,代码状态；可见文件,代码发布复核,https://github.com/Lmmh058/VGDCFusion,2026-12-05,有效,公开说明或素材；未见实现 | Image_Fusion_with_Degradations；Image_Fusion_without_Degradations；README.md | 当前所查分支仅见说明或素材
+E01470,P184,代码状态；可见文件,代码发布复核,https://github.com/doudou845133/MdaIF,2026-12-05,有效,可见公开实现 | extract_embeddings.py；test.py；train.py
+E01471,P184,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/doudou845133/MdaIF/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | MdaIF: Robust One-Stop Multi-Degradation-Aware Image Fusion with Language-Driven Semantics
+E01472,P185,代码状态；可见文件,代码发布复核,https://github.com/Young-spec-design/Image-Fusion-Network,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01473,P186,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37372-4_12,2026-12-05,有效,ECCV | 2026-10-01 | Springer 论文章节列入 ECCV 2026。比对作者及版本，日期取 First Online。
+E01474,P186,代码状态；可见文件,代码发布复核,https://github.com/ChunmingHe/NUN,2026-12-05,有效,可见公开实现 | clean/Train_muti.py；clean/test_ddp.py；degrade/test_mae_cod10k.py；degrade/test_mae_enhancement.py；degrade/train_un.py
+E01475,P186,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ChunmingHe/NUN/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Nested Unfolding Network for Real-World Concealed Object Segmentation
+E01476,P188,代码状态；可见文件,代码发布复核,https://github.com/IceClear/CLIP-IQA,2026-12-05,有效,仓库公开；实现范围待确认 | assets；configs/clipiqa；demo；mmedit；requirements | 缺少足以确认本论文实现的文件证据
+E01477,P189,代码状态；可见文件,代码发布复核,https://github.com/zwx8981/LIQE,2026-12-05,有效,可见公开实现 | BIQA_benchmark.py；ImageDataset.py；ImageDataset2.py；LIQE.py；MNL_Loss.py
+E01478,P189,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/zwx8981/LIQE/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Blind Image Quality Assessment via Vision-Language Correspondence: A Multitask Learning Perspective
+E01479,P190,代码状态；可见文件,代码发布复核,https://github.com/google-research/google-research/tree/master/vila,2026-12-05,有效,可见公开实现 | vila/coca_vila.py；vila/coca_vila_configs.py；vila/coca_vila_layers.py；vila/run_vila_decode.py
+E01480,P190,同篇代码关联,仓库说明或论文,https://arxiv.org/abs/2303.14302,2026-12-05,有效,原链接定位到对应论文的子目录 | VILA: Learning Image Aesthetics from User Comments with Vision-Language Pretraining
+E01481,P191,代码状态；可见文件,代码发布复核,https://github.com/lyh-18/DegAE_DegradationAutoencoder,2026-12-05,有效,可见公开实现 | codes/niqe.py；codes/test_DegAE_Finetune.py；codes/test_DegAE_Finetune_Uformer.py
+E01482,P191,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/lyh-18/DegAE_DegradationAutoencoder/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | DegAE: A New Pretraining Paradigm for Low-Level Vision
+E01483,P192,代码状态；可见文件,代码发布复核,https://github.com/XPixelGroup/DepictQA/tree/HEAD/src,2026-12-05,有效,可见公开实现 | src/infer.py；src/train.py
+E01484,P192,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/XPixelGroup/DepictQA/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Depicting Beyond Scores: Advancing Image Quality Assessment through Multi-modal Language Models
+E01485,P193,代码状态；可见文件,代码发布复核,https://github.com/miccunifi/QualiCLIP,2026-12-05,有效,可见公开实现 | hubconf.py；install_requirements.sh；single_image_inference.py
+E01486,P193,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/miccunifi/QualiCLIP/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Quality-Aware Image-Text Alignment for Opinion-Unaware Image Quality Assessment (QualiCLIP)
+E01487,P194,代码状态；可见文件,代码发布复核,https://github.com/XPixelGroup/DepictQA/tree/HEAD/src,2026-12-05,有效,可见公开实现 | src/infer.py；src/train.py
+E01488,P194,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/XPixelGroup/DepictQA/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Descriptive Image Quality Assessment in the Wild
+E01489,P195,代码状态；可见文件,代码发布复核,https://github.com/zht8506/UniQA,2026-12-05,有效,可见公开实现 | benchmark_results.py；inference_iqa.py；train.py
+E01490,P195,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/zht8506/UniQA/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | UniQA: Unified Vision-Language Pre-training for Image Quality and Aesthetic Assessment
+E01491,P196,代码状态；可见文件,代码发布复核,https://github.com/wzczc/CLIP-AGIQA,2026-12-05,有效,可见公开实现 | draw_curves.py；interpret_prompt.py；mat2csv.py；parse_test_res.py；train.py
+E01492,P196,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/wzczc/CLIP-AGIQA/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | CLIP-AGIQA: Boosting the Performance of AI-Generated Image Quality Assessment with CLIP
+E01493,P197,代码状态；可见文件,代码发布复核,https://github.com/Kai-Liu001/Dog-IQA,2026-12-05,有效,公开说明或素材；未见实现 | figs；.gitignore；LICENSE；README.md | 当前所查分支仅见说明或素材
+E01494,P198,代码状态；可见文件,代码发布复核,https://github.com/tonyckc/P2-LLM-code,2026-12-05,有效,可见实现；论文关联待确认 | arithmetic_coder.py；test_Lora_finetuning_llama.py；utils.py；utils_trainer.py
+E01495,P199,代码状态；可见文件,代码发布复核,https://github.com/SPEEDSRER/Image-Regeneration/tree/HEAD/src,2026-12-05,有效,可见公开实现 | src/benchmark.py；src/iter.py；src/iut.py
+E01496,P199,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/SPEEDSRER/Image-Regeneration/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Image Regeneration: Evaluating Text-to-Image Model via Generating Identical Image with Multimodal Large Language Models
+E01497,P200,代码状态；可见文件,代码发布复核,https://github.com/LowLevelAI/GPP-LLIE,2026-12-05,有效,可见公开实现 | LoL_dataset.py；Measure.py；cond_encoder.py；losses.py；model_incontext_revise.py
+E01498,P200,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/LowLevelAI/GPP-LLIE/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Low-Light Image Enhancement via Generative Perceptual Priors
+E01499,P201,代码状态；可见文件,代码发布复核,https://github.com/zhiyuanyou/DeQA-Score/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/eval_dist.sh；scripts/eval_score.sh；scripts/infer.sh；scripts/infer_lora.sh
+E01500,P201,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/zhiyuanyou/DeQA-Score/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Teaching Large Language Models to Regress Accurate Image Quality Scores using Score Distribution
+E01501,P202,代码状态；可见文件,代码发布复核,https://github.com/JunFu1995/CLIP-DQA,2026-12-05,有效,可见公开实现 | train_test_CLIPDQA.py
+E01502,P202,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/JunFu1995/CLIP-DQA/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | CLIP-DQA: Blindly Evaluating Dehazed Images from Global and Local Perspectives Using CLIP
+E01503,P204,代码状态；可见文件,代码发布复核,https://github.com/yeppp27/Q-Adapt,2026-12-05,有效,仓库公开；实现范围待确认 | bunny；.DS_Store；README.md；pyproject.toml；requirements.txt | 缺少足以确认本论文实现的文件证据
+E01504,P205,代码状态；可见文件,代码发布复核,https://github.com/House-yuyu/Perceive-IR,2026-12-05,有效,可见公开实现 | src
+E01505,P205,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/House-yuyu/Perceive-IR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Perceive-IR: Learning to Perceive Degradation Better for All-in-One Image Restoration
+E01506,P206,代码状态；可见文件,代码发布复核,https://github.com/apple/ml-gie-bench,2026-12-05,有效,仓库公开；实现范围待确认 | evaluation_script；images2000urls；LICENSE；LICENSE_DATA；README.md | 缺少足以确认本论文实现的文件证据
+E01507,P207,代码状态；可见文件,代码发布复核,https://github.com/PKU-YuanGroup/ImgEdit,2026-12-05,有效,仓库公开；实现范围待确认 | Benchmark；assets；inpaint-workflow；tools；README.md | 缺少足以确认本论文实现的文件证据
+E01508,P208,代码状态；可见文件,代码发布复核,https://github.com/aimagelab/DICE,2026-12-05,有效,可见实现；论文关联待确认 | simple_evaluation_example.py
+E01509,P210,代码状态；可见文件,代码发布复核,https://github.com/vivoCameraResearch/Q-Ponder,2026-12-05,有效,公开说明或素材；未见实现 | LICENSE.txt；README.md | 当前所查分支仅见说明或素材
+E01510,P212,代码状态；可见文件,代码发布复核,https://github.com/xuanyuzhang21/VQ-Insight,2026-12-05,有效,可见公开实现 | src；setup.sh
+E01511,P212,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/xuanyuzhang21/VQ-Insight/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | VQ-Insight: Teaching VLMs for AI-Generated Video Quality Understanding via Progressive Visual Reinforcement Learning
+E01512,P215,正式发表；本轮日期,出版记录及区间核对,https://proceedings.mlr.press/v306/mi26c.html,2026-12-05,有效,ICML | 2026-09-29 | PMLR 第 306 卷列有同篇论文与作者，日期取论文页 citation_publication_date。
+E01513,P215,代码状态；可见文件,代码发布复核,https://github.com/xiao-mi-d/Q-CLIP,2026-12-05,有效,可见公开实现 | train.py
+E01514,P215,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/xiao-mi-d/Q-CLIP/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Q-CLIP: Unleashing the Power of Vision-Language Models for Video Quality Assessment through Unified Cross-Modal Adaptation
+E01515,P216,代码状态；可见文件,代码发布复核,https://github.com/sxfly99/FGResQ/tree/HEAD/model,2026-12-05,有效,可见公开实现 | model/FGResQ.py
+E01516,P216,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/sxfly99/FGResQ/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Fine-grained Image Quality Assessment for Perceptual Image Restoration
+E01517,P217,代码状态；可见文件,代码发布复核,https://github.com/jzhws/VisualQualityAssessment-RL-Trainer,2026-12-05,有效,可见实现；论文关联待确认 | finetune_RL.sh；finetune_RL_vllm.sh；modeling_qwen2_5_vl.py；modeling_qwen2_5_vl_vllm.py；processing_qwen2_5_vl.py
+E01518,P220,正式发表；本轮日期,出版记录及区间核对,https://doi.org/10.1016/j.patcog.2026.114549,2026-12-05,有效,PR | 2026-08-02 | 正式期刊与作者据出版商登记；区间日期用同一正式 DOI 的 OpenAlex publication_date 交叉核对。https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.114549
+E01519,P220,正式发表日期,同一 DOI 的补充书目日期,https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.114549,2026-12-05,有效,期刊记录 publication_date = 2026-08-02
+E01520,P220,代码状态；可见文件,代码发布复核,https://github.com/xauat-liushipeng/D2S,2026-12-05,有效,可见公开实现 | train.py；val.py
+E01521,P220,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/xauat-liushipeng/D2S/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Describe-to-Score: Text-Guided Efficient Image Complexity Assessment
+E01522,P221,代码状态；可见文件,代码发布复核,https://github.com/yahya-ben/mplug2-vp-for-nriqa/tree/HEAD/src,2026-12-05,有效,可见公开实现 | src/collators.py；src/datasets.py；src/prompters.py；src/tester.py
+E01523,P221,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/yahya-ben/mplug2-vp-for-nriqa/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Parameter-Efficient Adaptation of mPLUG-Owl2 via Pixel-Level Visual Prompts for NR-IQA
+E01524,P222,代码状态；可见文件,代码发布复核,https://github.com/drkkgy/NR_IQA_AGM,2026-12-05,有效,可见公开实现 | dataset.py；eval.py；eval_all.py；eval_checkpoint.py；seed.py
+E01525,P222,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/drkkgy/NR_IQA_AGM/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Revisiting Vision–Language Foundations for No-Reference Image Quality Assessment
+E01526,P223,代码状态；可见文件,代码发布复核,https://github.com/prazmara/defog-detection-benchmark,2026-12-05,有效,仓库公开；实现范围待确认 | assets；eval；training/controlnet；zeroshot；.gitignore | 缺少足以确认本论文实现的文件证据
+E01527,P224,代码状态；可见文件,代码发布复核,https://github.com/2kxx/Q-Scorer,2026-12-05,有效,可见公开实现 | quick_start.py；scorer.py
+E01528,P224,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/2kxx/Q-Scorer/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Revisiting MLLM Based Image Quality Assessment: Errors and Remedy
+E01529,P225,代码状态；可见文件,代码发布复核,https://github.com/House-yuyu/ClearAIR/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/setup_real_aux.sh
+E01530,P225,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/House-yuyu/ClearAIR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | ClearAIR: A Human-Visual-Perception-Inspired All-in-One Image Restoration
+E01531,P226,正式发表；本轮日期,出版记录及区间核对,https://doi.org/10.1109/ICME66108.2026.11790775,2026-12-05,有效,ICME | 2026-07 | IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。
+E01532,P226,代码状态；可见文件,代码发布复核,https://github.com/ZedFu/IQARAG,2026-12-05,有效,可见公开实现 | code/features.py；code/query_image_score_qwen.py；code/query_image_score_qwen_rag.py
+E01533,P226,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ZedFu/IQARAG/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Enhancing Image Quality Assessment Ability of LMMs via Retrieval-Augmented Generation
+E01534,P227,代码状态；可见文件,代码发布复核,https://github.com/clh124/QualiRAG,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01535,P229,正式发表；本轮日期,出版记录及区间核对,https://doi.org/10.1145/3767308.3838677,2026-12-05,有效,ACM MM | 2026-11-09 | ACM Multimedia 2026 正式论文集，出版商登记 published-online 为 2026-11-09，已匹配题名和作者。
+E01536,P229,代码状态；可见文件,代码发布复核,https://github.com/michaelliyunhao/VideoAesBench,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01537,P230,代码状态；可见文件,代码发布复核,https://github.com/AMAP-ML/Q-Hawkeye,2026-12-05,有效,可见公开实现 | inference.py
+E01538,P230,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/AMAP-ML/Q-Hawkeye/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Q-Hawkeye: Reliable Visual Policy Optimization for Image Quality Assessment
+E01539,P232,代码状态；可见文件,代码发布复核,https://github.com/mllmasajudge-anonymous/MLLM-as-a-Judge/tree/HEAD/src,2026-12-05,有效,可见实现；论文关联待确认 | src/clip_dino_evaluation.py；src/judge_evaluation.py；src/judge_evaluation_gemini.py；src/judge_metrics_corr.py
+E01540,P233,正式发表；本轮日期,出版记录及区间核对,https://irf.fhnw.ch/bitstreams/f2768316-e5c2-466c-914f-3f322ea06fcb/download,2026-12-05,有效,Array | 2026-09-17 | 机构库保存的 Elsevier 正式版首页列明 Available online 17 September 2026，DOI 10.1016/j.array.2026.101222。
+E01541,P233,代码状态；可见文件,代码发布复核,https://github.com/marco-willi/clip-cues,2026-12-05,有效,可见公开实现 | scripts；src
+E01542,P233,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/marco-willi/clip-cues/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Synthetic Image Detection with CLIP: Understanding and Assessing Predictive Cues
+E01543,P234,代码状态；可见文件,代码发布复核,https://github.com/ChonghuinanWang/CREval,2026-12-05,有效,可见公开实现 | code/answer_with_gpt4o.py；code/avg.py；code/gen_question_with_qwen_api.py
+E01544,P234,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ChonghuinanWang/CREval/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | CREval: An Automated Interpretable Evaluation for Creative Image Manipulation under Complex Instructions
+E01545,P236,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37356-4_19,2026-12-05,有效,ECCV | 2026-09-10 | Springer 论文章节列入 ECCV 2026，日期取 First Online。
+E01546,P237,代码状态；可见文件,代码发布复核,https://github.com/YuxuanJJ/Q-Tacit/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/sbatch_finetune_lvr_stage1_7b.sh；scripts/sbatch_finetune_lvr_stage2_7b.sh
+E01547,P237,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/YuxuanJJ/Q-Tacit/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Q-Tacit: Image Quality Assessment via Latent Visual Reasoning
+E01548,P238,代码状态；可见文件,代码发布复核,https://github.com/lizhuangzi/R4-CGQA,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01549,P240,代码状态；可见文件,代码发布复核,https://github.com/AWCXV/EvaNet,2026-12-05,有效,仓库公开；实现范围待确认 | icons；images；README.md | 缺少足以确认本论文实现的文件证据
+E01550,P242,代码状态；可见文件,代码发布复核,https://github.com/narthchin/RAIM-PIQA/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/grpo.sh
+E01551,P242,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/narthchin/RAIM-PIQA/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | NTIRE 2026 The 3rd Restore Any Image Model (RAIM) Challenge: Professional Image Quality Assessment (Track 1)
+E01552,P244,代码状态；可见文件,代码发布复核,https://github.com/wesar1/UniEditBench,2026-12-05,有效,可见公开实现 | extract_score.py；inference.py；utils.py
+E01553,P244,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/wesar1/UniEditBench/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | UniEditBench: A Unified and Cost-Effective Benchmark for Image and Video Editing via Distilled MLLMs
+E01554,P246,代码状态；可见文件,代码发布复核,https://github.com/ThEnded32/VLM4FIQA,2026-12-05,有效,可见公开实现 | analysis_evr.py；analysis_internal_consistency.py；analysis_mix_degradation.py；analysis_prompt_ablation.py；analysis_scface.py
+E01555,P246,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ThEnded32/VLM4FIQA/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Employing Vision-Language Models for Face Image Quality Assessment
+E01556,P247,代码状态；可见文件,代码发布复核,https://github.com/swarna96/DAL-PCQA,2026-12-05,有效,仓库公开；实现范围待确认 | PCQA_test_scripts；Annotations_SJTU.csv；Annotations_SJTU.xlsx；Annotations_WPC.csv；Annotations_WPC.xlsx | 缺少足以确认本论文实现的文件证据
+E01557,P248,正式发表；本轮日期,出版记录及区间核对,https://doi.org/10.1109/ICME66108.2026.11790760,2026-12-05,有效,ICME | 2026-07 | IEEE 正式论文集登记月份为 2026-07。ICME 会期为 7 月 6–10 日；日期列仅表示论文集月份。
+E01558,P248,代码状态；可见文件,代码发布复核,https://github.com/YMlinfeng/MST-CLIPIQA,2026-12-05,有效,可见公开实现 | BIQA_benchmark.py；MNL_Loss.py；eval.py；main.py；train.py
+E01559,P248,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/YMlinfeng/MST-CLIPIQA/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Decoupling Semantics from Distortions: Multi-Scale Two-Stream Vision-Language Alignment for AI-Generated Image Quality Assessment
+E01560,P249,代码状态；可见文件,代码发布复核,https://github.com/sunwei925/LEIQ-Assessor,2026-12-05,有效,可见公开实现 | IQAModels.py；test.sh；test_ensemble.py；test_one_image.py；test_single.py
+E01561,P249,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/sunwei925/LEIQ-Assessor/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | LEIQ-Assessor: Multi-dimensional Quality Assessment of Low-light Enhanced Images via Multi-task Learning
+E01562,P250,代码状态；可见文件,代码发布复核,https://github.com/MediaX-SJTU/LL-Bench,2026-12-05,有效,公开说明或素材；未见实现 | assets；README.md | 当前所查分支仅见说明或素材
+E01563,P251,代码状态；可见文件,代码发布复核,https://github.com/narthchin/Tool-IQA,2026-12-05,有效,可见公开实现 | training
+E01564,P251,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/narthchin/Tool-IQA/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Tool-IQA: Augmenting Image Quality Assessment with Simple Tools
+E01565,P252,代码状态；可见文件,代码发布复核,https://github.com/ChenzhaoNju/CCLGAN,2026-12-05,有效,可见实现；论文关联待确认 | calculate_psnr_ssim.py；cliptest.py；metrics.py；test.py；train.py
+E01566,P253,代码状态；可见文件,代码发布复核,https://github.com/hey-it-s-me/CoRPLE,2026-12-05,有效,可见公开实现 | basicsr
+E01567,P253,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/hey-it-s-me/CoRPLE/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Contourlet Residual for Prompt Learning Enhanced Infrared Image Super-Resolution
+E01568,P254,代码状态；可见文件,代码发布复核,https://github.com/BRAIN-Lab-AI/UDAN-CLIP,2026-12-05,有效,可见公开实现 | eval.py；final_calculate_metrics.py；infer.py；infer_demo.py；metrics_util.py
+E01569,P254,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/BRAIN-Lab-AI/UDAN-CLIP/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Underwater Diffusion Attention Network with Contrastive Language-Image Joint Learning for Underwater Image Enhancement
+E01570,P255,代码状态；可见文件,代码发布复核,https://github.com/Ave001025/UIE_CLIP,2026-12-05,有效,可见公开实现 | loss.py；runner.py；uie_demo.py；uie_main_test.py；uie_main_train.py
+E01571,P255,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Ave001025/UIE_CLIP/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Unveiling the Underwater World: CLIP Perception Model-Guided Underwater Image Enhancement
+E01572,P257,代码状态；可见文件,代码发布复核,https://github.com/wangsen99/GEFU,2026-12-05,有效,可见公开实现 | generate_captions.py
+E01573,P257,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/wangsen99/GEFU/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | From Enhancement to Understanding: Build a Generalized Bridge for Low-light Vision via Semantically Consistent Unsupervised Fine-tuning
+E01574,P259,代码状态；可见文件,代码发布复核,https://github.com/nianbai006/SDG,2026-12-05,有效,仓库公开；实现范围待确认 | assets；boxflow_grpo；env；eval；refinement | 缺少足以确认本论文实现的文件证据
+E01575,P260,代码状态；可见文件,代码发布复核,https://github.com/Troivyn/HazeCLIP,2026-12-05,有效,可见公开实现 | clip_score.py；finetune.py；inference.py；pretrain.py；prompts.py
+E01576,P260,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Troivyn/HazeCLIP/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | HazeCLIP: Towards Language Guided Real-World Image Dehazing
+E01577,P261,代码状态；可见文件,代码发布复核,https://github.com/jiaqixuac/WResVLM,2026-12-05,有效,仓库公开；实现范围待确认 | assets；tools/rate_scripts/llava；.gitignore；LICENSE；README.md | 缺少足以确认本论文实现的文件证据
+E01578,P262,正式发表；本轮日期,出版记录及区间核对,https://doi.org/10.1145/3767308.3835421,2026-12-05,有效,ACM MM | 2026-11-09 | ACM Multimedia 2026 正式论文集，出版商登记 published-online 为 2026-11-09，已匹配题名和作者。
+E01579,P262,代码状态；可见文件,代码发布复核,https://github.com/xiaotaiyangcmm/DSPO,2026-12-05,有效,公开说明或素材；未见实现 | figs；README.md | 当前所查分支仅见说明或素材
+E01580,P263,代码状态；可见文件,代码发布复核,https://github.com/alexlai2860/SnowMaster,2026-12-05,有效,可见公开实现 | inference_snowmaster.sh
+E01581,P263,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/alexlai2860/SnowMaster/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | SnowMaster: Comprehensive Real-world Image Desnowing via MLLM with Multi-Model Feedback Optimization
+E01582,P264,代码状态；可见文件,代码发布复核,https://github.com/TIGER-AI-Lab/EditReward,2026-12-05,有效,仓库公开；实现范围待确认 | EditReward；assets；data/dataset；.gitignore；LICENSE | 缺少足以确认本论文实现的文件证据
+E01583,P265,代码状态；可见文件,代码发布复核,https://github.com/bytedance/EvoQuality/tree/HEAD/verl,2026-12-05,有效,可见公开实现 | verl/recipe/；verl/scripts/；verl/verl/
+E01584,P265,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/bytedance/EvoQuality/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Self-Evolving Vision-Language Models for Image Quality Assessment via Voting and Ranking
+E01585,P266,代码状态；可见文件,代码发布复核,https://github.com/nupurkmr9/npedit,2026-12-05,有效,可见公开实现 | entrypoint.py
+E01586,P266,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/nupurkmr9/npedit/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Learning an Image Editing Model without Image Editing Pairs
+E01587,P267,代码状态；可见文件,代码发布复核,https://github.com/lbc12345/TTPO,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01588,P268,代码状态；可见文件,代码发布复核,https://github.com/apple/ml-unigen/tree/HEAD/models,2026-12-05,有效,可见公开实现 | models/logging.py；models/lr_schedulers.py；models/misc.py；models/model_registry.py
+E01589,P268,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/apple/ml-unigen/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | UniGen-1.5: Enhancing Image Generation and Editing through Reward Unification in Reinforcement Learning
+E01590,P269,代码状态；可见文件,代码发布复核,https://github.com/lwq20020127/UARE,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01591,P270,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37026-6_34,2026-12-05,有效,ECCV | 2026-09-10 | Springer 论文章节列入 ECCV 2026，日期取 First Online。
+E01592,P270,代码状态；可见文件,代码发布复核,https://github.com/EthanLiang99/Zoom-IQA/tree/HEAD/src/zoomiqa,2026-12-05,有效,可见公开实现 | src/zoomiqa/；tests/；pyproject.toml
+E01593,P270,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/EthanLiang99/Zoom-IQA/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Zoom-IQA: Image Quality Assessment with Reliable Region-Aware Reasoning
+E01594,P271,代码状态；可见文件,代码发布复核,https://github.com/langmanbusi/CoCoEdit,2026-12-05,有效,可见公开实现 | test_gedit-bench.py；test_imgedit-bench.py
+E01595,P271,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/langmanbusi/CoCoEdit/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | CoCoEdit: Content-Consistent Image Editing via Region Regularized Reinforcement Learning
+E01596,P272,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37098-3_16,2026-12-05,有效,ECCV | 2026-09-10 | Springer 论文章节列入 ECCV 2026，日期取 First Online。
+E01597,P272,代码状态；可见文件,代码发布复核,https://github.com/IntMeGroup/EditHF,2026-12-05,有效,可见公开实现 | Qweninfer.py；inference.py
+E01598,P272,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/IntMeGroup/EditHF/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | EditHF-1M: A Million-Scale Rich Human Preference Feedback for Image Editing
+E01599,P275,代码状态；可见文件,代码发布复核,https://github.com/PolyU-VCLab/GGT-100K,2026-12-05,有效,可见公开实现 | test.sh；train.sh
+E01600,P275,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/PolyU-VCLab/GGT-100K/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | GGT-100K: Generative Ground Truth for Generalizable Real-World Image Restoration
+E01601,P276,代码状态；可见文件,代码发布复核,https://github.com/Stability-AI/Stable-Layers,2026-12-05,有效,可见公开实现 | decompose.py
+E01602,P276,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Stability-AI/Stable-Layers/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Stable-Layers: Fine-Tuning Image Layer Decomposition Models with VLM-Scored Reinforcement Learning
+E01603,P277,代码状态；可见文件,代码发布复核,https://github.com/NothingIknow/VLM-CC/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/download_models.py；scripts/run_eval.sh
+E01604,P277,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/NothingIknow/VLM-CC/HEAD/README.md,2026-12-05,有效,"论文或作者记录直接给出该仓 | White-Balance First, Adjust Later: Cross-Camera Color Constancy via Vision-Language Evaluation"
+E01605,P278,代码状态；可见文件,代码发布复核,https://github.com/LLaVA-VL/LLaVA-Interactive-Demo,2026-12-05,有效,可见公开实现 | app.py；lama_predict.py；lama_server.py；llava_interactive.py；run_demo.sh
+E01606,P278,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/LLaVA-VL/LLaVA-Interactive-Demo/HEAD/README.md,2026-12-05,有效,"仓库文档与同篇题名、编号或作者匹配 | LLaVA-Interactive: An All-in-One Demo for Image Chat, Segmentation, Generation and Editing"
+E01607,P280,代码状态；可见文件,代码发布复核,https://github.com/TencentARC/BrushNet/tree/main/InstructionGuidedEditing,2026-12-05,有效,可见公开实现 | InstructionGuidedEditing/editing_pipeline.ipynb
+E01608,P280,同篇代码关联,仓库说明或论文,https://arxiv.org/abs/2407.13139,2026-12-05,有效,原链接定位到对应论文的子目录 | Image Inpainting Models are Effective Tools for Instruction-guided Image Editing
+E01609,P282,代码状态；可见文件,代码发布复核,https://github.com/SkyworkAI/Vitron,2026-12-05,有效,可见公开实现 | app.py；app_utils.py；inference_image.py
+E01610,P282,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/SkyworkAI/Vitron/HEAD/README.md,2026-12-05,有效,"仓库文档与同篇题名、编号或作者匹配 | VITRON: A Unified Pixel-level Vision LLM for Understanding, Generating, Segmenting, Editing"
+E01611,P284,代码状态；可见文件,代码发布复核,https://github.com/cilabuniba/i-dream-my-painting,2026-12-05,有效,可见公开实现 | i_dream_my_painting_demo.ipynb
+E01612,P284,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/cilabuniba/i-dream-my-painting/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | I Dream My Painting: Connecting MLLMs and Diffusion Models via Prompt Generation for Text-Guided Multi-Mask Inpainting
+E01613,P285,代码状态；可见文件,代码发布复核,https://github.com/TencentARC/BrushEdit/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/change_naming_configs_and_checkpoints.py；scripts/conversion_ldm_uncond.py；scripts/convert_amused.py；scripts/convert_animatediff_motion_lora_to_diffusers.py
+E01614,P285,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/TencentARC/BrushEdit/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | BrushEdit: All-In-One Image Inpainting and Editing
+E01615,P288,代码状态；可见文件,代码发布复核,https://github.com/LYL1015/JarvisIR,2026-12-05,有效,可见公开实现 | demo_gradio.py；inference.py；train.sh
+E01616,P288,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/LYL1015/JarvisIR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | JarvisIR: Elevating Autonomous Driving Perception with Intelligent Image Restoration
+E01617,P290,代码状态；可见文件,代码发布复核,https://github.com/yuanzhengthu/LLM4UnderwaterRobot,2026-12-05,有效,可见公开实现 | main2024.py
+E01618,P290,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/yuanzhengthu/LLM4UnderwaterRobot/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | LEGO: LLM-enhanced genetic optimization for underwater robot image restoration
+E01619,P292,代码状态；可见文件,代码发布复核,https://github.com/niladridutt/monetGPT,2026-12-05,有效,可见公开实现 | config.py；dataset_cli.py；inference_cli.py；pipeline.py；pipeline_cli.py
+E01620,P292,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/niladridutt/monetGPT/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | MonetGPT: Solving Puzzles Enhances MLLMs' Image Retouching Skills
+E01621,P294,代码状态；可见文件,代码发布复核,https://github.com/LYL1015/JarvisArt,2026-12-05,有效,可见公开实现 | demo.py；demo.sh；inference.py；inference_e2e.py
+E01622,P294,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/LYL1015/JarvisArt/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | JarvisArt: Liberating Human Artistic Creativity via an Intelligent Photo Retouching Agent
+E01623,P295,代码状态；可见文件,代码发布复核,https://github.com/TianyuCodings/EdiVal,2026-12-05,有效,可见公开实现 | analysis.ipynb；eval.py；eval_bash.sh；generate.py；update_hps_scores.py
+E01624,P295,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/TianyuCodings/EdiVal/HEAD/README.md,2026-12-05,有效,"论文或作者记录直接给出该仓 | EdiVal-Agent: An Object-Centric Framework for Automated, Scalable, Fine-Grained Evaluation of Multi-Turn Editing"
+E01625,P298,代码状态；可见文件,代码发布复核,https://github.com/MediaX-SJTU/MoA-VR,2026-12-05,有效,仓库公开；实现范围待确认 | static；LICENSE_CC-BY-NC.txt；README.md；index.html | 缺少足以确认本论文实现的文件证据
+E01626,P299,代码状态；可见文件,代码发布复核,https://github.com/HerzogFL/VisPainter,2026-12-05,有效,仓库公开；实现范围待确认 | Evaluation；MCPserver；asset；readme.md；requirements.txt | 缺少足以确认本论文实现的文件证据
+E01627,P301,代码状态；可见文件,代码发布复核,https://github.com/ZhangHuixin1103/Task-Transfer-VICL-VLMs,2026-12-05,有效,可见公开实现 | analyze_prompt_leakage.py；data.py；data_process.py；eval.py；eval.sh
+E01628,P301,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ZhangHuixin1103/Task-Transfer-VICL-VLMs/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | T2T-VICL: Unlocking the Boundaries of Cross-Task Visual In-Context Learning via Implicit Text-Driven VLMs
+E01629,P302,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37718-0_35,2026-12-05,有效,ECCV | 2026-09-12 | Springer 论文章节列入 ECCV 2026，日期取 First Online。
+E01630,P302,代码状态；可见文件,代码发布复核,https://github.com/JIA-Lab-research/RePlan,2026-12-05,有效,可见公开实现 | verl/protocol.py
+E01631,P302,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/JIA-Lab-research/RePlan/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | RePlan: Reasoning-guided Region Planning for Complex Instruction-based Image Editing
+E01632,P303,正式发表；本轮日期,出版记录及区间核对,https://doi.org/10.1145/3767308.3836185,2026-12-05,有效,ACM MM | 2026-11-09 | ACM Multimedia 2026 正式论文集，出版商登记 published-online 为 2026-11-09，已匹配题名和作者。
+E01633,P303,代码状态；可见文件,代码发布复核,https://youqiwong.github.io/projects/ForgeryVCR/,2026-12-05,有效,项目入口可访问；实现待确认 | 未证实可用实现
+E01634,P304,代码状态；可见文件,代码发布复核,https://github.com/TainanKyle/REORM,2026-12-05,有效,可见公开实现 | run_api_llm.sh；run_multi_llm.sh
+E01635,P304,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/TainanKyle/REORM/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Interaction-Consistent Object Removal via MLLM-Based Reasoning
+E01636,P306,代码状态；可见文件,代码发布复核,https://wyjgr.github.io/PaAgent.html,2026-12-05,有效,项目入口可访问；实现待确认 | 未证实可用实现
+E01637,P307,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37281-9_32,2026-12-05,有效,ECCV | 2026-09-12 | Springer 论文章节列入 ECCV 2026，日期取 First Online。
+E01638,P308,代码状态；可见文件,代码发布复核,https://github.com/plbbl/GenSmoke-GS,2026-12-05,有效,仓库公开；实现范围待确认 | 2d_enhancement；3d_reconstruction；LICENSE；README.md；pip.png | 缺少足以确认本论文实现的文件证据
+E01639,P309,代码状态；可见文件,代码发布复核,https://cmlab-korea.github.io/DiTTo/,2026-12-05,有效,项目入口可访问；实现待确认 | 未证实可用实现
+E01640,P310,代码状态；可见文件,代码发布复核,https://anisundar18.github.io/Plan2Pix.github.io/,2026-12-05,有效,项目入口可访问；实现待确认 | 未证实可用实现
+E01641,P311,代码状态；可见文件,代码发布复核,https://github.com/OpenDFM/Image_Edit_Agent/tree/HEAD/src,2026-12-05,有效,可见公开实现 | src/config.py；src/distill_GIER_data.py；src/distill_GIER_data_rebuttal.py；src/eval_all.py
+E01642,P311,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/OpenDFM/Image_Edit_Agent/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | IEA: Amateur-Friendly Conversational Image Editing Agent via Three Stages of Multitask Alignment
+E01643,P312,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37422-6_22,2026-12-05,有效,ECCV | 2026-09-19 | Springer 论文章节列入 ECCV 2026，日期取 First Online。
+E01644,P314,代码状态；可见文件,代码发布复核,https://github.com/Sealical/anywhere-multi-agent,2026-12-05,有效,可见公开实现 | product2Image.py；rmbgSegMask.py；run_anywhere_pipeline.ipynb
+E01645,P314,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Sealical/anywhere-multi-agent/HEAD/README.md,2026-12-05,有效,"仓库文档与同篇题名、编号或作者匹配 | Anywhere: A Multi-Agent Framework for User-Guided, Reliable, and Diverse Foreground-Conditioned Image Generation"
+E01646,P316,代码状态；可见文件,代码发布复核,https://github.com/Kaiwen-Zhu/AgenticIR/tree/HEAD/eval,2026-12-05,有效,可见公开实现 | eval/compare_methods.py；eval/compute_scores.py
+E01647,P316,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Kaiwen-Zhu/AgenticIR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | An Intelligent Agentic System for Complex Image Restoration Problems
+E01648,P318,代码状态；可见文件,代码发布复核,https://github.com/Junboooo/RealSR-R1,2026-12-05,有效,可见公开实现 | src
+E01649,P318,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Junboooo/RealSR-R1/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | RealSR-R1: Reinforcement Learning for Real-World Image Super-Resolution with Vision-Language Chain-of-Thought
+E01650,P319,代码状态；可见文件,代码发布复核,https://github.com/taco-group/4KAgent,2026-12-05,有效,可见公开实现 | infer_4kagent.py；profile_test.sh
+E01651,P319,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/taco-group/4KAgent/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | 4KAgent: Agentic Any Image to 4K Super-Resolution
+E01652,P320,正式发表；本轮日期,出版记录及区间核对,https://link.springer.com/chapter/10.1007/978-3-032-37235-2_17,2026-12-05,有效,ECCV | 2026-09-15 | Springer 论文章节列入 ECCV 2026。比对作者及版本，日期取 First Online。
+E01653,P320,代码状态；可见文件,代码发布复核,https://github.com/zhentao-zou/MURE,2026-12-05,有效,公开说明或素材；未见实现 | Fig；README.md | 当前所查分支仅见说明或素材
+E01654,P321,代码状态；可见文件,代码发布复核,https://github.com/KAIST-AILab/VL-DNP/tree/HEAD/code,2026-12-05,有效,可见公开实现 | code/dpm_with_VLM.py；code/eval_negative_prompt.py；code/evaluation.ipynb；code/negative_prompt.py
+E01655,P321,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/KAIST-AILab/VL-DNP/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Dynamic VLM-Guided Negative Prompting for Diffusion Models
+E01656,P323,代码状态；可见文件,代码发布复核,https://github.com/KlingAIResearch/ATR/tree/HEAD/core,2026-12-05,有效,可见公开实现 | core/agent_session_banana.py；core/agent_session_qwen.py；core/captioner.py；core/router.py
+E01657,P323,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/KlingAIResearch/ATR/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Making Image Editing Easier via Adaptive Task Reformulation with Agentic Executions
+E01658,P324,代码状态；可见文件,代码发布复核,https://github.com/IntMeGroup/EditRefiner,2026-12-05,有效,可见公开实现 | inference_main.py
+E01659,P324,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/IntMeGroup/EditRefiner/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | EditRefiner: A Human-Aligned Agentic Framework for Image Editing Refinement
+E01660,P325,代码状态；可见文件,代码发布复核,https://github.com/FreedomIntelligence/HuatuoGPT-Vision,2026-12-05,有效,可见公开实现 | cli.py；convert_llm_to_vl.py；eval.py；scorer.py；train_vl.py
+E01661,P325,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/FreedomIntelligence/HuatuoGPT-Vision/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | HuatuoGPT-Vision: Towards Injecting Medical Visual Knowledge into Multimodal LLMs at Scale
+E01662,P326,代码状态；可见文件,代码发布复核,https://github.com/RyannChenOO/MLeVLM,2026-12-05,有效,仓库公开；实现范围待确认 | imgs；LICENSE；README.md | 缺少足以确认本论文实现的文件证据
+E01663,P330,代码状态；可见文件,代码发布复核,https://github.com/FluoCLIP/FluoCLIP/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/run.py
+E01664,P330,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/FluoCLIP/FluoCLIP/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | FluoCLIP: Stain-Aware Focus Quality Assessment in Fluorescence Microscopy
+E01665,P333,代码状态；可见文件,代码发布复核,https://github.com/hao1635/LEDA,2026-12-05,有效,可见公开实现 | main.sh；process_words.py；test.py；train.py
+E01666,P333,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/hao1635/LEDA/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Low-dose CT Denoising with Language-engaged Dual-space Alignment
+E01667,P336,代码状态；可见文件,代码发布复核,https://github.com/Zi-YuanYang/SCAN-PhysFed,2026-12-05,有效,可见公开实现 | train.py
+E01668,P336,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Zi-YuanYang/SCAN-PhysFed/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Patient-Level Anatomy Meets Scanning-Level Physics: Personalized Federated Low-Dose CT Denoising Empowered by Large Language Model
+E01669,P338,代码状态；可见文件,代码发布复核,https://github.com/MedAITech/SD4CTSR,2026-12-05,有效,仓库为空；未见实现 | 空仓 | GitHub 标记 This repository is empty
+E01670,P339,代码状态；可见文件,代码发布复核,https://github.com/hao1635/LangMamba,2026-12-05,有效,可见公开实现 | main.sh；process_words.py；test.py；train.py
+E01671,P339,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/hao1635/LangMamba/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | LangMamba: A Language-driven Mamba Framework for Low-dose CT Denoising with Vision-language Models
+E01672,P340,代码状态；可见文件,代码发布复核,https://github.com/itu-biai/medsiglip_ldct_iqa,2026-12-05,有效,可见实现；论文关联待确认 | config.py；data.py；model.py；predict.py；test.py
+E01673,P341,代码状态；可见文件,代码发布复核,https://github.com/cipi666/VLDUN,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01674,P342,代码状态；可见文件,代码发布复核,https://github.com/yousranb/CT-DEGRADBENCH,2026-12-05,有效,可见公开实现 | scripts
+E01675,P342,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/yousranb/CT-DEGRADBENCH/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | CT-DegradBench: A Physics-Informed Benchmark for CT Degradation Detection and Severity Estimation
+E01676,P343,代码状态；可见文件,代码发布复核,https://github.com/allenai/satlas-super-resolution,2026-12-05,有效,仓库公开；实现范围待确认 | figures；ssr；.gitignore；LICENSE.txt；README.md | 缺少足以确认本论文实现的文件证据
+E01677,P344,代码状态；可见文件,代码发布复核,https://gitee.com/wanghaoupc/UIE_SAM,2026-12-05,有效,项目入口可访问；实现待确认 | 未证实可用实现
+E01678,P346,代码状态；可见文件,代码发布复核,https://github.com/Mr-Bamboo/SeG-SR,2026-12-05,有效,可见公开实现 | experiments
+E01679,P346,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Mr-Bamboo/SeG-SR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | SeG-SR: Integrating Semantic Knowledge into Remote Sensing Image Super-Resolution via Vision-Language Model
+E01680,P347,代码状态；可见文件,代码发布复核,https://github.com/Zhong-Chenchen/SenseBench/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/check_structure.sh；scripts/restore_hf_dataset.py；scripts/run_eval.sh；scripts/run_infer_api.sh
+E01681,P347,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Zhong-Chenchen/SenseBench/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models
+E01682,P348,代码状态；可见文件,代码发布复核,https://github.com/chingheng0808/PromptHSI,2026-12-05,有效,可见公开实现 | demo.py；model.py；options.py；test.py；train.py
+E01683,P348,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/chingheng0808/PromptHSI/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | PromptHSI: Universal Hyperspectral Image Restoration with Vision-Language Modulated Frequency Adaptation
+E01684,P349,代码状态；可见文件,代码发布复核,https://github.com/Mr-Bamboo/LAVER,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01685,P350,代码状态；可见文件,代码发布复核,https://github.com/ZhehuiWu/MP-HSIR,2026-12-05,有效,可见公开实现 | options.py；test.py；test_classifier.py；train.py；train_classifier.py
+E01686,P350,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ZhehuiWu/MP-HSIR/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | MP-HSIR: A Multi-Prompt Framework for Universal Hyperspectral Image Restoration
+E01687,P351,代码状态；可见文件,代码发布复核,https://github.com/kingnobro/Chat2SVG,2026-12-05,有效,可见公开实现 | utils
+E01688,P351,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/kingnobro/Chat2SVG/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Chat2SVG: Vector Graphics Generation with Large Language Models and Image Diffusion Models
+E01689,P003,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/om-ai-lab/ImageRAG/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | ImageRAG: Enhancing Ultra High Resolution Remote Sensing Imagery Analysis with ImageRAG
+E01690,P353,代码状态；可见文件,代码发布复核,https://github.com/adamhazimeh/SliDer,2026-12-05,有效,公开说明或素材；未见实现 | LICENSE；README.md | 当前所查分支仅见说明或素材
+E01691,P355,代码状态；可见文件,代码发布复核,https://github.com/jianzongwu/Language-Driven-Video-Inpainting,2026-12-05,有效,可见公开实现 | inference_interactive.py；inference_referring.py
+E01692,P355,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/jianzongwu/Language-Driven-Video-Inpainting/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Towards Language-Driven Video Inpainting via Multimodal Large Language Models
+E01693,P358,代码状态；可见文件,代码发布复核,https://github.com/hyc2026/StoryTeller/tree/HEAD/models,2026-12-05,有效,可见实现；论文关联待确认 | models/modeling_tarsier.py
+E01694,P360,代码状态；可见文件,代码发布复核,https://github.com/kjanjua26/ronin-all-in-one-video-restoration,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01695,P361,代码状态；可见文件,代码发布复核,https://github.com/jmliu206/CoTAM/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/eval_cotam_adapter.sh；scripts/train_base_codec.sh；scripts/train_cotam_adapter.sh
+E01696,P361,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/jmliu206/CoTAM/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | When MLLMs Meet Compression Distortion: A Coding Paradigm Tailored to MLLMs
+E01697,P362,正式发表；本轮日期,出版记录及区间核对,https://www.sciencedirect.com/science/article/pii/S0031320326020777,2026-12-05,有效,PR | 2026-10-09 | Pattern Recognition 出版商论文页列明 Available online 9 October 2026。
+E01698,P362,代码状态；可见文件,代码发布复核,https://github.com/yiiizuo/Edit-Your-Interest,2026-12-05,有效,可见公开实现 | extract_masks.py；run.py
+E01699,P362,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/yiiizuo/Edit-Your-Interest/HEAD/README.md,2026-12-05,有效,仓库说明、作者项目页或论文引用可对应同篇工作 | Edit-Your-Interest: Efficient Video Editing via Feature Most-Similar Propagation
+E01700,P363,代码状态；可见文件,代码发布复核,https://github.com/tvaranka/ZSVD,2026-12-05,有效,可见公开实现 | run_example.sh
+E01701,P363,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/tvaranka/ZSVD/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Zero-Shot Video Deraining with Video Diffusion Models
+E01702,P364,代码状态；可见文件,代码发布复核,https://github.com/Liuxinyv/ReViSE,2026-12-05,有效,仓库公开；实现范围待确认 | assets；configs；examples；nets；tools | 缺少足以确认本论文实现的文件证据
+E01703,P365,代码状态；可见文件,代码发布复核,https://github.com/TomasDelaney/S3-CLIP,2026-12-05,有效,可见公开实现 | evaluate_all_cases_s3clip.py；evaluate_all_cases_s3clip_joint.py；train_s3clip.py；train_s3clip_joint.py
+E01704,P365,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/TomasDelaney/S3-CLIP/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | S3-CLIP: Video Super Resolution for Person-ReID
+E01705,P366,代码状态；可见文件,代码发布复核,https://github.com/otanl/dreamlite-stream/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/blend_sweep.py；scripts/bonsai_smoke_probe.py；scripts/build_b3_o3_grid_png.py；scripts/build_b3_o3_grid_svg.py
+E01706,P366,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/otanl/dreamlite-stream/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Video-Rate Streaming Stylization on a Vision-Aware MLLM-Conditioned Edit Diffusion: Asymmetric Batched Inference on a Distilled UNet + MLLM Text Encoder
+E01707,P367,代码状态；可见文件,代码发布复核,https://github.com/submagr/RIC,2026-12-05,有效,可见公开实现 | evaluate_results.py；inference_hope_dataset.py
+E01708,P367,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/submagr/RIC/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | RIC: Rotate-Inpaint-Complete for Generalizable Scene Reconstruction
+E01709,P368,代码状态；可见文件,代码发布复核,https://github.com/facebookresearch/DepthLM_Official,2026-12-05,有效,可见公开实现 | eval.py；eval.sh；prepare_data.sh；train.py；train.sh
+E01710,P368,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/facebookresearch/DepthLM_Official/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | DepthLM: Metric Depth From Vision Language Models
+E01711,P369,代码状态；可见文件,代码发布复核,https://github.com/XinyuanHu66/SRSplat_Code/tree/HEAD/src,2026-12-05,有效,可见公开实现 | src/config.py；src/global_cfg.py；src/main.py
+E01712,P369,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/XinyuanHu66/SRSplat_Code/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | SRSplat: Feed-Forward Super-Resolution Gaussian Splatting from Sparse Multi-View Images
+E01713,P371,代码状态；可见文件,代码发布复核,https://github.com/TAU-VAILab/Lang3D-XL,2026-12-05,有效,可见公开实现 | decrease_notredame_images.py；html_maker.py；segment_by_text.py；test_segmentation.py；visualize_results.py
+E01714,P371,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/TAU-VAILab/Lang3D-XL/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Lang3D-XL: Language Embedded 3D Gaussians for Large-scale Scenes
+E01715,P372,代码状态；可见文件,代码发布复核,https://github.com/Harbinzzy/All-in-One-Image-Restoration-Survey/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/sync_catalog.py
+E01716,P372,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/Harbinzzy/All-in-One-Image-Restoration-Survey/HEAD/README.md,2026-12-05,有效,"论文或作者记录直接给出该仓 | A Survey on All-in-One Image Restoration: Taxonomy, Methods, and Future Directions"
+E01717,P373,代码状态；可见文件,代码发布复核,https://github.com/tamlhp/awesome-instructional-editing,2026-12-05,有效,仓库公开；实现范围待确认 | .github/workflows；data；.gitignore；LICENSE；README.md | 缺少足以确认本论文实现的文件证据
+E01718,P374,代码状态；可见文件,代码发布复核,https://github.com/jingyi0000/VLM_survey,2026-12-05,有效,公开说明或素材；未见实现 | images；README.md | 当前所查分支仅见说明或素材
+E01719,P375,代码状态；可见文件,代码发布复核,https://github.com/zli12321/Vision-Language-Models-Overview,2026-12-05,有效,可见实现；论文关联待确认 | build_site.py
+E01720,P376,代码状态；可见文件,代码发布复核,https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models,2026-12-05,有效,公开说明或素材；未见实现 | images；README.md | 当前所查分支仅见说明或素材
+E01721,P380,代码状态；可见文件,代码发布复核,https://github.com/294coder/MMAIF,2026-12-05,有效,公开说明或素材；未见实现 | assets；README.md | 当前所查分支仅见说明或素材
+E01722,P381,代码状态；可见文件,代码发布复核,https://github.com/lllyasviel/ControlNet,2026-12-05,有效,可见公开实现 | config.py；gradio_annotator.py；gradio_canny2image.py；gradio_depth2image.py；gradio_fake_scribble2image.py
+E01723,P381,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/lllyasviel/ControlNet/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Adding Conditional Control to Text-to-Image Diffusion Models
+E01724,P382,代码状态；可见文件,代码发布复核,https://github.com/TaoWangzj/GridFormer,2026-12-05,有效,可见公开实现 | train.sh
+E01725,P382,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/TaoWangzj/GridFormer/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | GridFormer: Residual Dense Transformer with Grid Structure for Image Restoration in Adverse Weather Conditions
+E01726,P383,代码状态；可见文件,代码发布复核,https://github.com/PKU-YuanGroup/Chat-UniVi,2026-12-05,有效,可见公开实现 | main_demo_13B.py；main_demo_7B.py；visualization.py
+E01727,P383,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/PKU-YuanGroup/Chat-UniVi/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Chat-UniVi: Unified Visual Representation Empowers Large Language Models with Image and Video Understanding
+E01728,P384,代码状态；可见文件,代码发布复核,https://github.com/xvjiarui/IMProv,2026-12-05,有效,仓库公开；实现范围待确认 | demo；figs；improv；.gitignore；README.md | 缺少足以确认本论文实现的文件证据
+E01729,P385,代码状态；可见文件,代码发布复核,https://github.com/xinwei666/MMGenerativeIR,2026-12-05,有效,可见公开实现 | eval.py；train.py
+E01730,P385,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/xinwei666/MMGenerativeIR/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Generative Multi-Modal Knowledge Retrieval with Large Language Models
+E01731,P386,代码状态；可见文件,代码发布复核,https://github.com/ByungKwanLee/CoLLaVO,2026-12-05,有效,可见公开实现 | demo.py；lbk_entry.py
+E01732,P386,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/ByungKwanLee/CoLLaVO/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | CoLLaVO: Crayon Large Language and Vision mOdel
+E01733,P387,代码状态；可见文件,代码发布复核,https://github.com/liyongqi67/GRACE,2026-12-05,有效,可见实现；论文关联待确认 | data.sh；eval.sh；example.py；finetuning.sh；get_trie_dict.py
+E01734,P388,代码状态；可见文件,代码发布复核,https://github.com/microsoft/MMCTAgent/tree/HEAD/scripts,2026-12-05,有效,可见公开实现 | scripts/ingest_local_videos.py
+E01735,P388,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/microsoft/MMCTAgent/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | MMCTAgent: Multi-modal Critical Thinking Agent Framework for Complex Visual Reasoning
+E01736,P389,代码状态；可见文件,代码发布复核,https://github.com/lxtGH/OMG-Seg,2026-12-05,有效,仓库公开；实现范围待确认 | demo；ext；figs；omg_llava；seg | 缺少足以确认本论文实现的文件证据
+E01737,P390,代码状态；可见文件,代码发布复核,https://github.com/zhoushen1/MEASNet,2026-12-05,有效,仓库公开；实现范围待确认 | MEASNet；README.md | 缺少足以确认本论文实现的文件证据
+E01738,P391,代码状态；可见文件,代码发布复核,https://github.com/anguyen8/vision-llms-are-blind,2026-12-05,有效,可见公开实现 | src
+E01739,P391,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/anguyen8/vision-llms-are-blind/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | Vision Language Models Are Blind: Failing to Translate Detailed Visual Features into Words
+E01740,P392,代码状态；可见文件,代码发布复核,https://github.com/chxy95/GenLV,2026-12-05,有效,仓库公开；实现范围待确认 | conference_version；extended_version；figures；LICENSE；README.md | 缺少足以确认本论文实现的文件证据
+E01741,P393,代码状态；可见文件,代码发布复核,https://github.com/bigai-ai/QA-Synthesizer/tree/HEAD/scripts,2026-12-05,有效,可见实现；论文关联待确认 | scripts/post_train_mllm.sh；scripts/tune_synthesizer.sh
+E01742,P394,正式发表；本轮日期,出版记录及区间核对,https://signalprocessingsociety.org/publications-resources/ieee-transactions-image-processing/2026/09/forgerygpt-multimodal-llm-interpretable-image-forgery-detection-and-localization,2026-12-05,有效,TIP | 2026-09 | IEEE Signal Processing Society 论文页列出 September 2026，与期刊 DOI 10.1109/TIP.2026.3735628 和六位作者吻合。
+E01743,P396,代码状态；可见文件,代码发布复核,https://github.com/wisper12933/GA-Rollback,2026-12-05,有效,仓库公开；实现范围待确认 | LLMs；images；prompts；test_alfworld；test_game24 | 缺少足以确认本论文实现的文件证据
+E01744,P398,代码状态；可见文件,代码发布复核,https://github.com/HaoZhang1018/OmniFuse,2026-12-05,有效,可见公开实现 | options.py；test_AE.py；test_Fusion.py；test_latentdiffusion.py；train_AE.py
+E01745,P398,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/HaoZhang1018/OmniFuse/HEAD/README.md,2026-12-05,有效,仓库文档与同篇题名、编号或作者匹配 | OmniFuse: Composite Degradation-Robust Image Fusion with Language-Driven Semantics
+E01746,P403,代码状态；可见文件,代码发布复核,https://github.com/sunwoocho/SRDD/tree/HEAD/src,2026-12-05,有效,可见公开实现 | src/1_select_patches.py；src/2_cluster_clip.py；src/3_train_diffusion.sh；src/4_sample.sh
+E01747,P403,同篇代码关联,仓库说明或论文,https://raw.githubusercontent.com/sunwoocho/SRDD/HEAD/README.md,2026-12-05,有效,论文或作者记录直接给出该仓 | Dataset Distillation for Super-Resolution without Class Labels and Pre-trained Models
+E01748,P406,代码状态；可见文件,代码发布复核,https://github.com/ChaudharyUPES/A-comprehensive-review-on-Multi-weather-restoration,2026-12-05,有效,综述配套资源已公开 | implementations/；benchmarks/；CITATION.md | 综述配套资源；仓内整理参考实现和基准
+E01749,P406,同篇代码关联,仓库说明或论文,https://arxiv.org/html/2510.09228,2026-12-05,有效,"作者在论文中链接配套仓，原入口仅到作者主页 | Clear Roads, Clear Vision: Advancements in Multi-Weather Restoration for Smart Transportation"
+E01750,P407,代码状态；可见文件,代码发布复核,https://github.com/RitAreaSciencePark/physics-informed-stm-restoration,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
+E01751,P408,代码状态；可见文件,代码发布复核,https://huggingface.co/datasets/Chaos2629/Diffseg30k,2026-12-05,有效,数据集已公开 | 数据集 | 未据此认定实现代码已公开

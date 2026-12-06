@@ -1,36 +1,43 @@
 {
+  "baseline_readme_date": "2026-07-01",
+  "review_date": "2026-12-05",
   "positions": 419,
   "papers": 411,
   "arxiv_positions": 203,
-  "evidence": 1253,
-  "changes": 455,
-  "changed_positions": 246,
-  "formal_positions": 234,
-  "pending_venue_positions": 185,
-  "pending_positions": 411,
-  "author_missing_positions": 1,
-  "date_confirmed_positions": 377,
-  "valid_evidence": 1214,
-  "pending_institution_positions": 366,
-  "venue_change_types": {
-    "刊名缩写展开": 33,
-    "会议年份/展示类型规范": 107,
-    "真实 Venue 升级/更正": 88
-  },
+  "arxiv_papers": 199,
+  "changes": 51,
+  "changed_positions": 45,
   "fields": {
-    "首次公开年月": 6,
-    "Venue": 228,
-    "论文链接": 194,
-    "题名": 24,
-    "预印本平台": 2,
-    "代码链接": 1
+    "Venue": 26,
+    "代码链接": 25
   },
-  "会议轨道复核": {
-    "正式发表位置复核数": 234,
-    "CVF主会更正为Workshops位置数": 2,
-    "更正后WACV 2026主会位置数": 4,
-    "更正后CVPR 2026主会位置数": 13,
-    "WACV 2026 Workshops (WVAQ)": 1,
-    "CVPR 2026 Workshops (VISION26)": 1
-  }
+  "change_types": {
+    "更新后正式发表": 26,
+    "补公开代码": 24,
+    "定位综述配套仓": 1
+  },
+  "publication": {
+    "保留已有 Venue": 216,
+    "已查正式版在上次更新前": 57,
+    "区间内正式发表": 26,
+    "待确认区间内正式发表": 112,
+    "正式发表；区间待确认": 3,
+    "会议录用；论文集公开日期待确认": 5
+  },
+  "code": {
+    "公开说明或素材；未见实现": 34,
+    "可见公开实现": 192,
+    "未核实公开实现": 130,
+    "可见实现；论文关联待确认": 19,
+    "仓库公开；实现范围待确认": 29,
+    "模型与模型卡已公开": 1,
+    "原路径返回 404；现址待确认": 2,
+    "项目入口可访问；实现待确认": 7,
+    "数据合成和评测代码已公开；模型实现待确认": 1,
+    "原项目入口待确认": 1,
+    "仓库为空；未见实现": 1,
+    "综述配套资源已公开": 1,
+    "数据集已公开": 1
+  },
+  "evidence": 1751
 }

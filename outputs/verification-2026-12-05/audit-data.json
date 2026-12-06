@@ -258,7 +258,7 @@
       "E00485; E00486; E01264; E01752; E01753",
       "2026-12-05",
       "本轮已更新",
-      "Venue：arXiv → ECCV\n代码链接：- → https://github.com/JunxinLu001/GLoTran/tree/main",
+      "Venue：arXiv → ECCV",
       "作者说明源码和评测脚本仍在准备。",
       "Springer 论文章节列入 ECCV 2026，日期取 First Online。",
       "| [**Global-Local Dual Perception for MLLMs in High-Resolution Text-Rich Image Translation**](https://arxiv.org/abs/2602.21956) <br> | arXiv | 2026-02 | [-](-) |",
@@ -18161,7 +18161,7 @@
       "venue": "ECCV",
       "venue_status": "已核实正式发表",
       "paper": "https://link.springer.com/chapter/10.1007/978-3-032-37041-9_12",
-      "code": "https://github.com/JunxinLu001/GLoTran/tree/main",
+      "code": "",
       "candidate_code": "",
       "code_status": "官方项目仓公开；作者说明源码待发布",
       "association": "仓库 README 引用同一 arXiv 编号 2602.21956，题名及第一作者 Junxin Lu 一致",
@@ -41205,20 +41205,6 @@
       "补正式发表 Venue"
     ],
     [
-      "L007",
-      "P007",
-      "1.1.1 Resolution Scaling",
-      80,
-      "代码链接",
-      "-",
-      "https://github.com/JunxinLu001/GLoTran/tree/main",
-      "仓库 README 引用同一 arXiv 编号 2602.21956，题名及第一作者 Junxin Lu 一致。作者说明源码和评测脚本仍在准备。",
-      "E01752; E01753",
-      "2026-12-05",
-      "已写入本分支 README",
-      "补官方项目仓（源码待发布）"
-    ],
-    [
       "L012",
       "P012",
       "1.1.2 Feature Fusion",
@@ -49957,7 +49943,7 @@
       "https://api.github.com/repos/JunxinLu001/GLoTran/git/trees/main?recursive=1",
       "https://raw.githubusercontent.com/JunxinLu001/GLoTran/main/README.md",
       "README.md；LICENSE；assets/overview.png",
-      "Venue：arXiv → ECCV\n代码链接：- → https://github.com/JunxinLu001/GLoTran/tree/main",
+      "Venue：arXiv → ECCV",
       "作者说明源码和评测脚本仍在准备。",
       "2026-12-05",
       "https://arxiv.org/abs/2602.21956"

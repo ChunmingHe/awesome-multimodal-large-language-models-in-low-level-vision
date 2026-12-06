@@ -2,7 +2,6 @@
 L005,P005,1.1.1 Resolution Scaling,78,Venue,arXiv,ICLR,ICLR 2026。正式题名 GenDR: Lighten Generative Detail Restoration；ICLR 论文集列有相同的五位作者。,E01754,2026-12-05,已写入本分支 README,补正式发表 Venue
 L006,P006,1.1.1 Resolution Scaling,79,Venue,arXiv,ICCV,ICCV 2025。核对了同篇论文的发表记录与作者。,E01755,2026-12-05,已写入本分支 README,补正式发表 Venue
 L007,P007,1.1.1 Resolution Scaling,80,Venue,arXiv,ECCV,Springer 论文章节列入 ECCV 2026，日期取 First Online。,E01264,2026-12-05,已写入本分支 README,补正式发表 Venue
-L007,P007,1.1.1 Resolution Scaling,80,代码链接,-,https://github.com/JunxinLu001/GLoTran/tree/main,仓库 README 引用同一 arXiv 编号 2602.21956，题名及第一作者 Junxin Lu 一致。作者说明源码和评测脚本仍在准备。,E01752; E01753,2026-12-05,已写入本分支 README,补官方项目仓（源码待发布）
 L012,P012,1.1.2 Feature Fusion,90,Venue,arXiv,CVPR,CVPR 2026。核对了同篇论文的发表记录与作者。,E01756,2026-12-05,已写入本分支 README,补正式发表 Venue
 L012,P012,1.1.2 Feature Fusion,90,代码链接,-,https://github.com/Tambe-Lab/GaussianVision,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 GS-Fitting-pipeline/compile_cuda.sh；GS-Fitting-pipeline/gaussianlig.py；GS-Fitting-pipeline/gaussianlig_sparse.py,E01271; E01272,2026-12-05,已写入本分支 README,补公开代码
 L016,P016,1.2.1 Prompt Learning Strategies,101,代码链接,-,https://github.com/hhb072/MPerceiver-Code,仓库说明、作者项目页或论文引用可对应同篇工作。仓内可见实现。已查 MPerceiver_Release/main.py,E01277; E01278,2026-12-05,已写入本分支 README,补公开代码

@@ -77,7 +77,7 @@ Jan. 2025<br />
 | ![Star](https://img.shields.io/github/stars/NVlabs/FeatSharp.svg?style=social&label=Star) <br> [**FeatSharp: Your Vision Model Features, Sharper**](https://arxiv.org/abs/2502.16025) <br> | ICML | 2025-02 | [Github](https://github.com/NVlabs/FeatSharp) |
 | ![Star](https://img.shields.io/github/stars/icandle/GenDR.svg?style=social&label=Star) <br> [**GenDR: Lightning Generative Detail Restorator**](https://arxiv.org/abs/2503.06790) <br> | arXiv | 2025-03 | [Github](https://github.com/icandle/GenDR) |
 | ![Star](https://img.shields.io/github/stars/Roveer/Patch-Based-Adapter.svg?style=social&label=Star) <br> [**Ultra High-Resolution Image Inpainting with Patch-Based Content Consistency Adapter**](https://arxiv.org/abs/2510.13419) <br> | arXiv | 2025-10 | [Github](https://github.com/Roveer/Patch-Based-Adapter) |
-| [**Global-Local Dual Perception for MLLMs in High-Resolution Text-Rich Image Translation**](https://arxiv.org/abs/2602.21956) <br> | ECCV | 2026-02 | [-](-) |
+| [**Global-Local Dual Perception for MLLMs in High-Resolution Text-Rich Image Translation**](https://arxiv.org/abs/2602.21956) <br> | ECCV | 2026-02 | [GitHub (code pending)](https://github.com/JunxinLu001/GLoTran/tree/main) |
 
 ##### <a id="112-feature-fusion">1.1.2 Feature Fusion</a>
 

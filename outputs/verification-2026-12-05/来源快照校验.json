@@ -9094,6 +9094,12 @@
         "sha256": "07006505d5235b7313969164fc44c01d5174504013f6cfdc54b3f722d735f500"
       },
       {
+        "url": "https://api.github.com/repos/JunxinLu001/GLoTran/git/trees/main?recursive=1",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/JunxinLu001/GLoTran/git/trees/main?recursive=1",
+        "sha256": "39d2b748a05f1a31dddd4ded7f446975629a67b811168ef9735ee24bd78a8a37"
+      },
+      {
         "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.displa.2026.103494",
         "status": 200,
         "final_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.displa.2026.103494",
@@ -14360,6 +14366,12 @@
         "status": 200,
         "final_url": "https://raw.githubusercontent.com/Junboooo/RealSR-R1/HEAD/README.md",
         "sha256": "49e2b2b77b49f252b33245e8f3bc90995af669f9eb9c6992aac233eeaf5d4743"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/JunxinLu001/GLoTran/main/README.md",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/JunxinLu001/GLoTran/main/README.md",
+        "sha256": "c7f8e043a36a4d33667e7a26df0045e22a30ec6b76258f59d90481208579d0b2"
       },
       {
         "url": "https://raw.githubusercontent.com/KAIST-AILab/VL-DNP/HEAD/README.md",

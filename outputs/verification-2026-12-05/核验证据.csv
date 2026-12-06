@@ -7387,3 +7387,5 @@ E01748,P406,代码状态；可见文件,代码发布复核,https://github.com/Ch
 E01749,P406,同篇代码关联,仓库说明或论文,https://arxiv.org/html/2510.09228,2026-12-05,有效,"作者在论文中链接配套仓，原入口仅到作者主页 | Clear Roads, Clear Vision: Advancements in Multi-Weather Restoration for Smart Transportation"
 E01750,P407,代码状态；可见文件,代码发布复核,https://github.com/RitAreaSciencePark/physics-informed-stm-restoration,2026-12-05,有效,公开说明或素材；未见实现 | README.md | 当前所查分支仅见说明或素材
 E01751,P408,代码状态；可见文件,代码发布复核,https://huggingface.co/datasets/Chaos2629/Diffseg30k,2026-12-05,有效,数据集已公开 | 数据集 | 未据此认定实现代码已公开
+E01752,P007,项目仓关联与发布状态,GitHub 主分支文件清单,https://api.github.com/repos/JunxinLu001/GLoTran/git/trees/main?recursive=1,2026-12-05,有效,README.md；LICENSE；assets/overview.png
+E01753,P007,项目仓关联与发布状态,作者仓库说明,https://raw.githubusercontent.com/JunxinLu001/GLoTran/main/README.md,2026-12-05,有效,仓库 README 引用同一 arXiv 编号 2602.21956，题名及第一作者 Junxin Lu 一致。作者说明源码和评测脚本仍在准备。
